@@ -3,10 +3,10 @@
   'use strict';
 
   const offers = {
-    capsule: 'Capsule produit · 750 € HT',
-    publicite: 'Film publicitaire · à partir de 1 800 € HT',
-    marque: 'Film de marque · à partir de 4 500 € HT',
-    mensuel: 'Création mensuelle · 2 400 € HT / mois',
+    capsule: 'Capsule produit · à partir de 2 500 € HT',
+    publicite: 'Film publicitaire · à partir de 7 500 € HT',
+    marque: 'Film de marque · à partir de 15 000 € HT',
+    mensuel: 'Création mensuelle · à partir de 6 000 € HT / mois',
     libre: 'Un projet à définir ensemble'
   };
 
