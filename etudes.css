@@ -45,7 +45,7 @@
   border-color: var(--etudes-accent);
   background: var(--etudes-panel);
 }
-.synaptik-etudes-index a:last-child { margin-top: 7px; border-top: 1px solid var(--etudes-line); }
+.synaptik-etudes-index a[href$="-variations"] { margin-top: 7px; border-top: 1px solid var(--etudes-line); }
 .synaptik-etudes-content { min-width: 0; }
 .synaptik-etudes .synaptik-etudes-heading {
   margin: 0 0 20px;
@@ -64,19 +64,19 @@
 }
 .synaptik-etudes-pair {
   display: grid;
-  grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr);
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 350px));
   gap: clamp(9px, 2vw, 24px);
   align-items: start;
-  margin-inline-end: clamp(0px, 3vw, 45px);
 }
-.synaptik-etudes-sheet:nth-of-type(even) .synaptik-etudes-pair {
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1.6fr);
-  margin-inline-end: 0;
-  margin-inline-start: clamp(0px, 3vw, 45px);
+.synaptik-etudes--portrait .synaptik-etudes-pair {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 115px), 176px));
 }
-.synaptik-etudes-sheet:nth-of-type(even) .synaptik-etudes-pair > figure:first-child { grid-column: 2; grid-row: 1; }
-.synaptik-etudes-sheet:nth-of-type(even) .synaptik-etudes-pair > figure:nth-child(2) { grid-column: 1; grid-row: 1; }
-.synaptik-etudes-pair > figure:nth-child(2) { margin-top: clamp(12px, 4vw, 46px); }
+.synaptik-etudes--portrait .synaptik-etudes-image img {
+  aspect-ratio: 9 / 16;
+  max-height: none;
+  object-fit: cover;
+  object-position: center 38%;
+}
 .synaptik-etudes-figure {
   min-width: 0;
   margin: 0;
@@ -140,16 +140,8 @@
     border-left: 0;
     border-bottom: 2px solid transparent;
   }
-  .synaptik-etudes-index a:last-child { margin: 0; border-top: 0; }
+  .synaptik-etudes-index a[href$="-variations"] { margin: 0; border-top: 0; }
   .synaptik-etudes-sheet, .synaptik-etudes-variations { scroll-margin-top: 126px; }
-  .synaptik-etudes-sheet:nth-of-type(n) .synaptik-etudes-pair { margin-inline: 0; }
-}
-@media (max-width: 450px) {
-  .synaptik-etudes-sheet:nth-of-type(n) .synaptik-etudes-pair { display: flex; flex-direction: column; }
-  .synaptik-etudes-pair figure:first-child { width: 94%; }
-  .synaptik-etudes-pair figure:nth-child(2) { width: 78%; margin: 0; align-self: flex-end; }
-  .synaptik-etudes-sheet:nth-of-type(even) .synaptik-etudes-pair figure:first-child { align-self: flex-end; }
-  .synaptik-etudes-sheet:nth-of-type(even) .synaptik-etudes-pair figure:nth-child(2) { align-self: flex-start; }
 }
 
 /* Match the image area of the player above the strip. */
@@ -180,6 +172,12 @@
   max-height: clamp(100px, 13vw, 150px);
   object-fit: cover;
   object-position: center 38%;
+}
+
+/* Vertical projects keep the same framing on the shelf as in the book. */
+.film-study-preview--portrait .film-study-images img {
+  aspect-ratio: 9 / 16;
+  max-height: none;
 }
 
 #vfeed .vitem:hover .film-study-images img {

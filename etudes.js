@@ -6,112 +6,117 @@ const portfolioStudySelections = {
   "1232085603": {
     caption: "Du visage au face-à-face",
     titles: [
-      "Le visage du duelliste", "L’homme en costume", "L’œil avant le geste", "Le visage à contre-jour",
-      "Les ombres vues du ciel", "La distance entre les deux", "Étude des bottes",
+      "Le visage du duelliste", "Le visage à contre-jour", "Les ombres vues du ciel", "L’homme en costume",
+      "L’œil avant le geste", "La distance entre les deux", "Étude des bottes",
     ],
   },
   "1231054783": {
     caption: "Un geste, plusieurs silhouettes",
     titles: [
-      "Sous la visière", "Le couloir blanc", "Le visage de l’homme dans la vallée", "La vallée",
-      "Le visage du Mexicain", "Devant la chapelle", "La marche",
+      "Sous la visière", "La vallée", "Le visage du Mexicain", "Le couloir blanc",
+      "Le visage de l’homme dans la vallée", "Devant la chapelle", "La marche",
     ],
   },
   "1227995438": {
     caption: "Lumière et gestes du quotidien",
     titles: [
-      "Le visage et la robe fleurie", "La danse au bord de l’eau", "Le souffle sur le coffret", "Le coffret fleuri",
-      "L’attente à la fenêtre", "La chambre aux volets clos", "Un rayon dans le grenier",
+      "Le visage et la robe fleurie", "Le coffret fleuri", "L’attente à la fenêtre", "La danse au bord de l’eau",
+      "Le souffle sur le coffret", "La chambre aux volets clos", "Un rayon dans le grenier",
     ],
   },
   "1208485503": {
     caption: "Du geste à la trajectoire",
     titles: [
-      "Le visage de Jil", "Jil", "Les mains sur le volant", "La poursuite en douze plans",
-      "Le saut en contre-plongée", "La Trans Am et le plateau", "La Trans Am par-dessus les toits",
+      "Le visage de Jil", "La poursuite en douze plans", "Le saut en contre-plongée", "Jil",
+      "Les mains sur le volant", "La Trans Am et le plateau", "La Trans Am par-dessus les toits",
     ],
   },
   "1159611153": {
     caption: "De l’effort au détail horloger",
     titles: [
-      "L’effort de la sprinteuse", "La sprinteuse", "Le voilier sur ses foils", "Le voilier en appui",
-      "Les reflets du cadran", "Le cadran et la lumière", "La couronne de profil",
+      "L’effort de la sprinteuse", "Le voilier en appui", "Les reflets du cadran", "La sprinteuse",
+      "Le voilier sur ses foils", "Le cadran et la lumière", "La couronne de profil",
     ],
   },
   "1184018270": {
     caption: "Lumière, silhouettes et costumes",
     titles: [
-      "La voix au micro", "Le chanteur", "La coiffe sculpturale", "La coiffe noire",
-      "Le regard dans l’axe", "Le regard frontal", "Donner un corps à la voix",
+      "La voix au micro", "La coiffe noire", "Le regard dans l’axe", "Le chanteur",
+      "La coiffe sculpturale", "Le regard frontal", "Donner un corps à la voix",
     ],
   },
   "1195592669": {
     caption: "Du rover à la canette",
     titles: [
-      "Les roues dans la poussière", "Le pilote sur le rover", "Le rover à l’horizon", "Le reflet dans la visière",
-      "Étude de la canette lunaire", "La canette sur la Lune", "La canette à l’échelle de la Lune",
+      "Les roues dans la poussière", "La canette sur la Lune", "Le rover à l’horizon", "Le pilote sur le rover",
+      "Étude de la canette lunaire", "Le reflet dans la visière", "La canette à l’échelle de la Lune",
     ],
   },
   "1195592668": {
     caption: "Masques, matières et gestes",
+    portrait: true,
     titles: [
-      "Le masque et la canette", "Le tableau d’ensemble", "Le masque de toile", "L’astronaute",
+      "L’astronaute", "Le masque et la canette", "Le masque de toile", "Le tableau d’ensemble",
       "Le geste de l’astronaute",
     ],
   },
   "1244693830": {
     caption: "Regards et mise en scène du procès",
     titles: [
-      "Les regards à la barre", "Saturnin et l’interprète", "Le président au maillet", "Le maillet",
-      "Étude de Saturnin à la barre", "Saturnin à la barre", "Une barre à hauteur de canard",
+      "Les regards à la barre", "Le maillet", "Étude de Saturnin à la barre", "Saturnin et l’interprète",
+      "Le président au maillet", "Saturnin à la barre", "Une barre à hauteur de canard",
     ],
   },
   "1176114048": {
     caption: "Pose et drapé en mouvement",
+    portrait: true,
     titles: [
-      "L’équilibre sur la planche", "Le geste du kimono", "Le tissu dessine le geste", "Le kimono et la planche",
+      "Le kimono et la planche", "L’équilibre sur la planche", "Le tissu dessine le geste", "Le geste du kimono",
       "La coiffe",
     ],
   },
   "1212243448": {
     caption: "Regards et lumière",
     titles: [
-      "Les yeux vers l’écran", "Le rendez-vous en ligne", "Seule à la terrasse", "Le portrait à la fenêtre",
-      "La rencontre au graphite", "Le soir de la rencontre", "Un geste avant le premier mot",
+      "Les yeux vers l’écran", "Le soir de la rencontre", "Seule à la terrasse", "Le rendez-vous en ligne",
+      "La rencontre au graphite", "Le portrait à la fenêtre", "Un geste avant le premier mot",
     ],
   },
   "1176641273": {
     caption: "Silhouettes et matières des masques",
+    portrait: true,
     titles: [
-      "Les coutures du masque", "Le masque de toile", "Le masque au guidon", "Le masque de cuir",
+      "Le masque de cuir", "Les coutures du masque", "Le masque au guidon", "Le masque de toile",
       "Portrait au masque de cuir", "Le masque clair", "Le vélo porte les traces du décor",
     ],
   },
   "1176271004": {
     caption: "Silhouette et accessoires",
+    portrait: true,
     titles: [
-      "Le profil de Mamie", "Les lunettes blanches", "La pose, les lunettes et le foulard", "Sur les marches",
+      "Sur les marches", "Le profil de Mamie", "La pose, les lunettes et le foulard", "Les lunettes blanches",
       "La silhouette sur les marches",
     ],
   },
   "1176114060": {
     caption: "Lumière sous l’eau et reflets du verre",
+    portrait: true,
     titles: [
-      "Les papys sous le faisceau", "Les deux papys sous l’eau", "Une partie de cartes sous l’eau", "La bouteille de Brindillette",
+      "La bouteille de Brindillette", "Les papys sous le faisceau", "Une partie de cartes sous l’eau", "Les deux papys sous l’eau",
       "Les reflets de la bouteille",
     ],
   },
   "1172962666": {
     caption: "Gestes et expressions de Mamie",
     titles: [
-      "Mamie et son béret", "Le geste des lunettes", "Trois gestes avant la fête", "Mamie face caméra",
+      "Mamie face caméra", "Mamie et son béret", "Trois gestes avant la fête", "Le geste des lunettes",
       "Mamie devant la maison",
     ],
   },
   "1159610980": {
     caption: "Du visage à la rue enneigée",
     titles: [
-      "Le visage de la pilote", "Le regard de la pilote", "Une moto lisible dans la neige", "La rue enneigée",
+      "La rue enneigée", "Le visage de la pilote", "Une moto lisible dans la neige", "Le regard de la pilote",
       "La moto dans la ville",
     ],
   },
@@ -158,7 +163,7 @@ function studyFigure(item) {
   return figure;
 }
 
-function studySheet(sheet, id) {
+function studySheet(sheet, items, id) {
   const article = studyElement('article', 'synaptik-etudes-sheet');
   article.id = id;
   article.append(studyElement('h4', 'synaptik-etudes-name', sheet.title));
@@ -168,8 +173,7 @@ function studySheet(sheet, id) {
     article.append(notes);
   }
   const pair = studyElement('div', 'synaptik-etudes-pair');
-  if (sheet.items.length === 1) pair.classList.add('synaptik-etudes-single');
-  pair.append(...sheet.items.map(studyFigure));
+  pair.append(...items.map(studyFigure));
   article.append(pair);
   return article;
 }
@@ -183,26 +187,46 @@ function makeStudyBook(film, videoId, title) {
   nav.setAttribute('role', 'navigation');
   nav.setAttribute('aria-label', 'Choisir une planche · ' + title);
   const body = studyElement('div', 'synaptik-etudes-content');
+  section.classList.toggle('synaptik-etudes--portrait', Boolean(portfolioStudySelections[videoId]?.portrait));
   const studies = document.createElement('div');
-  studies.append(studyElement('h3', 'synaptik-etudes-heading', 'Études préparatoires'));
+  studies.append(studyElement('h3', 'synaptik-etudes-heading', 'Images de référence'));
+
+  const sketches = studyElement('div', 'synaptik-etudes-variations');
+  sketches.id = id + '-variations';
+  sketches.append(studyElement('h3', 'synaptik-etudes-heading', 'Croquis et variations'));
+  const sketchLinks = [];
+
   film.studies.forEach((sheet, index) => {
     const target = id + '-planche-' + (index + 1);
-    nav.append(studyLink(target, sheet.title));
-    studies.append(studySheet(sheet, target));
+    const references = sheet.items.filter(item => item.kind === 'Image de référence');
+    const drawings = sheet.items.filter(item => item.kind !== 'Image de référence');
+    if (references.length) {
+      nav.append(studyLink(target, sheet.title));
+      studies.append(studySheet(sheet, references, target));
+    }
+    if (drawings.length) {
+      const sketchId = references.length ? target + '-croquis' : target;
+      const article = studySheet(sheet, drawings, sketchId);
+      if (references.length) {
+        const source = studyLink(target, 'Image source · ' + sheet.title);
+        source.className = 'synaptik-etudes-source';
+        article.append(source);
+      } else {
+        sketchLinks.push(studyLink(sketchId, sheet.title));
+      }
+      sketches.append(article);
+    }
   });
 
-  const variations = studyElement('div', 'synaptik-etudes-variations');
-  variations.id = id + '-variations';
-  nav.append(studyLink(variations.id, 'Esquisses et variations'));
-  variations.append(studyElement('h3', 'synaptik-etudes-heading', 'Esquisses et variations'));
+  nav.append(studyLink(sketches.id, 'Croquis et variations'), ...sketchLinks);
   film.variations.forEach((sheet, index) => {
-    const article = studySheet(sheet, variations.id + '-' + (index + 1));
+    const article = studySheet(sheet, sheet.items, sketches.id + '-' + (index + 1));
     const source = studyLink(id + '-planche-' + sheet.reference.sheet, 'Image source · ' + sheet.reference.title);
     source.className = 'synaptik-etudes-source';
     article.append(source);
-    variations.append(article);
+    sketches.append(article);
   });
-  body.append(studies, variations);
+  body.append(studies, sketches);
   section.append(nav, body);
   return section;
 }
@@ -242,6 +266,7 @@ function insertPortfolioStudy(item, film) {
   const items = selection.titles.map(title => plates.find(plate => plate.title === title)).filter(Boolean);
   const preview = studyElement('figure', 'film-study-preview');
   preview.id = 'etudes-' + id;
+  preview.classList.toggle('film-study-preview--portrait', Boolean(selection.portrait));
 
   if (items.length) {
     const images = studyElement('div', 'film-study-images');
@@ -251,7 +276,7 @@ function insertPortfolioStudy(item, film) {
       const row = studyElement('div', 'film-study-image-row');
       row.append(...group.map(plate => {
         const image = studyImage(plate);
-        image.style.setProperty('--study-ratio', plate.width / plate.height);
+        image.style.setProperty('--study-ratio', selection.portrait ? 9 / 16 : plate.width / plate.height);
         return image;
       }));
       images.append(row);
