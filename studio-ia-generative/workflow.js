@@ -4,47 +4,61 @@
 
   const steps = Array.from(timeline.querySelectorAll("[data-workflow-step]"));
   const nodes = steps.map((step) => step.querySelector(".workflow-node"));
+  const track = timeline.querySelector(".workflow-track");
+  const fill = timeline.querySelector(".workflow-track-fill");
   const marker = timeline.querySelector(".workflow-marker");
-  if (!steps.length || !nodes.every(Boolean) || !marker) return;
+  if (nodes.length < 2 || nodes.some((node) => !node) || !track || !fill || !marker) return;
 
-  const measureTrack = () => {
-    const timelineTop = timeline.getBoundingClientRect().top + window.scrollY;
-    const first = nodes[0].getBoundingClientRect();
-    const last = nodes[nodes.length - 1].getBoundingClientRect();
-    const start = first.top + window.scrollY + first.height / 2 - timelineTop;
-    const end = last.top + window.scrollY + last.height / 2 - timelineTop;
-    timeline.style.setProperty("--workflow-track-top", start + "px");
-    timeline.style.setProperty("--workflow-track-height", Math.max(1, end - start) + "px");
-  };
+  const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+  let activeIndex = -1;
+  let trackHeight = 0;
+  let frame = 0;
 
-  const setActiveStep = (activeIndex) => {
-    const progress = steps.length > 1 ? activeIndex / (steps.length - 1) : 1;
-    timeline.style.setProperty("--workflow-progress", String(progress));
-    timeline.style.setProperty("--workflow-progress-position", (progress * 100) + "%");
+  const update = () => {
+    frame = 0;
+    const readingLine = window.innerHeight * 0.45;
+    const centers = nodes.map((node) => {
+      const rect = node.getBoundingClientRect();
+      return rect.top + rect.height / 2;
+    });
+    const first = centers[0];
+    const height = centers[centers.length - 1] - first;
+    const distance = Math.min(height, Math.max(0, readingLine - first));
+    const nearest = centers.reduce((closest, center, index) =>
+      Math.abs(center - readingLine) < Math.abs(centers[closest] - readingLine) ? index : closest, 0);
+
+    if (height !== trackHeight) {
+      track.style.height = height + "px";
+      trackHeight = height;
+    }
+    track.hidden = height <= 0;
+
+    if (!reducedMotion.matches && height > 0) {
+      fill.style.transform = "scaleY(" + (distance / height) + ")";
+      marker.style.transform = "translate(-50%, " + distance + "px) translateY(-50%)";
+    }
+
+    if (nearest === activeIndex) return;
     steps.forEach((step, index) => {
-      const active = index === activeIndex;
+      const active = index === nearest;
       step.classList.toggle("is-active", active);
-      step.classList.toggle("is-complete", index < activeIndex);
+      step.classList.toggle("is-complete", index < nearest);
       if (active) step.setAttribute("aria-current", "step");
       else step.removeAttribute("aria-current");
     });
+    activeIndex = nearest;
   };
 
-  measureTrack();
-  window.addEventListener("resize", measureTrack, { passive: true });
+  const scheduleUpdate = () => {
+    if (!frame) frame = requestAnimationFrame(update);
+  };
 
-  if (!("IntersectionObserver" in window)) return;
-  const observer = new IntersectionObserver((entries) => {
-    const visible = entries
-      .filter((entry) => entry.isIntersecting)
-      .sort((a, b) => {
-        const center = window.innerHeight / 2;
-        const distance = (entry) => Math.abs((entry.boundingClientRect.top + entry.boundingClientRect.bottom) / 2 - center);
-        return distance(a) - distance(b);
-      });
-    if (!visible.length) return;
-    const index = steps.indexOf(visible[0].target);
-    if (index >= 0) setActiveStep(index);
-  }, { rootMargin: "-42% 0px -42% 0px", threshold: 0 });
-  steps.forEach((step) => observer.observe(step));
+  window.addEventListener("scroll", scheduleUpdate, { passive: true });
+  window.addEventListener("resize", scheduleUpdate);
+  window.addEventListener("pageshow", scheduleUpdate);
+  reducedMotion.addEventListener("change", scheduleUpdate);
+
+  const resizeObserver = new ResizeObserver(scheduleUpdate);
+  steps.forEach((step) => resizeObserver.observe(step));
+  scheduleUpdate();
 })();
