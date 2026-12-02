@@ -141,15 +141,20 @@ main > #creations {
   scroll-margin-top:84px;
 }
 #creations h2.vtitle {
+  max-width:none;
   padding-inline:2.5rem!important;
   margin-bottom:1.5rem!important;
+  white-space:nowrap!important;
 }
 #creations .portfolio-intro {
   padding-bottom:0!important;
   margin-bottom:0!important;
 }
 @media(max-width:700px) {
-  #creations h2.vtitle { padding-inline:1rem!important; }
+  #creations h2.vtitle {
+    padding-inline:1rem!important;
+    font-size:min(var(--type-display), 7.2vw)!important;
+  }
 }
 /* Fit the seventh link without changing the existing mobile menu. */
 @media(min-width:801px) and (max-width:1250px) {
