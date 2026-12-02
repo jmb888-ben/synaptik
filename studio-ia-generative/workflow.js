@@ -37,7 +37,11 @@
   const observer = new IntersectionObserver((entries) => {
     const visible = entries
       .filter((entry) => entry.isIntersecting)
-      .sort((a, b) => Math.abs(a.boundingClientRect.top) - Math.abs(b.boundingClientRect.top));
+      .sort((a, b) => {
+        const center = window.innerHeight / 2;
+        const distance = (entry) => Math.abs((entry.boundingClientRect.top + entry.boundingClientRect.bottom) / 2 - center);
+        return distance(a) - distance(b);
+      });
     if (!visible.length) return;
     const index = steps.indexOf(visible[0].target);
     if (index >= 0) setActiveStep(index);
