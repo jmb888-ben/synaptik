@@ -16,8 +16,6 @@
   border-top: 1px solid var(--etudes-line);
   color: var(--etudes-text);
 }
-/* Preserve clipping on the portfolio card without trapping its sticky study index. */
-.vitem:has(> .synaptik-etudes) { overflow: clip; }
 .synaptik-etudes-index {
   position: sticky;
   top: 94px;
@@ -94,8 +92,6 @@
   max-height: 325px;
   object-fit: contain;
 }
-/* Hovering a whole film card must not scale every plate inside it. */
-.vitem:hover .synaptik-etudes-image img { transform: none; filter: none; }
 .synaptik-etudes-figure figcaption {
   display: grid;
   gap: 3px;
@@ -154,4 +150,69 @@
   .synaptik-etudes-pair figure:nth-child(2) { width: 78%; margin: 0; align-self: flex-end; }
   .synaptik-etudes-sheet:nth-of-type(even) .synaptik-etudes-pair figure:first-child { align-self: flex-end; }
   .synaptik-etudes-sheet:nth-of-type(even) .synaptik-etudes-pair figure:nth-child(2) { align-self: flex-start; }
+}
+
+/* A compact pairing under the film. The complete book lives on its film page. */
+.film-study-preview {
+  display: flex;
+  align-items: flex-end;
+  gap: clamp(14px, 2vw, 28px);
+  margin: clamp(14px, 2vw, 24px) 0 0;
+  scroll-margin-top: 16vh;
+  color: #bdbdbd;
+}
+
+.film-study-images {
+  display: flex;
+  gap: 6px;
+  min-width: 0;
+}
+
+.film-study-images img {
+  display: block;
+  width: auto;
+  min-width: 0;
+  height: clamp(66px, 9.5vw, 108px);
+  object-fit: contain;
+}
+
+#vfeed .vitem:hover .film-study-images img {
+  transform: none;
+  filter: none;
+}
+
+.film-study-caption {
+  display: grid;
+  padding-bottom: 2px;
+  font: 400 .875rem/1.5 system-ui, sans-serif;
+}
+
+.film-study-caption a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: #f5f5f5;
+  text-decoration: underline;
+  text-decoration-color: #9c9c9c;
+}
+
+.film-study-caption a:hover {
+  text-decoration-color: currentColor;
+}
+
+.film-study-caption a:focus-visible {
+  outline-color: #f5f5f5;
+}
+
+@media (max-width: 700px) {
+  .film-study-preview {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 7px;
+    margin-inline: 16px;
+  }
+
+  .film-study-caption {
+    padding-bottom: 0;
+  }
 }

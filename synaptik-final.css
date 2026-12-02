@@ -162,3 +162,49 @@ main > #creations {
   .restored-nav .nlinks a { font-size:clamp(.75rem,1.18vw,.95rem)!important; }
   .restored-nav { gap:16px; padding-inline:clamp(16px,2.5vw,32px)!important; }
 }
+
+/* Neutral editorial type on the homepage. The technical hero stays separate. */
+.home-hero-text .landing-copy h1,
+.home-hero-text .landing-copy h1 .editorial-accent,
+.home-hero-text .landing-tagline-emphasis,
+#main-content .editorial-accent,
+#tarifs #sp-heading > span,
+#tarifs #sp-faq-title > span,
+#about .studio-production h3 > span,
+#about .studio-intro a,
+#about .studio-offer-link a,
+#reel .mid-cta-link,
+#vfeed .syn-film-description .syn-film-more {
+  color: #f5f5f5 !important;
+}
+
+.home-hero-text .landing-role,
+#main-content .home-hero-text .landing-role .editorial-accent,
+.home-hero-text .landing-tagline,
+#main-content .home-hero-text .landing-tagline .editorial-accent:not(.landing-tagline-emphasis),
+#services .svcrow .sn,
+#services .svcrow .scat,
+#vfeed .syn-film-category,
+#vfeed .syn-film-summary {
+  color: #bdbdbd !important;
+}
+
+.home-hero-text .landing-actions .landing-btn-primary {
+  background: #f5f5f5 !important;
+  border-color: #f5f5f5 !important;
+  color: #161616 !important;
+}
+
+.home-hero-text .landing-actions .landing-play {
+  color: currentColor !important;
+}
+
+#about .studio-intro a,
+#about .studio-offer-link a {
+  text-decoration-color: #9c9c9c;
+}
+
+#about .studio-intro a:hover,
+#about .studio-offer-link a:hover {
+  text-decoration-color: currentColor;
+}
