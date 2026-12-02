@@ -105,7 +105,7 @@
 <link rel="stylesheet" href="/motion-phase3.css?v=20261124-1"/>
 <link rel="stylesheet" href="/synaptik-final.css?v=20261124-creations-first"/>
 <link rel="stylesheet" href="/etudes.css?v=atelier-montage-2">
-<link rel="stylesheet" href="/home-hero.css?v=20261202-2"/>
+<link rel="stylesheet" href="/home-hero.css?v=20261202-4"/>
 <link rel="stylesheet" href="/studio-production.css?v=20261202-1"/>
 </head>
 <body class="motion-live">
@@ -117,29 +117,43 @@
 <main id="main-content">
 <span id="top" class="hero-anchor" aria-hidden="true"></span>
 <header class="home-hero">
-  <div class="home-hero-visual">
-    <div class="home-hero-inner home-hero-display">
-      <div class="home-hero-boot" aria-hidden="true">
-        <p class="home-hero-boot-title">Synaptik / System Boot</p>
-        <dl class="home-hero-boot-log">
-          <div><dt>SYN://INIT</dt><dd>OK</dd></div>
-          <div><dt>SYN://LOAD_MODULES</dt><dd>OK</dd></div>
-          <div><dt>SYN://GEN_AI_CORE v4.1.0</dt><dd>OK</dd></div>
-          <div><dt>SYN://NEURAL_RENDERER</dt><dd>OK</dd></div>
-          <div><dt>SYN://VISION_PIPELINE</dt><dd>OK</dd></div>
-        </dl>
-        <div class="home-hero-boot-status"><span>SYN://CREATIVE_ENGINE</span><span>RUNNING</span></div>
-      </div>
-      <img class="home-hero-art" src="/assets/hud/hero-vitruvian-reference.png" alt="Homme de Vitruve en filaire cyan, entouré de vues techniques et d’un X-wing" width="3840" height="2160" decoding="async" fetchpriority="high"/>
+  <div class="landing-hero">
+    <div class="landing-corners" aria-hidden="true"></div>
+
+    <div class="landing-boot">
+      <div class="landing-boot-title"><span class="landing-boot-square"></span><span>SYNAPTIK / SYSTEM BOOT</span></div>
+      <div class="landing-boot-row bl"><span>SYN://INIT</span><span>OK</span></div>
+      <div class="landing-boot-row bl"><span>SYN://LOAD_MODULES</span><span>OK</span></div>
+      <div class="landing-boot-row bl"><span>SYN://GEN_AI_CORE v4.1.0</span><span>OK</span></div>
+      <div class="landing-boot-row bl"><span>SYN://NEURAL_RENDERER</span><span>OK</span></div>
+      <div class="landing-boot-row bl"><span>SYN://VISION_PIPELINE</span><span>OK</span></div>
+      <div class="landing-boot-row bl"><span>SYN://CREATIVE_ENGINE</span><span class="landing-running">RUNNING</span></div><div class="landing-boot-progress" aria-hidden="true"><span></span></div>
+    </div>
+
+    <div class="landing-visual" aria-label="Schéma filaire de l’Homme de Vitruve">
+      <img src="./assets/hud/hero-vitruvian-reference.png" alt="Homme de Vitruve en filaire cyan, entouré de vues techniques et d’un X-wing" width="3840" height="2160" decoding="async" fetchpriority="high" draggable="false"/>
+    </div>
+
+    <div class="landing-bottom-tech" aria-hidden="true">
+      <span>// CREATIVE &nbsp;·&nbsp; AI &nbsp;·&nbsp; FILM &nbsp;·&nbsp; HYBRID</span>
+      <span>TC&nbsp;&nbsp;00:00:00:00&nbsp;&nbsp;&nbsp;&nbsp;||||||||||||</span>
     </div>
   </div>
-  <div class="home-hero-inner home-hero-copy">
+  <div class="home-hero-copy" id="hero-text">
     <h1>LA DA DE <span class="home-hero-title-end">L’<span class="editorial-accent">IA</span></span></h1>
-    <p>Studio de réalisation et de production en IA générative</p>
-    <a class="home-hero-reel" href="#reel" onclick="if (typeof openOverlay === 'function') { openOverlay('1223586438', this); return false; }">
-      <span class="home-hero-play" aria-hidden="true"></span>
-      Voir le Reel
-    </a>
+    <p class="home-hero-formats">Films publicitaires · Brand content · <span class="home-hero-format"><span class="editorial-accent">IA</span> générative</span></p>
+    <p class="home-hero-tagline">
+      <span>Les moyens de <em class="editorial-accent">production</em> évoluent.</span>
+      <span>La direction reste <em class="editorial-accent">artistique</em>.</span>
+    </p>
+    <div class="home-hero-actions">
+      <a class="home-hero-button home-hero-reel" href="#reel" onclick="if (typeof openOverlay === 'function') { openOverlay('1223586438', this); return false; }">
+        <span class="home-hero-play" aria-hidden="true"></span>
+        Voir le Reel
+      </a>
+      <a class="home-hero-button" href="#contact">Parler d’un projet</a>
+      <a class="home-hero-button" href="#tarifs">Voir les tarifs</a>
+    </div>
   </div>
 </header>
 <section id="creations" aria-label="Créations"><div class="snum">01</div><div class="shdr reveal"><span class="stag">Créations</span><div class="sl"></div><span class="sidx">SECTION_01</span></div><h2 class="vtitle">Des <span class="editorial-accent">films</span>, pas des démos.</h2><div class="abody portfolio-intro reveal"><p>Publicité, fiction, brand content ou expérimentation : chaque projet part d’une intention de mise en scène.</p><p><strong>L’<span class="editorial-accent">IA</span> est au service du film, pas l’inverse.</strong></p></div></section>
