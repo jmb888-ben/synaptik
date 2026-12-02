@@ -105,7 +105,7 @@
 <link rel="stylesheet" href="/motion-phase3.css?v=20261124-1"/>
 <link rel="stylesheet" href="/synaptik-final.css?v=20261124-creations-first"/>
 <link rel="stylesheet" href="/etudes.css?v=atelier-montage-2">
-<link rel="stylesheet" href="/home-hero.css?v=20261202-4"/>
+<link rel="stylesheet" href="/home-hero.css?v=20261202-7"/>
 <link rel="stylesheet" href="/studio-production.css?v=20261202-1"/>
 </head>
 <body class="motion-live">
@@ -117,42 +117,41 @@
 <main id="main-content">
 <span id="top" class="hero-anchor" aria-hidden="true"></span>
 <header class="home-hero">
-  <div class="landing-hero">
-    <div class="landing-corners" aria-hidden="true"></div>
+  <div class="home-hero-visual">
+    <div class="landing-hero">
+      <div class="landing-corners" aria-hidden="true"></div>
 
-    <div class="landing-boot">
-      <div class="landing-boot-title"><span class="landing-boot-square"></span><span>SYNAPTIK / SYSTEM BOOT</span></div>
-      <div class="landing-boot-row bl"><span>SYN://INIT</span><span>OK</span></div>
-      <div class="landing-boot-row bl"><span>SYN://LOAD_MODULES</span><span>OK</span></div>
-      <div class="landing-boot-row bl"><span>SYN://GEN_AI_CORE v4.1.0</span><span>OK</span></div>
-      <div class="landing-boot-row bl"><span>SYN://NEURAL_RENDERER</span><span>OK</span></div>
-      <div class="landing-boot-row bl"><span>SYN://VISION_PIPELINE</span><span>OK</span></div>
-      <div class="landing-boot-row bl"><span>SYN://CREATIVE_ENGINE</span><span class="landing-running">RUNNING</span></div><div class="landing-boot-progress" aria-hidden="true"><span></span></div>
-    </div>
+      <div class="landing-boot">
+        <div class="landing-boot-title"><span class="landing-boot-square"></span><span>SYNAPTIK / SYSTEM BOOT</span></div>
+        <div class="landing-boot-row bl"><span>SYN://INIT</span><span>OK</span></div>
+        <div class="landing-boot-row bl"><span>SYN://LOAD_MODULES</span><span>OK</span></div>
+        <div class="landing-boot-row bl"><span>SYN://GEN_AI_CORE v4.1.0</span><span>OK</span></div>
+        <div class="landing-boot-row bl"><span>SYN://NEURAL_RENDERER</span><span>OK</span></div>
+        <div class="landing-boot-row bl"><span>SYN://VISION_PIPELINE</span><span>OK</span></div>
+        <div class="landing-boot-row bl"><span>SYN://CREATIVE_ENGINE</span><span class="landing-running">RUNNING</span></div><div class="landing-boot-progress" aria-hidden="true"><span></span></div>
+      </div>
 
-    <div class="landing-visual" aria-label="Schéma filaire de l’Homme de Vitruve">
-      <img src="./assets/hud/hero-vitruvian-reference.png" alt="Homme de Vitruve en filaire cyan, entouré de vues techniques et d’un X-wing" width="3840" height="2160" decoding="async" fetchpriority="high" draggable="false"/>
-    </div>
+      <div class="landing-visual" aria-label="Schéma filaire de l’Homme de Vitruve">
+        <img src="./assets/hud/hero-vitruvian-reference.png" alt="Homme de Vitruve en filaire cyan, entouré de vues techniques et d’un X-wing" width="3840" height="2160" decoding="async" fetchpriority="high" draggable="false"/>
+      </div>
 
-    <div class="landing-bottom-tech" aria-hidden="true">
-      <span>// CREATIVE &nbsp;·&nbsp; AI &nbsp;·&nbsp; FILM &nbsp;·&nbsp; HYBRID</span>
-      <span>TC&nbsp;&nbsp;00:00:00:00&nbsp;&nbsp;&nbsp;&nbsp;||||||||||||</span>
+      <div class="landing-bottom-tech" aria-hidden="true">
+        <span>// CREATIVE &nbsp;·&nbsp; AI &nbsp;·&nbsp; FILM &nbsp;·&nbsp; HYBRID</span>
+        <span>TC&nbsp;&nbsp;00:00:00:00&nbsp;&nbsp;&nbsp;&nbsp;||||||||||||</span>
+      </div>
     </div>
   </div>
-  <div class="home-hero-copy" id="hero-text">
-    <h1>LA DA DE <span class="home-hero-title-end">L’<span class="editorial-accent">IA</span></span></h1>
-    <p class="home-hero-formats">Films publicitaires · Brand content · <span class="home-hero-format"><span class="editorial-accent">IA</span> générative</span></p>
-    <p class="home-hero-tagline">
-      <span>Les moyens de <em class="editorial-accent">production</em> évoluent.</span>
-      <span>La direction reste <em class="editorial-accent">artistique</em>.</span>
-    </p>
-    <div class="home-hero-actions">
-      <a class="home-hero-button home-hero-reel" href="#reel" onclick="if (typeof openOverlay === 'function') { openOverlay('1223586438', this); return false; }">
-        <span class="home-hero-play" aria-hidden="true"></span>
-        Voir le Reel
-      </a>
-      <a class="home-hero-button" href="#contact">Parler d’un projet</a>
-      <a class="home-hero-button" href="#tarifs">Voir les tarifs</a>
+  <div class="landing-hero home-hero-text" id="hero-text">
+    <div class="landing-copy">
+      <h1><span>LA</span> <span>DA</span> <span>DE</span> <span>L’<span class="editorial-accent">IA</span></span></h1>
+      <div class="landing-role"><span>Films publicitaires</span> <span>·</span> <span>Brand content</span> <span>·</span> <span><span class="editorial-accent">IA</span> générative</span></div>
+      <div class="landing-tagline"><span class="landing-tagline-line">Les moyens de <span class="editorial-accent">production</span> évoluent.</span> <span class="landing-tagline-line">La direction reste <span class="editorial-accent landing-tagline-emphasis">artistique</span>.</span></div>
+
+      <div class="landing-actions">
+        <a href="#reel" class="landing-btn landing-btn-primary" onclick="if (typeof openOverlay === 'function') { openOverlay('1223586438', this); return false; }" aria-label="Lire le Reel Synaptik"><span class="landing-play">▶</span><span>Voir le reel</span><span>→</span></a>
+        <a href="#contact" class="landing-btn landing-btn-secondary"><span>Parler d’un projet</span><span>→</span></a>
+        <a href="#tarifs" class="landing-btn landing-btn-secondary"><span>Voir les tarifs</span><span>→</span></a>
+      </div>
     </div>
   </div>
 </header>
@@ -402,6 +401,7 @@
 <script src="script.js?v=20261124-studio-after-reel" defer></script>
 <script src="/tarifs.js?v=20261201-1" defer></script>
 <script src="/studio-production.js?v=20261202-1" defer></script>
+<script src="/home-hero.js?v=20261202-2" defer></script>
 <script>
 (function(){
   function startSynaptikMotion(){
