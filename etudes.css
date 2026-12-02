@@ -174,10 +174,15 @@
   object-position: center 38%;
 }
 
-/* Keep portrait thumbnails compact and distribute them across the player width. */
+/* Keep portrait thumbnails compact with the same gaps as the landscape strips. */
 .film-study-preview--portrait .film-study-images {
   --portrait-thumbnail-width: clamp(68px, 8.5vw, 124px);
-  justify-content: space-between;
+  justify-content: center;
+}
+
+.film-study-preview--portrait .film-study-caption {
+  justify-content: center;
+  text-align: center;
 }
 
 .film-study-preview--portrait .film-study-images img {
