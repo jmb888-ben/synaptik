@@ -69,7 +69,7 @@
   align-items: start;
 }
 .synaptik-etudes--portrait .synaptik-etudes-pair {
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 115px), 176px));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 88px), 124px));
 }
 .synaptik-etudes--portrait .synaptik-etudes-image img {
   aspect-ratio: 9 / 16;
@@ -174,9 +174,15 @@
   object-position: center 38%;
 }
 
-/* Vertical projects keep the same framing on the shelf as in the book. */
+/* Keep portrait thumbnails compact and distribute them across the player width. */
+.film-study-preview--portrait .film-study-images {
+  --portrait-thumbnail-width: clamp(68px, 8.5vw, 124px);
+  justify-content: space-between;
+}
+
 .film-study-preview--portrait .film-study-images img {
   aspect-ratio: 9 / 16;
+  max-width: var(--portrait-thumbnail-width);
   max-height: none;
 }
 
@@ -223,5 +229,13 @@
 
   .film-study-images img {
     max-height: clamp(70px, 23vw, 115px);
+  }
+
+  .film-study-preview--portrait .film-study-images {
+    --portrait-thumbnail-width: clamp(44px, 16vw, 76px);
+  }
+
+  .film-study-preview--portrait .film-study-image-row {
+    justify-content: center;
   }
 }

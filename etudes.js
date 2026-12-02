@@ -72,7 +72,7 @@ const portfolioStudySelections = {
     portrait: true,
     titles: [
       "Le kimono et la planche", "L’équilibre sur la planche", "Le tissu dessine le geste", "Le geste du kimono",
-      "La coiffe",
+      "La coiffe", "miniatures/recherches/spring-plan.jpg",
     ],
   },
   "1212243448": {
@@ -263,7 +263,9 @@ function insertPortfolioStudy(item, film) {
   if (!film || !selection || !player || !filmLink) return;
 
   const plates = [...film.studies, ...film.variations].flatMap(sheet => sheet.items);
-  const items = selection.titles.map(title => plates.find(plate => plate.title === title)).filter(Boolean);
+  const items = selection.titles
+    .map(key => plates.find(plate => plate.title === key || plate.src === key))
+    .filter(Boolean);
   const preview = studyElement('figure', 'film-study-preview');
   preview.id = 'etudes-' + id;
   preview.classList.toggle('film-study-preview--portrait', Boolean(selection.portrait));
