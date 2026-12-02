@@ -136,7 +136,7 @@
 }
 .workflow-step.is-active .workflow-tags li { border-color: rgba(134,216,228,.25); color: #b7c8cd; }
 @media (max-width: 680px) {
-  .workflow-inner { width: min(100% - 36px, 560px); }
+  .workflow-inner { width: min(calc(100% - 36px), 560px); }
   .workflow-heading { margin: 0 0 48px 50px; }
   .workflow-heading h2 { font-size: clamp(2.25rem, 10vw, 3.5rem); }
   .workflow-track { left: 16px; }
