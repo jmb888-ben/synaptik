@@ -3,22 +3,118 @@
 const studiesRoot = '/assets/etudes/';
 
 const portfolioStudySelections = {
-  "1232085603": {sheetTitle: "L’homme en costume", caption: "Visage et costume"},
-  "1231054783": {sheetTitle: "Le couloir blanc", caption: "Silhouette sous la visière"},
-  "1227995438": {sheetTitle: "Le coffret fleuri", caption: "Lumière et geste"},
-  "1208485503": {sheetTitle: "La poursuite en douze plans", caption: "Cadrage et mouvement"},
-  "1159611153": {sheetTitle: "Cadran", caption: "Matière et reflets"},
-  "1184018270": {sheetTitle: "La coiffe noire", caption: "Silhouette et costume"},
-  "1195592669": {sheetTitle: "Le reflet dans la visière", caption: "Reflets et changement d’échelle"},
-  "1195592668": {sheetTitle: "Le tableau d’ensemble", caption: "Composition et masque"},
-  "1244693830": {sheetTitle: "Saturnin et l’interprète", caption: "Les regards à la barre"},
-  "1176114048": {sheetTitle: "Le geste du kimono", caption: "Pose et drapé"},
-  "1212243448": {sheetTitle: "Le portrait à la fenêtre", caption: "Lumière et mise en place"},
-  "1176641273": {sheetTitle: "Le masque de toile", caption: "Matière et coutures"},
-  "1176271004": {sheetTitle: "Les lunettes blanches", caption: "Expression et costume"},
-  "1176114060": {sheetTitle: "Les deux papys sous l’eau", caption: "Placement et lumière"},
-  "1172962666": {sheetTitle: "Mamie face caméra", caption: "Posture du personnage"},
-  "1159610980": {sheetTitle: "La rue enneigée", caption: "Échelle et mouvement"},
+  "1232085603": {
+    caption: "Du visage au face-à-face",
+    titles: [
+      "Le visage du duelliste", "L’homme en costume", "L’œil avant le geste", "Le visage à contre-jour",
+      "Les ombres vues du ciel", "La distance entre les deux", "Étude des bottes",
+    ],
+  },
+  "1231054783": {
+    caption: "Un geste, plusieurs silhouettes",
+    titles: [
+      "Sous la visière", "Le couloir blanc", "Le visage de l’homme dans la vallée", "La vallée",
+      "Le visage du Mexicain", "Devant la chapelle", "La marche",
+    ],
+  },
+  "1227995438": {
+    caption: "Lumière et gestes du quotidien",
+    titles: [
+      "Le visage et la robe fleurie", "La danse au bord de l’eau", "Le souffle sur le coffret", "Le coffret fleuri",
+      "L’attente à la fenêtre", "La chambre aux volets clos", "Un rayon dans le grenier",
+    ],
+  },
+  "1208485503": {
+    caption: "Du geste à la trajectoire",
+    titles: [
+      "Le visage de Jil", "Jil", "Les mains sur le volant", "La poursuite en douze plans",
+      "Le saut en contre-plongée", "La Trans Am et le plateau", "La Trans Am par-dessus les toits",
+    ],
+  },
+  "1159611153": {
+    caption: "De l’effort au détail horloger",
+    titles: [
+      "L’effort de la sprinteuse", "La sprinteuse", "Le voilier sur ses foils", "Le voilier en appui",
+      "Les reflets du cadran", "Le cadran et la lumière", "La couronne de profil",
+    ],
+  },
+  "1184018270": {
+    caption: "Lumière, silhouettes et costumes",
+    titles: [
+      "La voix au micro", "Le chanteur", "La coiffe sculpturale", "La coiffe noire",
+      "Le regard dans l’axe", "Le regard frontal", "Donner un corps à la voix",
+    ],
+  },
+  "1195592669": {
+    caption: "Du rover à la canette",
+    titles: [
+      "Les roues dans la poussière", "Le pilote sur le rover", "Le rover à l’horizon", "Le reflet dans la visière",
+      "Étude de la canette lunaire", "La canette sur la Lune", "La canette à l’échelle de la Lune",
+    ],
+  },
+  "1195592668": {
+    caption: "Masques, matières et gestes",
+    titles: [
+      "Le masque et la canette", "Le tableau d’ensemble", "Le masque de toile", "L’astronaute",
+      "Le geste de l’astronaute",
+    ],
+  },
+  "1244693830": {
+    caption: "Regards et mise en scène du procès",
+    titles: [
+      "Les regards à la barre", "Saturnin et l’interprète", "Le président au maillet", "Le maillet",
+      "Étude de Saturnin à la barre", "Saturnin à la barre", "Une barre à hauteur de canard",
+    ],
+  },
+  "1176114048": {
+    caption: "Pose et drapé en mouvement",
+    titles: [
+      "L’équilibre sur la planche", "Le geste du kimono", "Le tissu dessine le geste", "Le kimono et la planche",
+      "La coiffe",
+    ],
+  },
+  "1212243448": {
+    caption: "Regards et lumière",
+    titles: [
+      "Les yeux vers l’écran", "Le rendez-vous en ligne", "Seule à la terrasse", "Le portrait à la fenêtre",
+      "La rencontre au graphite", "Le soir de la rencontre", "Un geste avant le premier mot",
+    ],
+  },
+  "1176641273": {
+    caption: "Silhouettes et matières des masques",
+    titles: [
+      "Les coutures du masque", "Le masque de toile", "Le masque au guidon", "Le masque de cuir",
+      "Portrait au masque de cuir", "Le masque clair", "Le vélo porte les traces du décor",
+    ],
+  },
+  "1176271004": {
+    caption: "Silhouette et accessoires",
+    titles: [
+      "Le profil de Mamie", "Les lunettes blanches", "La pose, les lunettes et le foulard", "Sur les marches",
+      "La silhouette sur les marches",
+    ],
+  },
+  "1176114060": {
+    caption: "Lumière sous l’eau et reflets du verre",
+    titles: [
+      "Les papys sous le faisceau", "Les deux papys sous l’eau", "Une partie de cartes sous l’eau", "La bouteille de Brindillette",
+      "Les reflets de la bouteille",
+    ],
+  },
+  "1172962666": {
+    caption: "Gestes et expressions de Mamie",
+    titles: [
+      "Mamie et son béret", "Le geste des lunettes", "Trois gestes avant la fête", "Mamie face caméra",
+      "Mamie devant la maison",
+    ],
+  },
+  "1159610980": {
+    caption: "Du visage à la rue enneigée",
+    titles: [
+      "Le visage de la pilote", "Le regard de la pilote", "Une moto lisible dans la neige", "La rue enneigée",
+      "La moto dans la ville",
+    ],
+  },
 };
 
 function studyElement(tag, className, text = '') {
@@ -142,18 +238,29 @@ function insertPortfolioStudy(item, film) {
   const filmLink = item.querySelector('.vitem-title');
   if (!film || !selection || !player || !filmLink) return;
 
-  const sheet = film.studies.find(study => study.title === selection.sheetTitle);
+  const plates = [...film.studies, ...film.variations].flatMap(sheet => sheet.items);
+  const items = selection.titles.map(title => plates.find(plate => plate.title === title)).filter(Boolean);
   const preview = studyElement('figure', 'film-study-preview');
   preview.id = 'etudes-' + id;
 
-  if (sheet?.items.length === 2) {
+  if (items.length) {
     const images = studyElement('div', 'film-study-images');
-    images.append(...sheet.items.map(studyImage));
+    const midpoint = Math.ceil(items.length / 2);
+    for (const group of [items.slice(0, midpoint), items.slice(midpoint)]) {
+      if (!group.length) continue;
+      const row = studyElement('div', 'film-study-image-row');
+      row.append(...group.map(plate => {
+        const image = studyImage(plate);
+        image.style.setProperty('--study-ratio', plate.width / plate.height);
+        return image;
+      }));
+      images.append(row);
+    }
     preview.append(images);
   }
 
   const caption = studyElement('figcaption', 'film-study-caption');
-  if (sheet?.items.length === 2) caption.append(studyElement('span', '', selection.caption));
+  if (items.length) caption.append(studyElement('span', '', selection.caption));
   const linkLabel = 'Voir le carnet de réalisation';
   const link = studyElement('a', '', linkLabel);
   link.href = filmLink.href + '#' + preview.id;

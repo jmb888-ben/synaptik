@@ -147,8 +147,13 @@ main > #creations {
   white-space:nowrap!important;
 }
 #creations .portfolio-intro {
+  width:100%!important;
+  max-width:none!important;
   padding-bottom:0!important;
   margin-bottom:0!important;
+}
+#creations .portfolio-intro p {
+  max-width:none!important;
 }
 @media(max-width:700px) {
   #creations h2.vtitle {
