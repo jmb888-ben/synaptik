@@ -154,3 +154,70 @@
     transition-duration: .01ms !important;
   }
 }
+
+/* Editorial service overview adapted to Synaptik's production focus. */
+.offerings-section {
+  padding: clamp(82px, 10vw, 144px) 0;
+  border-top: 1px solid var(--syn-line, rgba(227,240,244,.14));
+  background: var(--syn-ink, #080b0d);
+}
+.offerings-inner { width: min(1120px, calc(100% - 48px)); margin: 0 auto; }
+.offerings-heading { margin: 0 0 clamp(44px, 6vw, 78px); }
+.offerings-eyebrow {
+  margin: 0 0 18px;
+  color: var(--syn-accent, #86d8e4);
+  font: 500 .75rem/1.5 "IBM Plex Mono", "Space Mono", monospace;
+  letter-spacing: .14em;
+}
+.offerings-heading h2 {
+  max-width: 1050px;
+  margin: 0;
+  color: var(--syn-copy, #f0f4f5);
+  font-size: clamp(2.5rem, 5.8vw, 5.6rem);
+  line-height: .98;
+  letter-spacing: -.065em;
+  font-weight: 550;
+}
+.offerings-heading h2 span { color: var(--syn-accent, #86d8e4); }
+.offerings-list { margin: 0; padding: 0; list-style: none; }
+.offering-row {
+  display: grid;
+  grid-template-columns: 90px minmax(280px, .82fr) minmax(0, 1.18fr);
+  align-items: start;
+  gap: clamp(22px, 4vw, 52px);
+  padding: clamp(28px, 4vw, 48px) 0;
+  border-top: 1px solid var(--syn-line, rgba(227,240,244,.14));
+}
+.offering-number {
+  padding-top: 7px;
+  color: var(--syn-muted, #a6b1b5);
+  font: 500 .84rem/1.4 "IBM Plex Mono", "Space Mono", monospace;
+  letter-spacing: .16em;
+}
+.offering-row h3 {
+  margin: 0;
+  color: var(--syn-copy, #f0f4f5);
+  font-size: clamp(1.7rem, 3vw, 2.8rem);
+  line-height: 1.04;
+  letter-spacing: -.055em;
+  font-weight: 550;
+}
+.offering-row > p {
+  max-width: 62ch;
+  margin: 0;
+  color: var(--syn-muted, #a6b1b5);
+  font-size: clamp(1rem, 1.35vw, 1.18rem);
+  line-height: 1.72;
+}
+@media (max-width: 760px) {
+  .offerings-inner { width: min(calc(100% - 36px), 560px); }
+  .offerings-heading h2 { font-size: clamp(2.2rem, 9.5vw, 3.7rem); }
+  .offering-row {
+    grid-template-columns: 42px minmax(0, 1fr);
+    gap: 10px 18px;
+    padding: 26px 0 30px;
+  }
+  .offering-number { grid-row: 1 / span 2; padding-top: 5px; }
+  .offering-row h3 { font-size: clamp(1.65rem, 7vw, 2.15rem); }
+  .offering-row > p { grid-column: 2; font-size: 1rem; }
+}
