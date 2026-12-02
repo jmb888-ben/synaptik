@@ -105,6 +105,8 @@
 <link rel="stylesheet" href="/motion-phase3.css?v=20261124-1"/>
 <link rel="stylesheet" href="/synaptik-final.css?v=20261124-creations-first"/>
 <link rel="stylesheet" href="/etudes.css?v=atelier-montage-2">
+<link rel="stylesheet" href="/home-hero.css?v=20261202-1"/>
+<link rel="stylesheet" href="/studio-production.css?v=20261202-1"/>
 </head>
 <body class="motion-live">
 <a class="skip-link" href="#main-content">Aller au contenu</a>
@@ -113,44 +115,123 @@
 <nav class="restored-nav" aria-label="Navigation principale" data-sp-nav><a class="nlogo" href="#top" aria-label="Synaptik — Accueil"><img class="nav-brand-logo" src="assets/synaptik-logo-cropped.svg" alt="Synaptik AI Studio" width="851" height="193" decoding="async" fetchpriority="high"/><span id="nlf" style="display:none" aria-hidden="true">SYNAPTIK</span></a><button class="sp-nav-toggle" type="button" aria-controls="sp-main-links" aria-expanded="false" hidden>Menu</button><ul class="nlinks sp-nav-links" id="sp-main-links"><li><a href="#creations">Créations</a></li><li><a href="#reel">Reel</a></li><li><a href="#about">Studio</a></li><li><a href="#tarifs">Tarifs</a></li><li><a href="#services" aria-label="Voir les services">Services</a></li><li><a href="#videos" aria-label="Voir tous les films">Films</a></li><li><a href="#contact" aria-label="Aller au contact">Contact</a></li></ul></nav>
 <div class="nav-layout-spacer" aria-hidden="true"></div>
 <main id="main-content">
-<span id="top" class="hero-anchor" aria-hidden="true"></span><div class="landing-hero">
-  <div class="landing-corners" aria-hidden="true"></div>
-
-  <div class="landing-boot">
-    <div class="landing-boot-title"><span class="landing-boot-square"></span><span>SYNAPTIK / SYSTEM BOOT</span></div>
-    <div class="landing-boot-row bl"><span>SYN://INIT</span><span>OK</span></div>
-    <div class="landing-boot-row bl"><span>SYN://LOAD_MODULES</span><span>OK</span></div>
-    <div class="landing-boot-row bl"><span>SYN://GEN_AI_CORE v4.1.0</span><span>OK</span></div>
-    <div class="landing-boot-row bl"><span>SYN://NEURAL_RENDERER</span><span>OK</span></div>
-    <div class="landing-boot-row bl"><span>SYN://VISION_PIPELINE</span><span>OK</span></div>
-    <div class="landing-boot-row bl"><span>SYN://CREATIVE_ENGINE</span><span class="landing-running">RUNNING</span></div><div class="landing-boot-progress" aria-hidden="true"><span></span></div>
-  </div>
-
-
-  <div class="landing-copy">
-    <h1><span>LA</span> <span>DA</span> <span>DE</span> <span>L’<span class="editorial-accent">IA</span></span></h1>
-    <div class="landing-role"><span>Films publicitaires</span> <span>·</span> <span>Brand content</span> <span>·</span> <span><span class="editorial-accent">IA</span> générative</span></div>
-    <div class="landing-tagline"><span class="landing-tagline-line">Les moyens de <span class="editorial-accent">production</span> évoluent.</span> <span class="landing-tagline-line">La direction reste <span class="editorial-accent landing-tagline-emphasis">artistique</span>.</span></div>
-
-    <div class="landing-actions">
-      <a href="#reel" class="landing-btn landing-btn-primary" onclick="openOverlay('1223586438', this); return false;" aria-label="Lire le reel Synaptik de 60 secondes"><span class="landing-play">▶</span><span>Voir le reel</span><span>→</span></a>
-      <a href="#contact" class="landing-btn landing-btn-secondary"><span>Parler d’un projet</span><span>→</span></a>
-      <a href="#tarifs" class="landing-btn landing-btn-secondary"><span>Voir les tarifs</span><span>→</span></a>
+<span id="top" class="hero-anchor" aria-hidden="true"></span>
+<header class="home-hero">
+  <div class="home-hero-visual">
+    <div class="home-hero-inner home-hero-display">
+      <div class="home-hero-boot" aria-hidden="true">
+        <p class="home-hero-boot-title">Synaptik / System Boot</p>
+        <dl class="home-hero-boot-log">
+          <div><dt>SYN://INIT</dt><dd>OK</dd></div>
+          <div><dt>SYN://LOAD_MODULES</dt><dd>OK</dd></div>
+          <div><dt>SYN://GEN_AI_CORE v4.1.0</dt><dd>OK</dd></div>
+          <div><dt>SYN://NEURAL_RENDERER</dt><dd>OK</dd></div>
+          <div><dt>SYN://VISION_PIPELINE</dt><dd>OK</dd></div>
+        </dl>
+        <div class="home-hero-boot-status"><span>SYN://CREATIVE_ENGINE</span><span>RUNNING</span></div>
+      </div>
+      <img class="home-hero-art" src="/assets/hud/hero-vitruvian-reference.png" alt="Homme de Vitruve en filaire cyan, entouré de vues techniques et d’un X-wing" width="3840" height="2160" decoding="async" fetchpriority="high"/>
     </div>
   </div>
-
-  <div class="landing-visual" aria-label="Schéma filaire de l’Homme de Vitruve">
-    <img src="./assets/hud/hero-vitruvian-reference.png" alt="Homme de Vitruve en filaire cyan, entouré de vues techniques et d’un X-wing" width="3840" height="2160" decoding="async" fetchpriority="high" draggable="false"/>
+  <div class="home-hero-inner home-hero-copy">
+    <h1>LA DA DE <span class="home-hero-title-end">L’<span class="editorial-accent">IA</span></span></h1>
+    <p>Studio de réalisation et de production en IA générative</p>
+    <a class="home-hero-reel" href="#reel" onclick="if (typeof openOverlay === 'function') { openOverlay('1223586438', this); return false; }">
+      <span class="home-hero-play" aria-hidden="true"></span>
+      Voir le Reel <span class="home-hero-reel-duration">60 s</span>
+    </a>
   </div>
-
-  <div class="landing-bottom-tech" aria-hidden="true">
-    <span>// CREATIVE &nbsp;·&nbsp; AI &nbsp;·&nbsp; FILM &nbsp;·&nbsp; HYBRID</span>
-    <span>TC&nbsp;&nbsp;00:00:00:00&nbsp;&nbsp;&nbsp;&nbsp;||||||||||||</span>
-  </div>
-</div>
+</header>
 <section id="creations" aria-label="Créations"><div class="snum">01</div><div class="shdr reveal"><span class="stag">Créations</span><div class="sl"></div><span class="sidx">SECTION_01</span></div><h2 class="vtitle">Des <span class="editorial-accent">films</span>, pas des démos.</h2><div class="abody portfolio-intro reveal"><p>Publicité, fiction, brand content ou expérimentation : chaque projet part d’une intention de mise en scène.</p><p><strong>L’<span class="editorial-accent">IA</span> est au service du film, pas l’inverse.</strong></p></div></section>
 <section id="reel" aria-label="Reel principal Synaptik"><div class="snum">02</div><div class="shdr reveal"><span class="stag">Reel</span><div class="sl"></div><span class="sidx">SECTION_02</span></div><div class="reel-intro reveal"><span class="reel-kicker">Reel principal</span><span class="reel-note">60 sec · Réalisation · Direction artistique · IA générative</span></div><div id="reel-feed"><div class="vitem" data-film="1223586438"><div class="vitem-num">01</div><div class="vitem-meta"><span class="vitem-idx">FILE_01.MP4</span><a class="vitem-title" href="/films/synaptik-reel/" aria-label="Voir la fiche Synaptik Reel">Synaptik Reel</a><span class="vitem-tag">VIMEO</span></div><div class="video-frame"><span class="video-ruler video-ruler--top" aria-hidden="true"></span><span class="video-ruler video-ruler--right" aria-hidden="true"></span><span class="video-ruler video-ruler--bottom" aria-hidden="true"></span><span class="video-ruler video-ruler--left" aria-hidden="true"></span><div class="vwrap" data-id="1223586438"><img class="vposter" src="/assets/posters/1223586438.jpg" alt="" width="960" height="540" loading="eager" decoding="async" fetchpriority="high"/><a class="voverlay" href="/films/synaptik-reel/" aria-label="Lire Synaptik Reel" onclick="if (typeof openOverlay === 'function') { openOverlay('1223586438', this); return false; }"><div class="vscan"></div><div class="pring"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M7 4l14 8-14 8V4z" fill="white"/></svg></div><span class="watch-cue">Voir le film · avec le son →</span></a></div></div><div class="vitem-desc syn-film-description"><div class="vitem-desc-text"><strong class="syn-film-category">Showreel · 60 secondes</strong><span class="syn-film-summary">Une minute de réalisation, de direction artistique et de création en IA générative : publicité, fiction et recherche visuelle.</span></div><a class="vitem-ext syn-film-more" href="/films/synaptik-reel/">Découvrir le projet <span aria-hidden="true">↗</span></a></div></div></div><div class="mid-cta reveal"><span class="mid-cta-copy">Un projet à réaliser ?</span><a href="#contact" class="mid-cta-link">Parlons-en →</a></div></section>
-<section id="about"><div class="snum">03</div><div class="shdr reveal"><span class="stag">Studio</span><div class="sl"></div><span class="sidx">SECTION_03</span></div><h2 style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap">Synaptik — Studio IA générative fondé par Jim Ben Soussan</h2><div class="agrid"><div><div class="albl">25 ANS DE RÉALISATION. L’<span class="editorial-accent">IA</span> COMME NOUVEL OUTIL.</div><div class="abody reveal"><p><strong>Synaptik est un studio de création et de réalisation en IA générative fondé par le réalisateur <a href="/jim-ben-soussan/">Jim Ben Soussan</a>.</strong></p><p><strong>Le studio fonctionne à géométrie variable : chaque projet réunit une équipe sur mesure d’artistes IA et de spécialistes de l’image, de la postproduction et du son.</strong></p><p>Après plus de 25 ans à réaliser pour le cinéma et la télévision, Jim Ben Soussan met aujourd’hui cette expérience au service de films conçus avec les nouveaux outils génératifs.</p><p>Des <strong>Carnets de Monsieur Manatane</strong> avec Benoît Poelvoorde à la mise en place de <strong>Soda (M6)</strong> ou <strong>José (OCS)</strong>, de la publicité au long métrage, la continuité reste la même : raconter, diriger et fabriquer des images.</p><p>Cette expérience, qu’il continue de mettre au service de <strong>Groland (Canal+)</strong> depuis près de 25 ans, constitue le socle de Synaptik : <strong>la mise en scène d’abord, l’outil ensuite.</strong></p><p><strong><a href="/jim-ben-soussan/">JIM BEN SOUSSAN</a></strong><br/>Réalisateur · Fondateur de Synaptik</p><p><a href="/studio-ia-generative/">En savoir plus sur le studio IA générative →</a></p></div></div><div class="statblock reveal" style="transition-delay:.15s"><div class="strow"><span class="stkey">// EXPÉRIENCE</span><span class="stval">25<span class="stunit">+ ANS</span></span></div><div class="strow"><span class="stkey">// CHAÎNES &amp; STUDIOS</span><span class="stval" style="font-size:1.2rem">CANAL+ · M6 · OCS · STUDIOCANAL</span></div><div class="strow"><span class="stkey">// PARCOURS</span><span class="stval" style="font-size:1.2rem">CINÉMA · TÉLÉVISION · PUBLICITÉ</span></div></div></div><div class="cred-strip reveal" aria-label="Repères de parcours"><span class="cred-label">Repères</span><div class="cred-items"><span>Canal+ · Groland · Manatane</span><span>M6 · Soda</span><span>OCS · José</span><span>Studiocanal · Long métrage</span></div></div></section>
+<section id="about" aria-labelledby="studio-title"><div class="snum">03</div><div class="shdr reveal"><span class="stag">Studio</span><div class="sl"></div><span class="sidx">SECTION_03</span></div><h2 id="studio-title" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap">Synaptik — Studio IA générative fondé par Jim Ben Soussan</h2><div class="agrid"><div><div class="albl">25 ANS DE RÉALISATION. L’<span class="editorial-accent">IA</span> COMME NOUVEL OUTIL.</div><div class="abody reveal">
+  <p>Synaptik est un studio de réalisation et de production en IA générative fondé par <a href="/jim-ben-soussan/">Jim Ben Soussan</a>, réalisateur pour le cinéma, la télévision et la publicité depuis plus de 25 ans.</p>
+  <p>Chaque film réunit une équipe sur mesure d’artistes IA et de spécialistes de l’image, du son et de la postproduction.</p>
+  <p><a href="/studio-ia-generative/">En savoir plus sur le Studio</a></p>
+</div></div><div class="statblock reveal" style="transition-delay:.15s"><div class="strow"><span class="stkey">// EXPÉRIENCE</span><span class="stval">25<span class="stunit">+ ANS</span></span></div><div class="strow"><span class="stkey">// CHAÎNES &amp; STUDIOS</span><span class="stval" style="font-size:1.2rem">CANAL+ · M6 · OCS · STUDIOCANAL</span></div><div class="strow"><span class="stkey">// PARCOURS</span><span class="stval" style="font-size:1.2rem">CINÉMA · TÉLÉVISION · PUBLICITÉ</span></div></div></div><div class="cred-strip reveal" aria-label="Repères de parcours"><span class="cred-label">Repères</span><div class="cred-items"><span>Canal+ · Groland · Manatane</span><span>M6 · Soda</span><span>OCS · José</span><span>Studiocanal · Long métrage</span></div></div>
+<div id="studio-production" class="studio-production">
+  <div class="studio-offerings">
+    <h3 id="offerings-title">Ce qu’on <span>produit</span></h3>
+    <ul class="offerings-list" role="list">
+      <li class="offering-row">
+        <h4>Films publicitaires</h4>
+        <p>Films de marque, teasers et formats sociaux, de l’écriture à la réalisation.</p>
+      </li>
+      <li class="offering-row">
+        <h4>Fiction et formats originaux</h4>
+        <p>Des personnages, des univers et des récits pour des séries et des films courts.</p>
+      </li>
+      <li class="offering-row">
+        <h4>Production hybride</h4>
+        <p>Tournage, séquences générées et postproduction, selon les besoins du film.</p>
+      </li>
+    </ul>
+  </div>
+  <p class="studio-offer-link"><a href="#tarifs">Voir les tarifs <span aria-hidden="true">↓</span></a></p>
+  <div class="workflow-process" data-workflow>
+    <h3 id="workflow-title">Du brief à la <span>livraison</span></h3>
+    <div class="workflow-timeline">
+      <div class="workflow-track" aria-hidden="true" hidden>
+        <span class="workflow-track-base"></span>
+        <span class="workflow-track-fill"></span>
+        <span class="workflow-marker"></span>
+      </div>
+      <ol class="workflow-steps" role="list">
+        <li class="workflow-step" data-workflow-step>
+          <span class="workflow-node" aria-hidden="true">01</span>
+          <div class="workflow-copy">
+            <h4>Brief et intention</h4>
+            <p>On définit ensemble l’intention du film, son public, son format, son périmètre et son budget.</p>
+          </div>
+        </li>
+        <li class="workflow-step" data-workflow-step>
+          <span class="workflow-node" aria-hidden="true">02</span>
+          <div class="workflow-copy">
+            <h4>Concept et écriture</h4>
+            <p>On développe le concept, le scénario et le découpage du film.</p>
+          </div>
+        </li>
+        <li class="workflow-step" data-workflow-step>
+          <span class="workflow-node" aria-hidden="true">03</span>
+          <div class="workflow-copy">
+            <h4>Casting et bible visuelle</h4>
+            <p>On définit les personnages, les voix, les décors, les costumes et la lumière.</p>
+          </div>
+        </li>
+        <li class="workflow-step" data-workflow-step>
+          <span class="workflow-node" aria-hidden="true">04</span>
+          <div class="workflow-copy">
+            <h4>Prévisualisation et validation</h4>
+            <p>On valide le cadre, le ton et la mise en scène sur des images clés et des plans tests.</p>
+          </div>
+        </li>
+        <li class="workflow-step" data-workflow-step>
+          <span class="workflow-node" aria-hidden="true">05</span>
+          <div class="workflow-copy">
+            <h4>Production et direction</h4>
+            <p>On dirige le jeu, les mouvements et les raccords des plans générés ou tournés.</p>
+          </div>
+        </li>
+        <li class="workflow-step" data-workflow-step>
+          <span class="workflow-node" aria-hidden="true">06</span>
+          <div class="workflow-copy">
+            <h4>Montage et postproduction</h4>
+            <p>Montage, compositing, étalonnage et mixage donnent au film sa forme finale.</p>
+          </div>
+        </li>
+        <li class="workflow-step" data-workflow-step>
+          <span class="workflow-node" aria-hidden="true">07</span>
+          <div class="workflow-copy">
+            <h4>Master et livraison</h4>
+            <p>On livre le master et les déclinaisons convenues, prêts à diffuser.</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </div>
+  <p class="studio-budget-note">Le budget se précise à partir du découpage, des moyens de production et des livrables.</p>
+</div>
+</section>
 <!-- SYNAPTIK PRICING START -->
 <section class="syn-pricing" id="tarifs" aria-labelledby="sp-heading">
     <div class="sp-container">
@@ -306,92 +387,7 @@
 <footer><span class="fm">&#169; <span id="yr"></span> SYNAPTIK &#8212; PARIS, FR</span><ul class="flinks"><li><a href="#creations">Créations</a></li><li><a href="/films/synaptik-reel/">Reel</a></li><li><a href="/studio-ia-generative/">Studio IA</a></li><li><a href="/jim-ben-soussan/">Jim Ben Soussan</a></li><li><a href="/tarifs/">Tarifs</a></li><li><a href="#videos" aria-label="Voir tous les films">Films</a></li><li><a href="https://www.instagram.com/synaptikstudio/" target="_blank" rel="noopener noreferrer" aria-label="Instagram Synaptik Studio — ouvre un nouvel onglet">Instagram</a></li><li><a href="#contact" aria-label="Aller au contact">Contact</a></li></ul><span class="fm">SYNAPTIKSTUDIO.FR</span></footer>
 <script src="script.js?v=20261124-studio-after-reel" defer></script>
 <script src="/tarifs.js?v=20261201-1" defer></script>
-<script>
-(() => {
-  const title = document.querySelector('.landing-copy h1');
-  const copy = title.parentElement;
-
-  function alignTitle() {
-    const tagline = copy.querySelector('.landing-tagline');
-    const measureText = document.createElement('span');
-    measureText.className = 'landing-tagline-measure';
-    measureText.textContent = tagline.innerText.replace(/\s+/g, ' ');
-    copy.append(measureText);
-    const measure = measureText.getBoundingClientRect().width;
-    measureText.remove();
-    const bounds = title.getBoundingClientRect();
-    if (bounds.width) {
-      const role = document.querySelector('.landing-role');
-      const context = document.createElement('canvas').getContext('2d');
-      const glyphInset = (element, character, edge) => {
-        const style = getComputedStyle(element);
-        context.font = `${style.fontWeight} ${style.fontSize} ${style.fontFamily}`;
-        const glyph = context.measureText(character);
-        return edge === 'left' ? -glyph.actualBoundingBoxLeft :
-          glyph.width - glyph.actualBoundingBoxRight + (parseFloat(style.letterSpacing) || 0);
-      };
-      const copyLeft = copy.getBoundingClientRect().left;
-      const left = bounds.left + glyphInset(title.firstElementChild, 'L', 'left') / 1.2;
-      title.firstElementChild.style.marginInlineStart =
-        `${left - bounds.left - glyphInset(title.firstElementChild, 'L', 'left')}px`;
-      const titleWidth = Math.min(measure * 1.1, innerWidth - copyLeft * 2);
-      const rightInset = glyphInset(title.lastElementChild, 'A', 'right');
-      const originalTracking = -.075 * parseFloat(getComputedStyle(title).fontSize) / 1.2;
-      const right = copyLeft + titleWidth - rightInset / 1.2 - originalTracking;
-      copy.style.setProperty('--landing-title-width', `${right + rightInset - bounds.left}px`);
-      copy.style.setProperty('--landing-block-offset', `${left - copyLeft}px`);
-      copy.style.setProperty('--landing-block-width', `${right - left}px`);
-      const [firstLine, secondLine] = tagline.children;
-      const emphasis = secondLine.querySelector('.landing-tagline-emphasis');
-      emphasis.style.removeProperty('font-size');
-      tagline.style.removeProperty('--landing-line-size');
-      const availableWidth = innerWidth >= 901 ? right - left : tagline.clientWidth;
-      const longestLine = Math.max(...Array.from(tagline.children, line => {
-        line.style.textAlignLast = 'left';
-        const text = document.createRange();
-        text.selectNodeContents(line);
-        const width = text.getBoundingClientRect().width;
-        line.style.removeProperty('text-align-last');
-        return width;
-      }));
-      if (longestLine && availableWidth > 0) {
-        const size = parseFloat(getComputedStyle(tagline).fontSize);
-        tagline.style.setProperty('--landing-line-size', `${size * Math.min(2, (availableWidth - 1) / longestLine)}px`);
-      }
-      const naturalWidth = line => {
-        line.style.textAlignLast = 'left';
-        const width = document.createRange();
-        width.selectNodeContents(line);
-        const result = width.getBoundingClientRect().width;
-        line.style.removeProperty('text-align-last');
-        return result;
-      };
-      const gapCount = line => line.textContent.trim().split(/\s+/).length - 1;
-      const extraPerGap = (availableWidth - naturalWidth(firstLine)) / gapCount(firstLine);
-      const target = availableWidth - extraPerGap * gapCount(secondLine);
-      const current = naturalWidth(secondLine);
-      const size = parseFloat(getComputedStyle(emphasis).fontSize);
-      const wordWidth = emphasis.getBoundingClientRect().width;
-      if (wordWidth && target > current) {
-        emphasis.style.fontSize = `${size * (1 + (target - current) / wordWidth)}px`;
-      }
-      for (const line of [role]) {
-        const first = line.firstElementChild;
-        const last = line.lastElementChild;
-        const start = left - glyphInset(first, first.textContent[0], 'left');
-        const end = right + glyphInset(last, last.textContent.slice(-1), 'right');
-        line.style.setProperty('--landing-role-offset', `${start - copyLeft}px`);
-        line.style.setProperty('--landing-role-width', `${end - start}px`);
-      }
-    }
-  }
-
-  const observer = new ResizeObserver(alignTitle);
-  observer.observe(title);
-  window.addEventListener('resize', alignTitle);
-  document.fonts.ready.then(alignTitle);
-})();
-</script>
+<script src="/studio-production.js?v=20261202-1" defer></script>
 <script>
 (function(){
   function startSynaptikMotion(){
