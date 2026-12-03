@@ -1,0 +1,41 @@
+function alignBandeTypography() {
+  const title = document.querySelector('.hero-proto--bande h1');
+  if (!title) return;
+  const formats = title.nextElementSibling;
+  const tagline = document.querySelector('.proto-bande-slogan .landing-tagline');
+  const context = document.createElement('canvas').getContext('2d');
+
+  function inkInset(element, character, edge) {
+    const style = getComputedStyle(element);
+    context.font = `${style.fontWeight} ${style.fontSize} ${style.fontFamily}`;
+    const ink = context.measureText(character);
+    return edge === 'start'
+      ? -ink.actualBoundingBoxLeft
+      : ink.width - ink.actualBoundingBoxRight + (Number.parseFloat(style.letterSpacing) || 0);
+  }
+
+  function adjust() {
+    if (!title.isConnected) return;
+    const first = title.firstElementChild;
+    const last = title.lastElementChild;
+    const origin = title.getBoundingClientRect().left;
+    const titleLeft = first.getBoundingClientRect().left + inkInset(first, 'L', 'start');
+    const titleRight = last.getBoundingClientRect().right - inkInset(last, 'A', 'end');
+    const formatsLeft = titleLeft - inkInset(formats.firstElementChild, 'F', 'start');
+    const formatsRight = titleRight + inkInset(formats.lastElementChild, 'e', 'end');
+    const taglineLeft = titleLeft - inkInset(tagline.firstElementChild, 'L', 'start');
+    formats.style.setProperty('--bande-role-offset', `${formatsLeft - origin}px`);
+    formats.style.setProperty('--bande-role-width', `${formatsRight - formatsLeft}px`);
+    tagline.style.setProperty('--bande-slogan-left', `${taglineLeft - origin}px`);
+    const secondLine = tagline.lastElementChild;
+    const secondLineRight = titleRight + inkInset(secondLine, '.', 'end');
+    secondLine.style.setProperty('--bande-slogan-second-width', `${secondLineRight - taglineLeft}px`);
+  }
+
+  new ResizeObserver(adjust).observe(title);
+  document.fonts.ready.then(adjust);
+  adjust();
+}
+
+
+alignBandeTypography();

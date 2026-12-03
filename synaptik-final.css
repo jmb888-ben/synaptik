@@ -77,7 +77,7 @@
 .syn-project-thumb img{display:block;width:100%;height:100%;object-fit:contain;object-position:center}
 .syn-project-play{position:absolute;right:12px;bottom:12px;display:grid;place-items:center;width:34px;height:34px;border:1px solid rgba(220,242,244,.6);border-radius:50%;background:rgba(0,0,0,.62);font-size:12px;color:#eef4f4;pointer-events:none}
 .syn-project-category{margin:5px 16px 0;font:400 10px/1.5 "IBM Plex Mono",monospace;letter-spacing:.03em;color:var(--syn-accent,#72d8dc)}
-.syn-project-name{display:flex;justify-content:space-between;align-items:baseline;gap:6px;margin:0 16px;font:500 clamp(17px,1.8vw,22px)/1.25 var(--type-editorial,"itc-avant-garde-gothic-pro",Arial,sans-serif);overflow-wrap:anywhere}
+.syn-project-name{display:flex;justify-content:space-between;align-items:baseline;gap:6px;margin:0 16px;font:500 clamp(17px,1.8vw,22px)/1.25 var(--type-editorial,"itc-avant-garde-gothic-pro",Arial,sans-serif);overflow-wrap:normal}
 .syn-project-name>span{font-size:14px;color:var(--syn-accent,#72d8dc);flex-shrink:0}
 .syn-project-caption{margin:0 16px;color:#c3ced1;font:400 14px/1.55 var(--type-editorial,"itc-avant-garde-gothic-pro",Arial,sans-serif)}
 .syn-film-index .seo-hero{padding-bottom:36px!important}
@@ -141,19 +141,81 @@ main > #creations {
   scroll-margin-top:84px;
 }
 #creations h2.vtitle {
+  max-width:none;
   padding-inline:2.5rem!important;
   margin-bottom:1.5rem!important;
+  white-space:nowrap!important;
 }
 #creations .portfolio-intro {
+  width:100%!important;
+  max-width:none!important;
   padding-bottom:0!important;
   margin-bottom:0!important;
 }
+#creations .portfolio-intro p {
+  max-width:none!important;
+}
 @media(max-width:700px) {
-  #creations h2.vtitle { padding-inline:1rem!important; }
+  #creations h2.vtitle {
+    padding-inline:1rem!important;
+    font-size:min(var(--type-display), 7.2vw)!important;
+  }
 }
 /* Fit the seventh link without changing the existing mobile menu. */
 @media(min-width:801px) and (max-width:1250px) {
   .restored-nav .nlinks { gap:clamp(8px,1.25vw,18px)!important; }
   .restored-nav .nlinks a { font-size:clamp(.75rem,1.18vw,.95rem)!important; }
   .restored-nav { gap:16px; padding-inline:clamp(16px,2.5vw,32px)!important; }
+}
+
+/* Neutral editorial type on the homepage. The technical hero stays separate. */
+.home-hero-text .landing-copy h1,
+.home-hero-text .landing-copy h1 .editorial-accent,
+.home-hero-text .landing-tagline-emphasis,
+#main-content .editorial-accent,
+#tarifs #sp-heading > span,
+#tarifs #sp-faq-title > span,
+#about .studio-production h3 > span,
+#about .studio-intro a,
+#about .studio-offer-link a,
+#reel .mid-cta-link,
+#vfeed .syn-film-description .syn-film-more {
+  color: #f5f5f5 !important;
+}
+
+.home-hero-text .landing-role,
+#main-content .home-hero-text .landing-role .editorial-accent,
+.home-hero-text .landing-tagline,
+#main-content .home-hero-text .landing-tagline .editorial-accent:not(.landing-tagline-emphasis),
+#services .svcrow .sn,
+#services .svcrow .scat,
+#vfeed .syn-film-category,
+#vfeed .syn-film-summary {
+  color: #bdbdbd !important;
+}
+
+.home-hero-text .landing-actions .landing-btn-primary {
+  background: #f5f5f5 !important;
+  border-color: #f5f5f5 !important;
+  color: #161616 !important;
+}
+
+.home-hero-text .landing-actions .landing-play {
+  color: currentColor !important;
+}
+
+#about .studio-intro a,
+#about .studio-offer-link a {
+  text-decoration-color: #9c9c9c;
+}
+
+#about .studio-intro a:hover,
+#about .studio-offer-link a:hover {
+  text-decoration-color: currentColor;
+}
+
+@media (max-width: 700px) {
+  .syn-film-index .syn-project-name { display: block; }
+  .syn-film-index .syn-project-name > span { display: inline-block; margin-inline-start: .45em; }
+  .syn-film-page .syn-watch-heading h1 { overflow-wrap: normal; }
 }

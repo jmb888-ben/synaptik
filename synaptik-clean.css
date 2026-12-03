@@ -308,12 +308,16 @@ h2.vtitle{
 .vwrap{border:1px solid rgba(114,216,220,.18)!important}
 
 /* Graduated frames: independent decoration outside the image. */
+.vitem{
+  --film-frame-width:min(calc(100% - 24px),calc(88vh * 16 / 9 + 80px));
+  --film-frame-padding:40px;
+}
 .video-frame{
   --frame-ink:rgba(160,240,241,.86);
   --ruler-ink:rgba(114,216,220,.55);
   position:relative;box-sizing:border-box;
-  width:min(calc(100% - 24px),calc(88vh * 16 / 9 + 80px));
-  min-width:0;padding:40px;margin:0 auto;
+  width:var(--film-frame-width);
+  min-width:0;padding:var(--film-frame-padding);margin:0 auto;
 }
 .video-frame::before,.video-frame::after{
   content:"";position:absolute;pointer-events:none;
@@ -379,10 +383,10 @@ h2.vtitle{
 }
 .video-frame .vwrap::before,.video-frame .vwrap::after{display:none!important}
 @media(min-width:701px) and (max-width:1100px){
-  .video-frame{width:min(calc(100% - 24px),calc(72vh * 16 / 9 + 80px))}
+  .vitem{--film-frame-width:min(calc(100% - 24px),calc(72vh * 16 / 9 + 80px))}
 }
 @media(max-width:700px){
-  .video-frame{width:calc(100% - 16px);padding:30px}
+  .vitem{--film-frame-width:calc(100% - 16px);--film-frame-padding:30px}
   .video-frame::after{inset:13px}
   .video-ruler--top,.video-ruler--bottom{left:36px;right:36px;height:8px}
   .video-ruler--left,.video-ruler--right{top:36px;bottom:36px;width:8px}

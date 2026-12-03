@@ -1,0 +1,94 @@
+.home-hero-visual {
+  max-height: var(--home-hero-visible-height, none);
+  overflow: clip;
+}
+
+.home-hero-visual .landing-bottom-tech {
+  display: none;
+}
+
+.home-hero > .home-hero-text {
+  height: auto !important;
+  min-height: 0 !important;
+  padding-block: 12px clamp(32px, 5vw, 72px) !important;
+  background: #000 !important;
+}
+
+.home-hero-text::before {
+  display: none !important;
+}
+
+.home-hero-text .landing-copy {
+  margin-top: 0 !important;
+  translate: none;
+}
+
+/* Keep the artwork anchored on the right, at 80% of its previous scale. */
+@media (min-width: 701px) {
+  .home-hero-visual .landing-visual img {
+    transform: scale(.9614) !important;
+  }
+}
+
+.home-hero-text .landing-copy .landing-actions {
+  display: flex !important;
+  flex-flow: row wrap !important;
+  justify-content: flex-start !important;
+  width: max-content;
+  max-width: 100%;
+  gap: 10px !important;
+}
+
+.home-hero-text .landing-actions .landing-btn {
+  flex: 0 0 auto;
+  width: max-content !important;
+  min-width: 0 !important;
+  min-height: 44px;
+  height: 44px;
+  padding-inline: .85rem !important;
+  display: inline-flex;
+  gap: .55rem;
+  white-space: nowrap;
+}
+
+.home-hero-text .landing-actions .landing-btn > span {
+  font-size: 1em;
+  white-space: nowrap;
+}
+
+.home-hero-text .landing-actions .landing-play {
+  color: currentColor !important;
+}
+
+@media (max-width: 700px) {
+  .home-hero-visual > .landing-hero {
+    height: auto !important;
+    min-height: 0 !important;
+    display: flex !important;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 14px 1rem 0 !important;
+    gap: 8px;
+  }
+
+  .home-hero-visual .landing-boot {
+    position: relative !important;
+    inset: auto !important;
+    width: min(230px, 100%) !important;
+  }
+
+  .home-hero-visual .landing-visual {
+    order: 2;
+    align-self: center;
+    width: 96% !important;
+    margin: 0 !important;
+  }
+
+  .home-hero-text {
+    align-items: flex-start;
+  }
+
+  .home-hero-text .landing-copy {
+    width: 100% !important;
+  }
+}

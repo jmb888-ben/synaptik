@@ -2,6 +2,126 @@
 
 const studiesRoot = '/assets/etudes/';
 
+const portfolioStudySelections = {
+  "1232085603": {
+    caption: "Du visage au face-à-face",
+    titles: [
+      "Le visage du duelliste", "Le visage à contre-jour", "Les ombres vues du ciel", "L’homme en costume",
+      "L’œil avant le geste", "La distance entre les deux", "Étude des bottes",
+    ],
+  },
+  "1231054783": {
+    caption: "Un geste, plusieurs silhouettes",
+    titles: [
+      "Sous la visière", "La vallée", "Le visage du Mexicain", "Le couloir blanc",
+      "Le visage de l’homme dans la vallée", "Devant la chapelle", "La marche",
+    ],
+  },
+  "1227995438": {
+    caption: "Lumière et gestes du quotidien",
+    titles: [
+      "Le visage et la robe fleurie", "Le coffret fleuri", "L’attente à la fenêtre", "La danse au bord de l’eau",
+      "Le souffle sur le coffret", "La chambre aux volets clos", "Un rayon dans le grenier",
+    ],
+  },
+  "1208485503": {
+    caption: "Du geste à la trajectoire",
+    titles: [
+      "Le visage de Jil", "La poursuite en douze plans", "Le saut en contre-plongée", "Jil",
+      "Les mains sur le volant", "La Trans Am et le plateau", "La Trans Am par-dessus les toits",
+    ],
+  },
+  "1159611153": {
+    caption: "De l’effort au détail horloger",
+    titles: [
+      "L’effort de la sprinteuse", "Le voilier en appui", "Les reflets du cadran", "La sprinteuse",
+      "Le voilier sur ses foils", "Le cadran et la lumière", "La couronne de profil",
+    ],
+  },
+  "1184018270": {
+    caption: "Lumière, silhouettes et costumes",
+    titles: [
+      "La voix au micro", "La coiffe noire", "Le regard dans l’axe", "Le chanteur",
+      "La coiffe sculpturale", "Le regard frontal", "Donner un corps à la voix",
+    ],
+  },
+  "1195592669": {
+    caption: "Du rover à la canette",
+    titles: [
+      "Les roues dans la poussière", "La canette sur la Lune", "Le rover à l’horizon", "Le pilote sur le rover",
+      "Étude de la canette lunaire", "Le reflet dans la visière", "La canette à l’échelle de la Lune",
+    ],
+  },
+  "1195592668": {
+    caption: "Masques, matières et gestes",
+    portrait: true,
+    titles: [
+      "L’astronaute", "Le masque et la canette", "Le masque de toile", "Le tableau d’ensemble",
+      "Le geste de l’astronaute",
+    ],
+  },
+  "1244693830": {
+    caption: "Regards et mise en scène du procès",
+    titles: [
+      "Les regards à la barre", "Le maillet", "Étude de Saturnin à la barre", "Saturnin et l’interprète",
+      "Le président au maillet", "Saturnin à la barre", "Une barre à hauteur de canard",
+    ],
+  },
+  "1176114048": {
+    caption: "Pose et drapé en mouvement",
+    portrait: true,
+    titles: [
+      "Le kimono et la planche", "L’équilibre sur la planche", "Le tissu dessine le geste", "Le geste du kimono",
+      "La coiffe", "miniatures/recherches/spring-plan.jpg",
+    ],
+  },
+  "1212243448": {
+    caption: "Regards et lumière",
+    titles: [
+      "Les yeux vers l’écran", "Le soir de la rencontre", "Seule à la terrasse", "Le rendez-vous en ligne",
+      "La rencontre au graphite", "Le portrait à la fenêtre", "Un geste avant le premier mot",
+    ],
+  },
+  "1176641273": {
+    caption: "Silhouettes et matières des masques",
+    portrait: true,
+    titles: [
+      "Le masque de cuir", "Les coutures du masque", "Le masque au guidon", "Le masque de toile",
+      "Portrait au masque de cuir", "Le masque clair", "Le vélo porte les traces du décor",
+    ],
+  },
+  "1176271004": {
+    caption: "Silhouette et accessoires",
+    portrait: true,
+    titles: [
+      "Sur les marches", "Le profil de Mamie", "La pose, les lunettes et le foulard", "Les lunettes blanches",
+      "La silhouette sur les marches",
+    ],
+  },
+  "1176114060": {
+    caption: "Lumière sous l’eau et reflets du verre",
+    portrait: true,
+    titles: [
+      "La bouteille de Brindillette", "Les papys sous le faisceau", "Une partie de cartes sous l’eau", "Les deux papys sous l’eau",
+      "Les reflets de la bouteille",
+    ],
+  },
+  "1172962666": {
+    caption: "Gestes et expressions de Mamie",
+    titles: [
+      "Mamie face caméra", "Mamie et son béret", "Trois gestes avant la fête", "Le geste des lunettes",
+      "Mamie devant la maison",
+    ],
+  },
+  "1159610980": {
+    caption: "Du visage à la rue enneigée",
+    titles: [
+      "La rue enneigée", "Le visage de la pilote", "Une moto lisible dans la neige", "Le regard de la pilote",
+      "La moto dans la ville",
+    ],
+  },
+};
+
 function studyElement(tag, className, text = '') {
   const element = document.createElement(tag);
   if (className) element.className = className;
@@ -15,21 +135,25 @@ function studyLink(target, text) {
   return link;
 }
 
-function studyFigure(item) {
-  const figure = studyElement('figure', 'synaptik-etudes-figure');
-  const link = studyElement('a', 'synaptik-etudes-image');
+function studyImage(item) {
   const image = document.createElement('img');
-  link.href = studiesRoot + item.full;
-  link.target = '_blank';
-  link.rel = 'noopener';
-  link.setAttribute('aria-label', 'Agrandir ' + item.title + ' (nouvel onglet)');
   image.src = studiesRoot + item.src;
   image.alt = item.alt;
   image.loading = 'lazy';
   image.decoding = 'async';
   image.width = item.width;
   image.height = item.height;
-  link.append(image);
+  return image;
+}
+
+function studyFigure(item) {
+  const figure = studyElement('figure', 'synaptik-etudes-figure');
+  const link = studyElement('a', 'synaptik-etudes-image');
+  link.href = studiesRoot + item.full;
+  link.target = '_blank';
+  link.rel = 'noopener';
+  link.setAttribute('aria-label', 'Agrandir ' + item.title + ' (nouvel onglet)');
+  link.append(studyImage(item));
 
   const caption = document.createElement('figcaption');
   caption.append(studyElement('span', 'synaptik-etudes-label', item.kind),
@@ -39,7 +163,7 @@ function studyFigure(item) {
   return figure;
 }
 
-function studySheet(sheet, id) {
+function studySheet(sheet, items, id) {
   const article = studyElement('article', 'synaptik-etudes-sheet');
   article.id = id;
   article.append(studyElement('h4', 'synaptik-etudes-name', sheet.title));
@@ -49,8 +173,7 @@ function studySheet(sheet, id) {
     article.append(notes);
   }
   const pair = studyElement('div', 'synaptik-etudes-pair');
-  if (sheet.items.length === 1) pair.classList.add('synaptik-etudes-single');
-  pair.append(...sheet.items.map(studyFigure));
+  pair.append(...items.map(studyFigure));
   article.append(pair);
   return article;
 }
@@ -64,26 +187,46 @@ function makeStudyBook(film, videoId, title) {
   nav.setAttribute('role', 'navigation');
   nav.setAttribute('aria-label', 'Choisir une planche · ' + title);
   const body = studyElement('div', 'synaptik-etudes-content');
+  section.classList.toggle('synaptik-etudes--portrait', Boolean(portfolioStudySelections[videoId]?.portrait));
   const studies = document.createElement('div');
-  studies.append(studyElement('h3', 'synaptik-etudes-heading', 'Études préparatoires'));
+  studies.append(studyElement('h3', 'synaptik-etudes-heading', 'Images de référence'));
+
+  const sketches = studyElement('div', 'synaptik-etudes-variations');
+  sketches.id = id + '-variations';
+  sketches.append(studyElement('h3', 'synaptik-etudes-heading', 'Croquis et variations'));
+  const sketchLinks = [];
+
   film.studies.forEach((sheet, index) => {
     const target = id + '-planche-' + (index + 1);
-    nav.append(studyLink(target, sheet.title));
-    studies.append(studySheet(sheet, target));
+    const references = sheet.items.filter(item => item.kind === 'Image de référence');
+    const drawings = sheet.items.filter(item => item.kind !== 'Image de référence');
+    if (references.length) {
+      nav.append(studyLink(target, sheet.title));
+      studies.append(studySheet(sheet, references, target));
+    }
+    if (drawings.length) {
+      const sketchId = references.length ? target + '-croquis' : target;
+      const article = studySheet(sheet, drawings, sketchId);
+      if (references.length) {
+        const source = studyLink(target, 'Image source · ' + sheet.title);
+        source.className = 'synaptik-etudes-source';
+        article.append(source);
+      } else {
+        sketchLinks.push(studyLink(sketchId, sheet.title));
+      }
+      sketches.append(article);
+    }
   });
 
-  const variations = studyElement('div', 'synaptik-etudes-variations');
-  variations.id = id + '-variations';
-  nav.append(studyLink(variations.id, 'Esquisses et variations'));
-  variations.append(studyElement('h3', 'synaptik-etudes-heading', 'Esquisses et variations'));
+  nav.append(studyLink(sketches.id, 'Croquis et variations'), ...sketchLinks);
   film.variations.forEach((sheet, index) => {
-    const article = studySheet(sheet, variations.id + '-' + (index + 1));
+    const article = studySheet(sheet, sheet.items, sketches.id + '-' + (index + 1));
     const source = studyLink(id + '-planche-' + sheet.reference.sheet, 'Image source · ' + sheet.reference.title);
     source.className = 'synaptik-etudes-source';
     article.append(source);
-    variations.append(article);
+    sketches.append(article);
   });
-  body.append(studies, variations);
+  body.append(studies, sketches);
   section.append(nav, body);
   return section;
 }
@@ -112,6 +255,55 @@ function insertStudyBook(player, film, id, title) {
   highlightStudyIndex(book);
 }
 
+function makeStudyPreview(film, id, title, bookUrl) {
+  const selection = portfolioStudySelections[id];
+  if (!film || !selection) return null;
+
+  const plates = [...film.studies, ...film.variations].flatMap(sheet => sheet.items);
+  const items = selection.titles
+    .map(key => plates.find(plate => plate.title === key || plate.src === key))
+    .filter(Boolean);
+  const preview = studyElement('figure', 'film-study-preview');
+  preview.classList.toggle('film-study-preview--portrait', Boolean(selection.portrait));
+
+  if (items.length) {
+    const images = studyElement('div', 'film-study-images');
+    const midpoint = Math.ceil(items.length / 2);
+    for (const group of [items.slice(0, midpoint), items.slice(midpoint)]) {
+      if (!group.length) continue;
+      const row = studyElement('div', 'film-study-image-row');
+      row.append(...group.map(plate => {
+        const image = studyImage(plate);
+        image.style.setProperty('--study-ratio', selection.portrait ? 9 / 16 : plate.width / plate.height);
+        return image;
+      }));
+      images.append(row);
+    }
+    preview.append(images);
+  }
+
+  const caption = studyElement('figcaption', 'film-study-caption');
+  if (items.length) caption.append(studyElement('span', '', selection.caption));
+  const linkLabel = 'Voir le carnet de réalisation';
+  const link = studyElement('a', '', linkLabel);
+  link.href = bookUrl;
+  link.setAttribute('aria-label', linkLabel + ' · ' + title);
+  caption.append(link);
+  preview.append(caption);
+  return preview;
+}
+
+function insertPortfolioStudy(item, film) {
+  const id = item.dataset.film;
+  const player = item.querySelector('.video-frame');
+  const filmLink = item.querySelector('.vitem-title');
+  if (!player || !filmLink) return;
+  const preview = makeStudyPreview(film, id, filmLink.textContent.trim(), filmLink.href + '#etudes-' + id);
+  if (!preview) return;
+  preview.id = 'etudes-' + id;
+  player.after(preview);
+}
+
 async function mountStudyBooks() {
   const portfolio = document.querySelectorAll('#vfeed .vitem[data-film]');
   const players = document.querySelectorAll('.seo-main .seo-video iframe[src]');
@@ -119,18 +311,20 @@ async function mountStudyBooks() {
   const response = await fetch(studiesRoot + 'planches.json?v=atelier-montage');
   if (!response.ok) throw new Error('Études préparatoires indisponibles');
   const catalog = await response.json();
-  portfolio.forEach(item => {
-    const id = item.dataset.film;
-    const player = item.querySelector('.video-frame');
-    if (catalog[id] && player) insertStudyBook(player, catalog[id], id, item.querySelector('.vitem-title').textContent.trim());
-  });
+  portfolio.forEach(item => insertPortfolioStudy(item, catalog[item.dataset.film]));
   players.forEach(player => {
     const id = new URL(player.src).pathname.match(/^\/video\/(\d+)$/)?.[1];
-    if (catalog[id]) insertStudyBook(player.closest('.seo-video'), catalog[id], id, document.querySelector('h1').textContent.trim());
+    const film = catalog[id];
+    if (!film) return;
+    const frame = player.closest('.seo-video');
+    const title = document.querySelector('h1').textContent.trim();
+    const preview = makeStudyPreview(film, id, title, '#etudes-' + id);
+    if (preview) frame.after(preview);
+    insertStudyBook(preview || frame, film, id, title);
   });
   // These anchors are inserted after the browser's initial fragment navigation.
   const target = document.getElementById(location.hash.slice(1));
-  if (target?.closest('.synaptik-etudes')) target.scrollIntoView();
+  if (target?.closest('.synaptik-etudes, .film-study-preview')) target.scrollIntoView();
 }
 
 document.addEventListener('DOMContentLoaded', () => mountStudyBooks().catch(error => console.warn(error.message)));

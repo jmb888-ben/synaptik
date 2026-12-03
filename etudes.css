@@ -16,8 +16,6 @@
   border-top: 1px solid var(--etudes-line);
   color: var(--etudes-text);
 }
-/* Preserve clipping on the portfolio card without trapping its sticky study index. */
-.vitem:has(> .synaptik-etudes) { overflow: clip; }
 .synaptik-etudes-index {
   position: sticky;
   top: 94px;
@@ -47,7 +45,7 @@
   border-color: var(--etudes-accent);
   background: var(--etudes-panel);
 }
-.synaptik-etudes-index a:last-child { margin-top: 7px; border-top: 1px solid var(--etudes-line); }
+.synaptik-etudes-index a[href$="-variations"] { margin-top: 7px; border-top: 1px solid var(--etudes-line); }
 .synaptik-etudes-content { min-width: 0; }
 .synaptik-etudes .synaptik-etudes-heading {
   margin: 0 0 20px;
@@ -66,19 +64,19 @@
 }
 .synaptik-etudes-pair {
   display: grid;
-  grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr);
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 350px));
   gap: clamp(9px, 2vw, 24px);
   align-items: start;
-  margin-inline-end: clamp(0px, 3vw, 45px);
 }
-.synaptik-etudes-sheet:nth-of-type(even) .synaptik-etudes-pair {
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1.6fr);
-  margin-inline-end: 0;
-  margin-inline-start: clamp(0px, 3vw, 45px);
+.synaptik-etudes--portrait .synaptik-etudes-pair {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 88px), 124px));
 }
-.synaptik-etudes-sheet:nth-of-type(even) .synaptik-etudes-pair > figure:first-child { grid-column: 2; grid-row: 1; }
-.synaptik-etudes-sheet:nth-of-type(even) .synaptik-etudes-pair > figure:nth-child(2) { grid-column: 1; grid-row: 1; }
-.synaptik-etudes-pair > figure:nth-child(2) { margin-top: clamp(12px, 4vw, 46px); }
+.synaptik-etudes--portrait .synaptik-etudes-image img {
+  aspect-ratio: 9 / 16;
+  max-height: none;
+  object-fit: cover;
+  object-position: center 38%;
+}
 .synaptik-etudes-figure {
   min-width: 0;
   margin: 0;
@@ -94,8 +92,6 @@
   max-height: 325px;
   object-fit: contain;
 }
-/* Hovering a whole film card must not scale every plate inside it. */
-.vitem:hover .synaptik-etudes-image img { transform: none; filter: none; }
 .synaptik-etudes-figure figcaption {
   display: grid;
   gap: 3px;
@@ -144,14 +140,109 @@
     border-left: 0;
     border-bottom: 2px solid transparent;
   }
-  .synaptik-etudes-index a:last-child { margin: 0; border-top: 0; }
+  .synaptik-etudes-index a[href$="-variations"] { margin: 0; border-top: 0; }
   .synaptik-etudes-sheet, .synaptik-etudes-variations { scroll-margin-top: 126px; }
-  .synaptik-etudes-sheet:nth-of-type(n) .synaptik-etudes-pair { margin-inline: 0; }
 }
-@media (max-width: 450px) {
-  .synaptik-etudes-sheet:nth-of-type(n) .synaptik-etudes-pair { display: flex; flex-direction: column; }
-  .synaptik-etudes-pair figure:first-child { width: 94%; }
-  .synaptik-etudes-pair figure:nth-child(2) { width: 78%; margin: 0; align-self: flex-end; }
-  .synaptik-etudes-sheet:nth-of-type(even) .synaptik-etudes-pair figure:first-child { align-self: flex-end; }
-  .synaptik-etudes-sheet:nth-of-type(even) .synaptik-etudes-pair figure:nth-child(2) { align-self: flex-start; }
+
+/* Match the image area of the player above the strip. */
+.film-study-preview {
+  width: calc(var(--film-frame-width) - 2 * var(--film-frame-padding));
+  max-width: 100%;
+  margin: clamp(14px, 2vw, 24px) auto 0;
+  scroll-margin-top: 16vh;
+  color: #bdbdbd;
 }
+
+.film-study-images {
+  display: flex;
+  gap: 6px;
+  min-width: 0;
+}
+
+.film-study-image-row {
+  display: contents;
+}
+
+.film-study-images img {
+  flex: var(--study-ratio) 1 0;
+  display: block;
+  width: 0;
+  min-width: 0;
+  height: auto;
+  max-height: clamp(100px, 13vw, 150px);
+  object-fit: cover;
+  object-position: center 38%;
+}
+
+/* Keep portrait thumbnails compact with the same gaps as the landscape strips. */
+.film-study-preview--portrait .film-study-images {
+  --portrait-thumbnail-width: clamp(68px, 8.5vw, 124px);
+  justify-content: center;
+}
+
+.film-study-preview--portrait .film-study-caption {
+  justify-content: center;
+  text-align: center;
+}
+
+.film-study-preview--portrait .film-study-images img {
+  aspect-ratio: 9 / 16;
+  max-width: var(--portrait-thumbnail-width);
+  max-height: none;
+}
+
+#vfeed .vitem:hover .film-study-images img {
+  transform: none;
+  filter: none;
+}
+
+.film-study-caption {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  column-gap: 22px;
+  margin-top: 8px;
+  font: 400 .875rem/1.5 system-ui, sans-serif;
+}
+
+.film-study-caption a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: #f5f5f5;
+  text-decoration: underline;
+  text-decoration-color: #9c9c9c;
+}
+
+.film-study-caption a:hover {
+  text-decoration-color: currentColor;
+}
+
+.film-study-caption a:focus-visible {
+  outline-color: #f5f5f5;
+}
+
+@media (max-width: 700px) {
+  .film-study-images {
+    flex-direction: column;
+  }
+
+  .film-study-image-row {
+    display: flex;
+    gap: 6px;
+  }
+
+  .film-study-images img {
+    max-height: clamp(70px, 23vw, 115px);
+  }
+
+  .film-study-preview--portrait .film-study-images {
+    --portrait-thumbnail-width: clamp(44px, 16vw, 76px);
+  }
+
+  .film-study-preview--portrait .film-study-image-row {
+    justify-content: center;
+  }
+}
+
+.syn-film-page .seo-main .film-study-preview { width: 100%; }
