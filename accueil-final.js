@@ -1,61 +1,18 @@
-function previewTitleLetters() {
-  if (!document.documentElement.classList.contains('title-letter-preview') ||
+function previewHeroEntrance() {
+  if (!document.documentElement.classList.contains('hero-entrance-preview') ||
       window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
 
-  const title = document.querySelector('.hero-proto--bande h1');
-  if (!title) return;
-  title.setAttribute('aria-label', title.textContent.trim());
-  let time = 0;
-  const sequence = [];
-
-  function revealLetters(container, interval) {
-    const walker = document.createTreeWalker(container, NodeFilter.SHOW_TEXT);
-    const nodes = [];
-    while (walker.nextNode()) nodes.push(walker.currentNode);
-    for (const node of nodes) {
-      const letters = Array.from(node.textContent, letter => {
-        if (/\s/.test(letter)) return document.createTextNode(letter);
-        const glyph = document.createElement('span');
-        glyph.className = 'title-glyph';
-        glyph.textContent = letter;
-        sequence.push({glyph, time});
-        time += interval;
-        return glyph;
-      });
-      node.replaceWith(...letters);
-    }
-  }
-
-  for (const group of title.children) {
-    group.setAttribute('aria-hidden', 'true');
-    revealLetters(group, 90);
-  }
-
-  for (const line of document.querySelectorAll('.landing-tagline-line')) {
-    const spoken = document.createElement('span');
-    spoken.className = 'hero-sr-copy';
-    spoken.textContent = line.textContent;
-    const visible = document.createElement('span');
-    visible.setAttribute('aria-hidden', 'true');
-    visible.append(...line.childNodes);
-    line.append(visible, spoken);
-    revealLetters(visible, 25);
-    time += 75;
-  }
-
-  let next = 0;
-  const started = performance.now();
-  function revealDueLetters() {
-    const elapsed = performance.now() - started;
-    while (next < sequence.length && sequence[next].time <= elapsed) {
-      sequence[next].glyph.classList.add('is-revealed');
-      next += 1;
-    }
-    if (next < sequence.length) {
-      setTimeout(revealDueLetters, sequence[next].time - elapsed);
-    }
-  }
-  revealDueLetters();
+  document.querySelectorAll('.hero-proto--bande .landing-tagline-line').forEach((line, index) => {
+    line.animate?.([
+      {clipPath: 'inset(104% -.18em -.25em)', translate: '0 7px'},
+      {clipPath: 'inset(-.20em -.18em -.25em)', translate: '0 0'}
+    ], {
+      delay: 730 + index * 190,
+      duration: 330,
+      easing: 'cubic-bezier(.23, 1, .32, 1)',
+      fill: 'backwards'
+    });
+  });
 }
 
 function initFilmChapterJumps() {
@@ -122,6 +79,6 @@ function alignBandeTypography() {
 }
 
 
-previewTitleLetters();
+previewHeroEntrance();
 alignBandeTypography();
 initFilmChapterJumps();

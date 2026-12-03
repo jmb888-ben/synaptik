@@ -588,16 +588,6 @@ main > #tarifs.home-pricing-summary #sp-monthly-title {
   font-size: 1.15rem;
 }
 
-.hero-sr-copy {
-  position: absolute;
-  width: 1px;
-  height: 1px;
-  padding: 0;
-  overflow: hidden;
-  clip-path: inset(50%);
-  white-space: nowrap;
-}
-
 #reelOverlayPoster:not([hidden]) {
   position: absolute;
   z-index: 1;
@@ -617,17 +607,33 @@ main > #tarifs.home-pricing-summary #sp-monthly-title {
 #reelOverlayPoster.reel-poster-out:not([hidden]) { opacity: 0; }
 
 @media (prefers-reduced-motion: no-preference) {
-  .title-letter-preview .hero-proto--bande :is(h1, .landing-tagline-line, .landing-tagline-line .editorial-accent) {
-    color: transparent !important;
+  .hero-entrance-preview .hero-title-slot,
+  .hero-entrance-preview .hero-title-part {
+    display: inline-block;
   }
-
-  .title-letter-preview .hero-proto--bande .title-glyph {
-    color: #f5f5f5;
+  .hero-entrance-preview .hero-title-slot {
+    clip-path: inset(-.17em -.07em -.18em);
+  }
+  .hero-entrance-preview .hero-title-part {
     opacity: 0;
   }
-  .title-letter-preview .hero-proto--bande .title-glyph.is-revealed { opacity: 1; }
-  .title-letter-preview .landing-tagline-line .title-glyph { color: #c8c8c8; }
-  .title-letter-preview .landing-tagline-emphasis .title-glyph { color: #f5f5f5; }
+  .hero-entrance-preview .hero-title-slot:last-child .hero-title-part {
+    --title-entrance-from: 1.08em;
+    --title-entrance-overshoot: -.038em;
+    --title-entrance-delay: 105ms;
+  }
+  .hero-entrance-preview .motion-ready .hero-title-part {
+    animation: assemble-hero-title 520ms var(--title-entrance-delay, 0ms)
+      cubic-bezier(.23, 1, .32, 1) both;
+  }
 
   #reelOverlayPoster { transition: opacity 220ms cubic-bezier(.23, 1, .32, 1); }
+}
+
+
+@keyframes assemble-hero-title {
+  0% { transform: translateX(var(--title-entrance-from, -1.08em)); opacity: 0; }
+  24% { opacity: 1; }
+  78% { transform: translateX(var(--title-entrance-overshoot, .038em)); }
+  100% { transform: none; opacity: 1; }
 }

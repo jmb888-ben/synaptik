@@ -103,8 +103,9 @@
 <link rel="stylesheet" href="/design.css?v=20261124-creations-first"/>
 <script>
   document.documentElement.classList.add('motion-js');
-  if (new URLSearchParams(location.search).get('animation') !== 'fixe') {
-    document.documentElement.classList.add('title-letter-preview');
+  const animation = new URLSearchParams(location.search).get('animation');
+  if (animation !== 'fixe') {
+    document.documentElement.classList.add('hero-entrance-preview');
   }
 </script>
 <link rel="stylesheet" href="/motion-phase3.css?v=20261124-1"/>
@@ -113,10 +114,10 @@
 <link rel="stylesheet" href="/home-hero.css?v=20261203-header-compact"/>
 <link rel="stylesheet" href="/studio-production.css?v=studio-experience-1"/>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@900&amp;family=Space+Mono:wght@400&amp;display=swap" rel="stylesheet"/>
-<link rel="stylesheet" href="/accueil-final.css?v=15"/>
+<link rel="stylesheet" href="/accueil-final.css?v=17"/>
 <link rel="stylesheet" href="/navigation.css?v=3"/>
 <link rel="stylesheet" href="/site-motion.css?v=1"/>
-<script src="/site-motion.js?v=1" defer></script>
+<script src="/site-motion.js?v=2" defer></script>
 </head>
 <body class="motion-live">
 <a class="skip-link" href="#main-content">Aller au contenu</a>
@@ -146,7 +147,7 @@
     <div class="landing-boot-row bl"><span>SYN://CREATIVE_ENGINE</span><span class="landing-running">RUNNING</span></div><div class="landing-boot-progress" aria-hidden="true"><span></span></div>
   </div>
   <div class="proto-composition">
-    <div class="proto-heading"><h1><span>LA DA</span> <span>DE L’IA</span></h1>
+    <div class="proto-heading"><h1><span class="hero-title-slot"><span class="hero-title-part">LA DA</span></span> <span class="hero-title-slot"><span class="hero-title-part">DE L’IA</span></span></h1>
       <div class="landing-role"><span>Films publicitaires</span> <span>·</span> <span>Brand content</span> <span>·</span> <span><span class="editorial-accent">IA</span> générative</span></div>
       <div class="proto-bande-slogan">
         <div class="landing-tagline"><span class="landing-tagline-line">Les moyens de <span class="editorial-accent">production</span> évoluent.</span> <span class="landing-tagline-line">La direction reste <span class="editorial-accent landing-tagline-emphasis">artistique</span>.</span></div>
@@ -167,7 +168,7 @@
 <section id="creations" aria-label="Créations"><div class="snum">01</div><div class="shdr"><span class="stag">Créations</span><div class="sl"></div><span class="sidx">SECTION_01</span></div><h2 class="vtitle">Des <span class="editorial-accent">films</span>, pas des démos.</h2><div class="abody portfolio-intro"><p>Publicité, fiction, brand content ou expérimentation : chaque projet part d’une intention de mise en scène.</p><p><strong>L’<span class="editorial-accent">IA</span> est au service du film, pas l’inverse.</strong></p></div></section>
 <section id="reel" aria-label="Reel principal Synaptik"><div class="snum">02</div><div class="shdr"><span class="stag">Reel</span><div class="sl"></div><span class="sidx">SECTION_02</span></div><div class="reel-intro"><span class="reel-kicker">Reel principal</span><span class="reel-note">60 sec · Réalisation · Direction artistique · IA générative</span></div><div id="reel-feed"><div class="vitem" data-film="1223586438"><div class="vitem-num">01</div><div class="vitem-meta"><span class="vitem-idx">FILE_01.MP4</span><a class="vitem-title" href="/films/synaptik-reel/" aria-label="Voir la fiche Synaptik Reel">Synaptik Reel</a><span class="vitem-tag">VIMEO</span></div><div class="video-frame"><span class="video-ruler video-ruler--top" aria-hidden="true"></span><span class="video-ruler video-ruler--right" aria-hidden="true"></span><span class="video-ruler video-ruler--bottom" aria-hidden="true"></span><span class="video-ruler video-ruler--left" aria-hidden="true"></span><div class="vwrap" data-id="1223586438"><img class="vposter" src="/assets/posters/1223586438.jpg" alt="" width="960" height="540" loading="eager" decoding="async" fetchpriority="high"/><a class="voverlay" href="/films/synaptik-reel/" aria-label="Lire Synaptik Reel" onclick="if (typeof openOverlay === 'function') { openOverlay('1223586438', this); return false; }"><div class="vscan"></div><div class="pring"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M7 4l14 8-14 8V4z" fill="white"/></svg></div><span class="watch-cue">Voir le film · avec le son →</span></a></div></div><div class="vitem-desc syn-film-description"><div class="vitem-desc-text"><strong class="syn-film-category">Showreel · 60 secondes</strong><span class="syn-film-summary">Une minute de réalisation, de direction artistique et de création en IA générative : publicité, fiction et recherche visuelle.</span></div><a class="vitem-ext syn-film-more" href="/films/synaptik-reel/">Découvrir le projet <span aria-hidden="true">↗</span></a></div></div></div><div class="mid-cta"><span class="mid-cta-copy">Un projet à réaliser ?</span><a href="#contact" class="mid-cta-link">Parlons-en →</a></div></section>
 <section id="videos" aria-labelledby="selected-films-title">
-  <h2 id="selected-films-title" class="final-section-title">Films choisis</h2>
+  <h2 id="selected-films-title" class="final-section-title">Sélection de films</h2>
   <ol class="film-index" aria-label="Accès direct aux six films">
     <li><a href="#film-duel"><span class="film-index-number" aria-hidden="true">02</span><span>Duel</span></a></li>
     <li><a href="#film-jil"><span class="film-index-number" aria-hidden="true">03</span><span>JIL</span></a></li>
@@ -350,7 +351,7 @@
 <script src="script.js?v=fondu-reel-1" defer></script>
 <script src="/tarifs.js?v=20261201-1" defer></script>
 <script src="/studio-production.js?v=20261202-1" defer></script>
-<script src="/accueil-final.js?v=5" defer></script>
+<script src="/accueil-final.js?v=7" defer></script>
 <script>
 (function(){
   function startSynaptikMotion(){

@@ -123,7 +123,7 @@
           element.closest('.syn-site-nav, .landing-boot, .film-index, [hidden], .synaptik-etudes-index, .sp-form-result') ||
           element.querySelector(content)) continue;
       if (element.closest('.hero-proto') &&
-          document.documentElement.classList.contains('title-letter-preview') &&
+          document.documentElement.classList.contains('hero-entrance-preview') &&
           element.matches('h1,.landing-tagline-line')) continue;
       visited.add(element);
       element.dataset.typographyMotion = '';
