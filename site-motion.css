@@ -1,0 +1,40 @@
+:where([data-scene-motion="filet"]) { position: relative; }
+
+.syn-motion-hairline {
+  position: absolute;
+  z-index: 1;
+  inset: 0 0 auto;
+  height: 1px;
+  pointer-events: none;
+  opacity: 0;
+  transform-origin: left center;
+  background: linear-gradient(90deg, #85c9d2, #dce8e8 55%, transparent);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  :is(.film-index a, .study-compare-toggle, .final-section-link, .studio-intro-link) {
+    transition: color 150ms ease, text-decoration-color 160ms ease, border-color 160ms ease,
+      scale 120ms cubic-bezier(.23, 1, .32, 1);
+  }
+  :is(.film-index a, .study-compare-toggle, .final-section-link, .studio-intro-link):active {
+    scale: .99;
+  }
+  .sp-project-form :is(input, select, textarea) {
+    transition: border-color 180ms ease, background-color 180ms ease, box-shadow 180ms ease;
+  }
+  .sp-project-form :is(input, select, textarea):focus-visible {
+    box-shadow: inset 0 -1px 0 var(--sp-cyan, #85c9d2);
+  }
+
+  :is(.sp-faq summary, .studio-intro-link, .final-section-link, .syn-film-more) > span[aria-hidden="true"] {
+    display: inline-block;
+    transition: translate 160ms cubic-bezier(.23, 1, .32, 1);
+  }
+}
+
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  :is(.studio-intro-link, .final-section-link):hover > span[aria-hidden="true"] {
+    translate: 4px 0;
+  }
+  .study-compare-toggle:hover { color: #fff; }
+}

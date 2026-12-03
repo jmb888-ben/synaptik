@@ -157,6 +157,52 @@ var syncPreviews = function() {};
 var overlayCloseTimer = null;
 var overlayBackground = [];
 var overlayPreviousOverflow = '';
+var cancelReelCrossfade = function() {};
+
+function holdReelPoster(id, overlay, iframe) {
+  cancelReelCrossfade();
+  var poster = document.getElementById('reelOverlayPoster');
+  if (!poster || String(id) !== '1223586438' ||
+      window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
+  poster.hidden = false;
+  poster.classList.remove('reel-poster-out');
+  overlay.classList.add('reel-crossfade');
+
+  var player = null;
+  var waiting = true;
+  var timeout = setTimeout(reveal, 4200);
+
+  function stopWaiting() {
+    waiting = false;
+    clearTimeout(timeout);
+    if (player) player.off('playing', reveal);
+  }
+
+  function reveal() {
+    if (!waiting) return;
+    stopWaiting();
+    poster.classList.add('reel-poster-out');
+  }
+
+  cancelReelCrossfade = function() {
+    stopWaiting();
+    poster.hidden = true;
+    poster.classList.remove('reel-poster-out');
+    overlay.classList.remove('reel-crossfade');
+  };
+
+  loadVimeoAPI().then(function(vimeo) {
+    if (!waiting || !vimeo || !vimeo.Player) return;
+    player = new vimeo.Player(iframe);
+    player.on('playing', reveal);
+    return player.getPaused().then(function(paused) {
+      if (!paused) reveal();
+    });
+  }).catch(function() {
+    // The timeout reveals Vimeo’s controls if playback is blocked or the SDK is unavailable.
+  });
+}
 function openOverlay(id, trigger) {
   clearTimeout(overlayCloseTimer);
   var o = document.getElementById('playerOverlay');
@@ -169,6 +215,7 @@ function openOverlay(id, trigger) {
   o.inert = false;
   /* Le clic utilisateur lance la vidéo avec le son activé. */
   p.src = 'https://player.vimeo.com/video/'+id+'?autoplay=1&muted=0&playsinline=1&color=ffffff&title=0&byline=0&portrait=0&transparent=0';
+  holdReelPoster(id, o, p);
   o.classList.add('active');
   syncPreviews();
   o.setAttribute('aria-hidden', 'false');
@@ -181,6 +228,7 @@ function closeOverlay() {
   var p = document.getElementById('overlayPlayer');
   if (!o.classList.contains('active')) return;
   o.classList.remove('active');
+  cancelReelCrossfade();
   overlayBackground.forEach(function(el) { el.inert = false; });
   overlayBackground = [];
   document.body.style.overflow = overlayPreviousOverflow;

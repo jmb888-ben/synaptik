@@ -1,3 +1,87 @@
+function previewTitleLetters() {
+  if (!document.documentElement.classList.contains('title-letter-preview') ||
+      window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
+  const title = document.querySelector('.hero-proto--bande h1');
+  if (!title) return;
+  title.setAttribute('aria-label', title.textContent.trim());
+  let time = 0;
+  const sequence = [];
+
+  function revealLetters(container, interval) {
+    const walker = document.createTreeWalker(container, NodeFilter.SHOW_TEXT);
+    const nodes = [];
+    while (walker.nextNode()) nodes.push(walker.currentNode);
+    for (const node of nodes) {
+      const letters = Array.from(node.textContent, letter => {
+        if (/\s/.test(letter)) return document.createTextNode(letter);
+        const glyph = document.createElement('span');
+        glyph.className = 'title-glyph';
+        glyph.textContent = letter;
+        sequence.push({glyph, time});
+        time += interval;
+        return glyph;
+      });
+      node.replaceWith(...letters);
+    }
+  }
+
+  for (const group of title.children) {
+    group.setAttribute('aria-hidden', 'true');
+    revealLetters(group, 90);
+  }
+
+  for (const line of document.querySelectorAll('.landing-tagline-line')) {
+    const spoken = document.createElement('span');
+    spoken.className = 'hero-sr-copy';
+    spoken.textContent = line.textContent;
+    const visible = document.createElement('span');
+    visible.setAttribute('aria-hidden', 'true');
+    visible.append(...line.childNodes);
+    line.append(visible, spoken);
+    revealLetters(visible, 25);
+    time += 75;
+  }
+
+  let next = 0;
+  const started = performance.now();
+  function revealDueLetters() {
+    const elapsed = performance.now() - started;
+    while (next < sequence.length && sequence[next].time <= elapsed) {
+      sequence[next].glyph.classList.add('is-revealed');
+      next += 1;
+    }
+    if (next < sequence.length) {
+      setTimeout(revealDueLetters, sequence[next].time - elapsed);
+    }
+  }
+  revealDueLetters();
+}
+
+function initFilmChapterJumps() {
+  const filmIndex = document.querySelector('.film-index');
+  if (!filmIndex) return;
+  filmIndex.addEventListener('click', event => {
+    const link = event.target.closest('a[href^="#"]');
+    if (!link || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    const target = document.getElementById(link.hash.slice(1));
+    if (!target) return;
+
+    event.preventDefault();
+    if (location.hash !== link.hash) history.pushState(null, '', link.hash);
+    target.scrollIntoView({behavior: 'instant', block: 'start'});
+    target.focus({preventScroll: true});
+
+    const number = target.querySelector('.vitem-num');
+    if (number?.animate && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      number.getAnimations().forEach(animation => animation.cancel());
+      number.animate([{color: '#fbffff'}, {color: getComputedStyle(number).color}], {
+        duration: 180, easing: 'cubic-bezier(.23, 1, .32, 1)'
+      });
+    }
+  });
+}
+
 function alignBandeTypography() {
   const title = document.querySelector('.hero-proto--bande h1');
   if (!title) return;
@@ -38,4 +122,6 @@ function alignBandeTypography() {
 }
 
 
+previewTitleLetters();
 alignBandeTypography();
+initFilmChapterJumps();

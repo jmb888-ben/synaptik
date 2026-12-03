@@ -33,22 +33,23 @@
 <link rel="stylesheet" href="/design.css?v=20261113-nav-readable"/>
 <link rel="stylesheet" href="/motion-phase3.css?v=20261124-1"/>
 <link rel="stylesheet" href="/synaptik-final.css?v=20261124-1"/>
+<link rel="stylesheet" href="/navigation.css?v=3"/>
+<link rel="stylesheet" href="/site-motion.css?v=1"/>
+<script src="/site-motion.js?v=1" defer></script>
 </head>
 <body class="sp-offer-page">
   <a class="sp-skip-link" href="#sp-main">Aller au contenu</a>
-  <header class="sp-site-header" data-sp-nav>
-    <a class="sp-site-brand" href="/" aria-label="Synaptik — Accueil"><img class="sp-site-logo" src="/assets/synaptik-logo-cropped.svg" width="851" height="193" alt="Synaptik AI Studio" decoding="async" fetchpriority="high"></a>
-    <nav class="sp-site-nav" aria-label="Navigation principale">
-      <button class="sp-nav-toggle" type="button" hidden aria-controls="sp-site-links" aria-expanded="false">Menu</button>
-      <ul class="sp-nav-links" id="sp-site-links">
-          <li><a href="/#videos">Créations</a></li>
-          <li><a href="/#about">Studio</a></li>
-          <li><a href="/#services">Services</a></li>
-          <li><a href="/tarifs/" aria-current="true">Tarifs</a></li>
-          <li><a href="/contact/">Contact</a></li>
-      </ul>
-    </nav>
-  </header>
+  <nav class="syn-site-nav" aria-label="Navigation principale" data-sp-nav>
+  <a class="syn-site-nav-brand" href="/" aria-label="Synaptik — Accueil"><img src="/assets/synaptik-logo-cropped.svg" alt="" width="851" height="193" decoding="async" fetchpriority="high"></a>
+  <button class="sp-nav-toggle" type="button" aria-controls="syn-site-nav-links" aria-expanded="false" hidden>Menu</button>
+  <ul id="syn-site-nav-links" class="sp-nav-links">
+    <li><a href="/films/">Films</a></li>
+    <li><a href="/studio-ia-generative/">Le Studio</a></li>
+    <li><a href="/tarifs/" aria-current="location">Tarifs</a></li>
+    <li><a href="/contact/">Contact</a></li>
+  </ul>
+</nav>
+<div class="syn-site-nav-space" aria-hidden="true"></div>
   <main class="syn-pricing sp-offer-main" id="sp-main">
     <div class="sp-offer-shell">
       <a class="sp-offer-back" href="/tarifs/"><span aria-hidden="true">←</span> Toutes les offres</a>

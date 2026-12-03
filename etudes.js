@@ -163,6 +163,51 @@ function studyFigure(item) {
   return figure;
 }
 
+function addStudyComparison(article, source, sourceAnchor, figureIndex = 0) {
+  const figure = article.querySelectorAll('.synaptik-etudes-figure')[figureIndex];
+  if (!figure) return;
+  const frame = figure.querySelector('.synaptik-etudes-image');
+  const sketch = frame.querySelector('img');
+  const sketchHref = frame.href;
+  const sketchLabel = frame.getAttribute('aria-label');
+  const button = studyElement('button', 'study-compare-toggle', 'Voir l’image source');
+  button.type = 'button';
+  frame.classList.add('study-compare-frame');
+
+  let sourceImage;
+  let showingSource = false;
+  button.addEventListener('click', async () => {
+    if (!sourceImage) {
+      button.disabled = true;
+      button.textContent = 'Chargement de l’image…';
+      sourceImage = studyImage(source);
+      sourceImage.loading = 'eager';
+      sourceImage.className = 'study-compare-source';
+      sourceImage.setAttribute('aria-hidden', 'true');
+      try {
+        await sourceImage.decode();
+      } catch {
+        sourceImage = null;
+        button.disabled = false;
+        button.textContent = 'Voir l’image source';
+        document.getElementById(sourceAnchor)?.scrollIntoView();
+        return;
+      }
+      frame.append(sourceImage);
+      button.disabled = false;
+    }
+
+    showingSource = !showingSource;
+    frame.classList.toggle('is-showing-source', showingSource);
+    sketch.setAttribute('aria-hidden', String(showingSource));
+    sourceImage.setAttribute('aria-hidden', String(!showingSource));
+    frame.href = showingSource ? studiesRoot + source.full : sketchHref;
+    frame.setAttribute('aria-label', showingSource ? 'Agrandir ' + source.title + ' (nouvel onglet)' : sketchLabel);
+    button.textContent = showingSource ? 'Revoir le croquis' : 'Voir l’image source';
+  });
+  figure.append(button);
+}
+
 function studySheet(sheet, items, id) {
   const article = studyElement('article', 'synaptik-etudes-sheet');
   article.id = id;
@@ -208,9 +253,13 @@ function makeStudyBook(film, videoId, title) {
       const sketchId = references.length ? target + '-croquis' : target;
       const article = studySheet(sheet, drawings, sketchId);
       if (references.length) {
-        const source = studyLink(target, 'Image source · ' + sheet.title);
-        source.className = 'synaptik-etudes-source';
-        article.append(source);
+        if (references.length === 1 && drawings.length === 1) {
+          addStudyComparison(article, references[0], target);
+        } else {
+          const source = studyLink(target, 'Image source · ' + sheet.title);
+          source.className = 'synaptik-etudes-source';
+          article.append(source);
+        }
       } else {
         sketchLinks.push(studyLink(sketchId, sheet.title));
       }
@@ -221,9 +270,16 @@ function makeStudyBook(film, videoId, title) {
   nav.append(studyLink(sketches.id, 'Croquis et variations'), ...sketchLinks);
   film.variations.forEach((sheet, index) => {
     const article = studySheet(sheet, sheet.items, sketches.id + '-' + (index + 1));
-    const source = studyLink(id + '-planche-' + sheet.reference.sheet, 'Image source · ' + sheet.reference.title);
-    source.className = 'synaptik-etudes-source';
-    article.append(source);
+    const sourceAnchor = id + '-planche-' + sheet.reference.sheet;
+    const references = film.studies[sheet.reference.sheet - 1]?.items.filter(item => item.kind === 'Image de référence');
+    const drawingIndex = sheet.items.findIndex(item => item.kind.startsWith('Croquis'));
+    if (references?.length === 1 && drawingIndex >= 0) {
+      addStudyComparison(article, references[0], sourceAnchor, drawingIndex);
+    } else {
+      const source = studyLink(sourceAnchor, 'Image source · ' + sheet.reference.title);
+      source.className = 'synaptik-etudes-source';
+      article.append(source);
+    }
     sketches.append(article);
   });
   body.append(studies, sketches);
@@ -323,6 +379,9 @@ async function mountStudyBooks() {
     insertStudyBook(preview || frame, film, id, title);
   });
   // These anchors are inserted after the browser's initial fragment navigation.
+  for (const root of document.querySelectorAll('.film-study-preview,.synaptik-etudes')) {
+    root.dispatchEvent(new Event('synaptik:study-books-ready', {bubbles:true}));
+  }
   const target = document.getElementById(location.hash.slice(1));
   if (target?.closest('.synaptik-etudes, .film-study-preview')) target.scrollIntoView();
 }

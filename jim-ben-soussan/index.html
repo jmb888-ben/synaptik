@@ -83,13 +83,25 @@
 <link rel="stylesheet" href="/design.css?v=20261113-nav-readable"/>
 <link rel="stylesheet" href="/motion-phase3.css?v=20261124-1"/>
 <link rel="stylesheet" href="/synaptik-final.css?v=20261124-1"/>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500&amp;display=swap"/>
+<link rel="stylesheet" href="/navigation.css?v=3"/>
+<script src="/tarifs.js?v=20261201-1" defer></script>
+<link rel="stylesheet" href="/site-motion.css?v=1"/>
+<script src="/site-motion.js?v=1" defer></script>
 </head>
 <body>
 <div class="seo-shell">
-<nav class="seo-nav" aria-label="Navigation principale">
-<a class="seo-brand" href="/">SYNAPTIK</a>
-<div class="seo-navlinks"><a href="/">Accueil</a><a href="/films/">Films</a><a href="/studio-ia-generative/">Studio IA</a><a href="/films/synaptik-reel/">Reel</a><a href="mailto:jim@synaptikstudio.fr">Contact</a></div>
+<nav class="syn-site-nav" aria-label="Navigation principale" data-sp-nav>
+  <a class="syn-site-nav-brand" href="/" aria-label="Synaptik — Accueil"><img src="/assets/synaptik-logo-cropped.svg" alt="" width="851" height="193" decoding="async" fetchpriority="high"></a>
+  <button class="sp-nav-toggle" type="button" aria-controls="syn-site-nav-links" aria-expanded="false" hidden>Menu</button>
+  <ul id="syn-site-nav-links" class="sp-nav-links">
+    <li><a href="/films/">Films</a></li>
+    <li><a href="/studio-ia-generative/" aria-current="location">Le Studio</a></li>
+    <li><a href="/tarifs/">Tarifs</a></li>
+    <li><a href="/contact/">Contact</a></li>
+  </ul>
 </nav>
+<div class="syn-site-nav-space" aria-hidden="true"></div>
 <div class="seo-breadcrumb"><a href="/">Synaptik</a> / Jim Ben Soussan</div>
 <header class="seo-hero">
 <div class="seo-kicker">Réalisateur · Fondateur de Synaptik</div>
