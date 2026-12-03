@@ -255,19 +255,15 @@ function insertStudyBook(player, film, id, title) {
   highlightStudyIndex(book);
 }
 
-function insertPortfolioStudy(item, film) {
-  const id = item.dataset.film;
+function makeStudyPreview(film, id, title, bookUrl) {
   const selection = portfolioStudySelections[id];
-  const player = item.querySelector('.video-frame');
-  const filmLink = item.querySelector('.vitem-title');
-  if (!film || !selection || !player || !filmLink) return;
+  if (!film || !selection) return null;
 
   const plates = [...film.studies, ...film.variations].flatMap(sheet => sheet.items);
   const items = selection.titles
     .map(key => plates.find(plate => plate.title === key || plate.src === key))
     .filter(Boolean);
   const preview = studyElement('figure', 'film-study-preview');
-  preview.id = 'etudes-' + id;
   preview.classList.toggle('film-study-preview--portrait', Boolean(selection.portrait));
 
   if (items.length) {
@@ -290,10 +286,21 @@ function insertPortfolioStudy(item, film) {
   if (items.length) caption.append(studyElement('span', '', selection.caption));
   const linkLabel = 'Voir le carnet de réalisation';
   const link = studyElement('a', '', linkLabel);
-  link.href = filmLink.href + '#' + preview.id;
-  link.setAttribute('aria-label', linkLabel + ' · ' + filmLink.textContent.trim());
+  link.href = bookUrl;
+  link.setAttribute('aria-label', linkLabel + ' · ' + title);
   caption.append(link);
   preview.append(caption);
+  return preview;
+}
+
+function insertPortfolioStudy(item, film) {
+  const id = item.dataset.film;
+  const player = item.querySelector('.video-frame');
+  const filmLink = item.querySelector('.vitem-title');
+  if (!player || !filmLink) return;
+  const preview = makeStudyPreview(film, id, filmLink.textContent.trim(), filmLink.href + '#etudes-' + id);
+  if (!preview) return;
+  preview.id = 'etudes-' + id;
   player.after(preview);
 }
 
@@ -307,7 +314,13 @@ async function mountStudyBooks() {
   portfolio.forEach(item => insertPortfolioStudy(item, catalog[item.dataset.film]));
   players.forEach(player => {
     const id = new URL(player.src).pathname.match(/^\/video\/(\d+)$/)?.[1];
-    if (catalog[id]) insertStudyBook(player.closest('.seo-video'), catalog[id], id, document.querySelector('h1').textContent.trim());
+    const film = catalog[id];
+    if (!film) return;
+    const frame = player.closest('.seo-video');
+    const title = document.querySelector('h1').textContent.trim();
+    const preview = makeStudyPreview(film, id, title, '#etudes-' + id);
+    if (preview) frame.after(preview);
+    insertStudyBook(preview || frame, film, id, title);
   });
   // These anchors are inserted after the browser's initial fragment navigation.
   const target = document.getElementById(location.hash.slice(1));
