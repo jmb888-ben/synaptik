@@ -377,7 +377,7 @@ h2.vtitle{
 .video-ruler--left::after,.video-ruler--right::after{
   content:"";position:absolute;top:calc(50% - 3px);right:-1px;width:3px;height:7px;background:var(--frame-ink);
 }
-:is(#vfeed,#reel-feed) .vitem .video-frame .vwrap{
+:is(#vfeed,#reel-feed,#dernier-film) .vitem .video-frame .vwrap{
   width:100%!important;height:auto!important;max-width:none!important;
   aspect-ratio:16/9!important;margin:0!important;
 }

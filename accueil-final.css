@@ -443,9 +443,19 @@
   flex: none;
   font-size: .62em;
 }
+#dernier-film-title,
 #selected-films-title,
 .film-index {
   margin-inline: clamp(16px, 3.2vw, 40px);
+}
+#dernier-film {
+  padding: clamp(32px, 5vw, 72px) 0 0;
+}
+#dernier-film .vitem {
+  padding-block: clamp(20px, 4vw, 56px) clamp(24px, 4vw, 56px);
+}
+#dernier-film .vitem-title {
+  margin: 0;
 }
 .film-index {
   display: grid;
