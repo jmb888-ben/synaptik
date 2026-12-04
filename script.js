@@ -397,6 +397,7 @@ function initScrollPlay() {
 /* ------------ GRILLE FOND ANIMÉE ------------ */
 function initGrid() {
   var c   = document.getElementById('gc');
+  if (!c) return;
   var ctx = c.getContext('2d');
   var W, H, t = 0;
   var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;

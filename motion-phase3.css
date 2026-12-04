@@ -77,7 +77,7 @@
   #contact .sp-contact-entry a:hover span { transform:translate(3px,-1px); }
 }
 @media (hover:none), (pointer:coarse) {
-  .syn-pricing .sp-card:hover { background:#101518!important; border-color:var(--syn-line)!important; }
+  .syn-pricing .sp-card:hover { background:var(--syn-panel,#000)!important; border-color:var(--syn-line)!important; }
   .syn-pricing .sp-card-featured:hover { background:#132025!important; border-color:rgba(134,216,228,.38)!important; }
   .motion-live .vitem:hover { transform:none!important; box-shadow:none!important; }
   .motion-live .vitem:hover img,.motion-live .vitem:hover .pring { transform:none!important; filter:none; }

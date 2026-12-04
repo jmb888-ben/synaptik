@@ -1,8 +1,8 @@
 /* Synaptik redesign preview — editorial restraint, cinematic contrast, responsive rhythm. */
 :root {
-  --syn-ink: #080b0d;
-  --syn-panel: #101518;
-  --syn-panel-soft: #151c20;
+  --syn-ink: #000;
+  --syn-panel: var(--syn-ink);
+  --syn-panel-soft: var(--syn-ink);
   --syn-line: rgba(227, 240, 244, .14);
   --syn-copy: #f0f4f5;
   --syn-muted: #a6b1b5;
@@ -113,16 +113,17 @@ main > section:not(.syn-pricing) { padding-block: clamp(82px, 11vw, 156px) !impo
 .sp-intro { padding-block: clamp(46px, 7vw, 88px) !important; border-bottom-color: var(--syn-line) !important; }
 .sp-intro h2, .sp-monthly h3, .sp-faq h3 { font-size: clamp(2.8rem, 6vw, 6.3rem) !important; line-height: .96 !important; letter-spacing: -.07em !important; font-weight: 550 !important; }
 .sp-eyebrow, .sp-mono { color: var(--syn-muted) !important; font-family: "IBM Plex Mono", monospace !important; letter-spacing: .1em !important; }
+.sp-featured-label { color: var(--syn-accent) !important; }
 .sp-grid { gap: 12px !important; }
-.sp-card { padding: clamp(22px, 2.5vw, 34px) !important; background: #101518 !important; border: 1px solid var(--syn-line) !important; border-radius: 6px !important; transition: transform .35s var(--syn-ease), border-color .35s var(--syn-ease), background .35s var(--syn-ease); }
-.sp-card:hover { transform: translateY(-5px); border-color: rgba(134,216,228,.42) !important; background: #131c20 !important; }
-.sp-card-featured { background: #132025 !important; border-color: rgba(134,216,228,.38) !important; box-shadow: 0 22px 64px rgba(0,0,0,.22); }
+.sp-card { padding: clamp(22px, 2.5vw, 34px) !important; background: var(--syn-panel) !important; border: 1px solid var(--syn-line) !important; border-radius: 6px !important; transition: transform .35s var(--syn-ease), border-color .35s var(--syn-ease), background .35s var(--syn-ease); }
+.sp-card:hover { transform: translateY(-5px); border-color: rgba(134,216,228,.42) !important; }
+.sp-card-featured { border-color: rgba(134,216,228,.38) !important; box-shadow: 0 22px 64px rgba(0,0,0,.22); }
 .sp-price { letter-spacing: -.065em !important; }
 .sp-button { min-height: 48px; border-radius: 999px !important; transition: transform .2s var(--syn-ease), background .2s var(--syn-ease), border-color .2s var(--syn-ease) !important; }
 .sp-button:hover { transform: translateY(-2px); }
 .sp-monthly { border-top-color: var(--syn-line) !important; }
-.sp-version { background: #101518 !important; border-color: var(--syn-line) !important; }
-.sp-version-main { background: #142228 !important; border-color: rgba(134,216,228,.35) !important; }
+.sp-version { background: var(--syn-panel) !important; border-color: var(--syn-line) !important; }
+.sp-version-main { border-color: rgba(134,216,228,.35) !important; }
 .sp-process { border-top-color: var(--syn-line) !important; }
 .sp-faq-list details { border-top-color: var(--syn-line) !important; }
 .sp-faq-list summary { padding-block: 20px !important; }

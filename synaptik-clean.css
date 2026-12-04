@@ -6,7 +6,7 @@
 ========================================================= */
 
 :root{
-  --black:#050708;
+  --black:#000;
   --white:#eef4f4;
   --g5:#b8c4c6;
   --g6:#d0d9da;
@@ -23,11 +23,7 @@
 
 html{background:var(--black)}
 body{
-  background:
-    linear-gradient(rgba(114,216,220,.018) 1px,transparent 1px),
-    linear-gradient(90deg,rgba(114,216,220,.018) 1px,transparent 1px),
-    var(--black);
-  background-size:24px 24px;
+  background:var(--black);
   color:var(--white);
   font-family:var(--ff-t)!important;
   font-weight:300;
@@ -82,7 +78,7 @@ button,input,textarea,select{font-family:var(--ff-t)}
   margin:0!important;
   padding:0!important;
   overflow:hidden!important;
-  background:#050708!important;
+  background:var(--black)!important;
 }
 .landing-hero::before{
   content:"";
@@ -303,8 +299,7 @@ h2.vtitle{
   letter-spacing:.01em!important;text-transform:none!important;
 }
 .vitem-num{font-family:var(--ff-t)!important;font-weight:500!important}
-.vitem{border-color:rgba(114,216,220,.17)!important;background:transparent!important}
-.vitem:nth-child(even){background:rgba(114,216,220,.015)!important}
+.vitem{border-color:rgba(114,216,220,.17)!important;background:var(--black)!important}
 .vwrap{border:1px solid rgba(114,216,220,.18)!important}
 
 /* Graduated frames: independent decoration outside the image. */
@@ -404,7 +399,7 @@ h2.vtitle{
   border:1px solid rgba(114,216,220,.16)!important;
 }
 #services .svcrow{
-  background:#050708!important;
+  background:var(--black)!important;
   display:grid!important;
   grid-template-columns:54px 1fr!important;
   gap:.9rem!important;
@@ -468,7 +463,7 @@ h2.vtitle{
 }
 .cemail{font:300 1rem/1 var(--ff-t)!important;letter-spacing:0!important}
 
-footer{border-top:1px solid rgba(114,216,220,.24)!important;background:#050708!important}
+footer{border-top:1px solid rgba(114,216,220,.24)!important;background:var(--black)!important}
 
 /* ========================= RESPONSIVE ========================= */
 @media(max-width:1050px) and (min-width:701px){

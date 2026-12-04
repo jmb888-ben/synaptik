@@ -1,0 +1,148 @@
+/* Palette de l’accueil sur fond beige. Les éléments de projection gardent leur propre contraste. */
+.paper-section {
+  --paper: #f8f4eb;
+  --syn-ink: var(--paper);
+  --syn-panel: var(--paper);
+  --syn-copy: #1d211e;
+  --syn-muted: #505951;
+  --syn-accent: #23544e;
+  --syn-line: #bcb8ad;
+  --black: var(--paper);
+  --white: var(--syn-copy);
+  --g3: var(--syn-line);
+  --g4: var(--syn-muted);
+  --g5: var(--syn-muted);
+  --g6: var(--syn-copy);
+  --hud: var(--syn-accent);
+  --hud-soft: var(--syn-accent);
+  --hud-line: var(--syn-line);
+  --hud-dim: var(--syn-line);
+  color-scheme: light;
+  background-color: var(--paper) !important;
+  border-top-color: var(--syn-line) !important;
+  color: var(--syn-copy);
+}
+
+#main-content .paper-section .editorial-accent,
+#about.paper-section :is(.studio-intro a, .studio-offer-link a, .studio-production h3 > span) {
+  color: var(--syn-accent) !important;
+}
+
+.paper-section :is(.stag, .vtitle, .final-section-title, .vitem-title) {
+  color: var(--syn-copy) !important;
+}
+
+.paper-section .sidx,
+.paper-section .abody,
+.paper-section .syn-film-summary,
+#about.paper-section :is(.studio-intro p, .studio-production p) {
+  color: var(--syn-muted) !important;
+}
+
+.paper-section :is(.stag, .sidx, .syn-film-more, .syn-film-summary) {
+  opacity: 1 !important;
+}
+
+.paper-section .shdr {
+  border-bottom-color: var(--syn-line) !important;
+}
+
+.paper-section :is(a, button, summary):focus-visible {
+  outline-color: var(--syn-accent);
+}
+
+#dernier-film.paper-section .vitem {
+  border-color: var(--syn-line) !important;
+}
+
+#dernier-film.paper-section .video-frame {
+  --frame-ink: #577971;
+  --ruler-ink: #a4ada2;
+}
+
+#dernier-film.paper-section .watch-cue {
+  background: #101413;
+  border-color: #b4cbc5 !important;
+  color: #fff;
+}
+
+#about.paper-section #services {
+  background: transparent;
+}
+
+#about.paper-section :is(.studio-intro a, .studio-offer-link a) {
+  text-decoration-color: var(--syn-accent);
+}
+
+#about.paper-section .workflow-node {
+  border-color: var(--syn-line);
+}
+
+#about.paper-section .workflow-step.is-active .workflow-node {
+  border-color: var(--syn-accent);
+  color: var(--paper);
+}
+
+#about.paper-section .workflow-marker {
+  background: var(--syn-accent);
+  box-shadow: none;
+}
+
+#contact.paper-section {
+  isolation: isolate;
+}
+
+#contact.paper-section .contact-reference {
+  mix-blend-mode: multiply;
+}
+
+#contact.paper-section .contact-reference img {
+  filter: grayscale(1) invert(1) !important;
+}
+
+#contact.paper-section::after {
+  background: linear-gradient(90deg, var(--paper) 22%, color-mix(in srgb, var(--paper) 88%, transparent) 39%, transparent 76%) !important;
+}
+
+#contact.paper-section :is(.cpre, .contact-location) {
+  color: var(--syn-muted);
+}
+
+#contact.paper-section .sp-contact-entry a {
+  border-color: var(--syn-accent);
+  background: var(--syn-accent);
+  color: var(--paper);
+}
+
+#contact.paper-section .sp-contact-entry a:is(:hover, :focus-visible) {
+  background: var(--syn-copy);
+}
+
+#contact.paper-section .sp-contact-entry a span {
+  color: currentColor;
+}
+
+#contact.paper-section .cemailw {
+  border-color: var(--syn-line);
+  background: var(--paper);
+}
+
+#contact.paper-section .cemailw:is(:hover, :focus-visible) {
+  border-color: var(--syn-accent);
+}
+
+@media (min-width: 701px) {
+  #contact.paper-section > .abody {
+    max-width: min(46vw, 36rem) !important;
+  }
+
+  #contact.paper-section .contact-reference {
+    width: 47% !important;
+  }
+}
+
+@media (max-width: 700px) {
+  #contact.paper-section::after {
+    background: linear-gradient(180deg, var(--paper) 22%, color-mix(in srgb, var(--paper) 86%, transparent) 64%, transparent) !important;
+  }
+}

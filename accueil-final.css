@@ -554,9 +554,6 @@
 main > #tarifs.home-pricing-summary .sp-card {
   border-radius: 0 !important;
 }
-main > #tarifs.home-pricing-summary .sp-featured-label {
-  color: #071012 !important;
-}
 .home-pricing-summary .sp-card .sp-button {
   margin-top: auto;
 }

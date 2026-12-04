@@ -1,5 +1,5 @@
 /* Synaptik — offer and contact pages. Scoped to these pages only. */
-.sp-offer-page{margin:0;background:#050708;color:#eef4f4;font:300 16px/1.65 "itc-avant-garde-gothic-pro",Arial,sans-serif;-webkit-font-smoothing:antialiased}
+.sp-offer-page{margin:0;background:var(--syn-ink,#000);color:#eef4f4;font:300 16px/1.65 "itc-avant-garde-gothic-pro",Arial,sans-serif;-webkit-font-smoothing:antialiased}
 .sp-offer-page *,.sp-offer-page *::before,.sp-offer-page *::after{box-sizing:border-box}
 .sp-offer-page [hidden]{display:none!important}
 .sp-offer-page a{color:inherit;text-underline-offset:4px}
@@ -36,7 +36,7 @@
 .sp-offer-page .sp-offer-details{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:70px;padding:58px 0 62px}
 .sp-offer-page .sp-offer-details h2,.sp-offer-page .sp-offer-scope h2,.sp-offer-page .sp-related h2{font-size:clamp(25px,2.8vw,34px);font-weight:300;line-height:1.2;letter-spacing:-.025em;margin:0 0 24px}
 .sp-offer-page .sp-offer-needs p{font-size:16px;line-height:1.8;color:#c1cfd0;max-width:550px}
-.sp-offer-page .sp-offer-included{padding:28px 30px 23px;border:1px solid rgba(114,216,220,.25);background:rgba(114,216,220,.025);align-self:start}
+.sp-offer-page .sp-offer-included{padding:28px 30px 23px;border:1px solid rgba(114,216,220,.25);background:var(--syn-ink,#000);align-self:start}
 .sp-offer-page .sp-offer-included .sp-eyebrow{margin-bottom:16px}
 .sp-offer-page .sp-offer-included h2{font-size:29px;margin-bottom:10px}
 .sp-offer-page .sp-offer-list{list-style:none;margin:0;padding:0;font-size:14px;color:#d0d9da}
@@ -67,7 +67,7 @@
 .sp-offer-page .sp-form-field{margin-bottom:21px;min-width:0}
 .sp-offer-page .sp-project-form label{display:block;font-size:12px;line-height:1.5;margin:0 0 9px;color:#d0ddde}
 .sp-offer-page .sp-form-optional{color:#92aaad;font-size:11px}
-.sp-offer-page .sp-project-form input,.sp-offer-page .sp-project-form select,.sp-offer-page .sp-project-form textarea{display:block;width:100%;max-width:100%;border:1px solid rgba(114,216,220,.31);border-radius:0;background:#071013;color:#eef4f4;padding:13px 14px;font:300 14px/1.7 "itc-avant-garde-gothic-pro",Arial,sans-serif;color-scheme:dark}
+.sp-offer-page .sp-project-form input,.sp-offer-page .sp-project-form select,.sp-offer-page .sp-project-form textarea{display:block;width:100%;max-width:100%;border:1px solid rgba(114,216,220,.31);border-radius:0;background:var(--syn-ink,#000);color:#eef4f4;padding:13px 14px;font:300 14px/1.7 "itc-avant-garde-gothic-pro",Arial,sans-serif;color-scheme:dark}
 .sp-offer-page .sp-project-form input::placeholder,.sp-offer-page .sp-project-form textarea::placeholder{color:#829b9f;opacity:1}
 .sp-offer-page .sp-project-form textarea{resize:vertical;min-height:130px}
 .sp-offer-page .sp-project-form input:focus,.sp-offer-page .sp-project-form select:focus,.sp-offer-page .sp-project-form textarea:focus{border-color:#72d8dc}
@@ -75,10 +75,10 @@
 .sp-offer-page .sp-project-form>.sp-button{max-width:100%;font-size:13px;margin-top:6px}
 .sp-offer-page .sp-form-help{font-size:11px;line-height:1.8;color:#9db2b4;margin-top:16px}
 .sp-offer-page .sp-form-help a{color:#c1dcde}
-.sp-offer-page .sp-form-result{margin-top:28px;padding:25px;border:1px solid #72d8dc;background:rgba(114,216,220,.035)}
+.sp-offer-page .sp-form-result{margin-top:28px;padding:25px;border:1px solid #72d8dc;background:var(--syn-ink,#000)}
 .sp-offer-page .sp-form-result h3{font-size:23px;font-weight:300;line-height:1.3;margin:0 0 10px}
 .sp-offer-page .sp-form-result>p{font-size:12px;line-height:1.8;color:#b8c8ca;margin:0 0 18px}
-.sp-offer-page .sp-form-result textarea.sp-brief-preview{min-height:250px;background:#050b0d;font:400 12px/1.8 "IBM Plex Mono",monospace;margin-bottom:18px}
+.sp-offer-page .sp-form-result textarea.sp-brief-preview{min-height:250px;background:var(--syn-ink,#000);font:400 12px/1.8 "IBM Plex Mono",monospace;margin-bottom:18px}
 .sp-offer-page .sp-result-actions{display:flex;align-items:center;gap:15px;flex-wrap:wrap}
 .sp-offer-page .sp-result-actions .sp-email-link{width:100%;margin-bottom:4px}
 .sp-offer-page .sp-result-actions .sp-copy-brief,.sp-offer-page .sp-download-brief{padding:3px 0;background:transparent;border:0;color:#bde5e7;font:400 11px/1.6 "IBM Plex Mono",monospace;text-decoration:underline;text-underline-offset:4px;cursor:pointer}
@@ -89,8 +89,8 @@
 .sp-offer-page .sp-related-heading>a{font-size:12px;color:#b7dadd;text-decoration:none;white-space:nowrap}
 .sp-offer-page .sp-related-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}
 .sp-offer-page .sp-related-grid.sp-related-four{grid-template-columns:repeat(4,minmax(0,1fr))}
-.sp-offer-page .sp-related-offer{display:flex;flex-direction:column;gap:19px;padding:23px;border:1px solid rgba(114,216,220,.23);text-decoration:none;background:rgba(114,216,220,.015);transition:background .18s,border-color .18s}
-.sp-offer-page .sp-related-offer:hover{background:rgba(114,216,220,.05);border-color:rgba(114,216,220,.6)}
+.sp-offer-page .sp-related-offer{display:flex;flex-direction:column;gap:19px;padding:23px;border:1px solid rgba(114,216,220,.23);text-decoration:none;background:var(--syn-ink,#000);transition:background .18s,border-color .18s}
+.sp-offer-page .sp-related-offer:hover{border-color:rgba(114,216,220,.6)}
 .sp-offer-page .sp-related-offer-name{display:flex;justify-content:space-between;gap:12px;font-size:19px;line-height:1.3;letter-spacing:-.02em}
 .sp-offer-page .sp-related-offer-name>span:last-child{color:#72d8dc}
 .sp-offer-page .sp-related-offer-price{font:400 11px/1.7 "IBM Plex Mono",monospace;color:#adc4c6}
@@ -118,7 +118,7 @@
   .sp-offer-page .sp-site-nav{flex:1;min-width:0;display:flex;justify-content:flex-end;flex-wrap:wrap}
   .sp-offer-page .sp-nav-links{justify-content:flex-end;gap:9px 18px;flex-wrap:wrap;font-size:10px}
   .sp-offer-page .sp-nav-enhanced .sp-site-nav{position:static;flex:0 0 auto;flex-wrap:nowrap}
-  .sp-offer-page .sp-nav-enhanced .sp-nav-links{display:none;position:absolute;left:0;right:0;top:100%;z-index:31;max-height:calc(100dvh - 100px);overflow-y:auto;flex-direction:column;align-items:stretch;justify-content:flex-start;gap:0;width:auto;padding:10px 22px 14px;border-top:1px solid rgba(114,216,220,.2);border-bottom:1px solid rgba(114,216,220,.35);background:#050708;box-shadow:0 20px 30px rgba(0,0,0,.4);font-size:12px}
+  .sp-offer-page .sp-nav-enhanced .sp-nav-links{display:none;position:absolute;left:0;right:0;top:100%;z-index:31;max-height:calc(100dvh - 100px);overflow-y:auto;flex-direction:column;align-items:stretch;justify-content:flex-start;gap:0;width:auto;padding:10px 22px 14px;border-top:1px solid rgba(114,216,220,.2);border-bottom:1px solid rgba(114,216,220,.35);background:var(--syn-ink,#000);box-shadow:0 20px 30px rgba(0,0,0,.4);font-size:12px}
   .sp-offer-page .sp-nav-enhanced .sp-nav-links li{width:100%}
   .sp-offer-page .sp-nav-enhanced .sp-nav-links a{display:flex;align-items:center;min-height:44px;padding:10px 6px;border-bottom:1px solid rgba(114,216,220,.12);font-size:12px}
   .sp-offer-page .sp-nav-enhanced .sp-nav-links li:last-child a{border-bottom:0}
