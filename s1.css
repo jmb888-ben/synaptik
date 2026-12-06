@@ -2,7 +2,7 @@
    BASE
 ============================================================ */
 :root{
-  --black:#000;--white:#fff;
+  --black:#000;--white:var(--syn-beige);
   --g1:#0c0c0c;--g2:#161616;--g3:#222;--g4:#444;--g5:#888;--g6:#aaa;
   --ff-t:'Barlow Condensed',sans-serif;
   --ff-m:'Space Mono',monospace;
@@ -55,7 +55,7 @@ body.motion-preview::before{content:'';position:fixed;inset:0;background:radial-
 }
 
 #playerOverlay.active #overlayPlayer{transform:scale(1);opacity:1;}
-#closePlayer{position:absolute;top:1.5rem;right:1.5rem;z-index:2;background:none;border:1px solid rgba(255,255,255,.2);color:white;font-family:var(--ff-m);font-size:.62rem;letter-spacing:.18em;padding:.6rem 1.1rem;cursor:pointer;transition:background .2s,color .2s,border-color .2s;}
+#closePlayer{position:absolute;top:1.5rem;right:1.5rem;z-index:2;background:none;border:1px solid rgba(255,255,255,.2);color:var(--syn-beige);font-family:var(--ff-m);font-size:.62rem;letter-spacing:.18em;padding:.6rem 1.1rem;cursor:pointer;transition:background .2s,color .2s,border-color .2s;}
 #closePlayer:hover{background:var(--white);color:var(--black);border-color:var(--white);}
 #overlayPlayer{
   width:100vw;

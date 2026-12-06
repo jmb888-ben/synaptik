@@ -1,6 +1,6 @@
 .syn-pricing{
   padding:0!important;margin:0;
-  --sp-bg:#000;--sp-white:#eef4f4;--sp-muted:#b8c4c6;--sp-cyan:#72d8dc;
+  --sp-bg:#000;--sp-white:var(--syn-beige);--sp-muted:#b8c4c6;--sp-cyan:#72d8dc;
   --sp-line:rgba(114,216,220,.24);--sp-soft-line:rgba(114,216,220,.14);
   --sp-font:"itc-avant-garde-gothic-pro",Arial,sans-serif;--sp-mono:"IBM Plex Mono",monospace;
   background:var(--sp-bg)!important;
@@ -224,10 +224,10 @@
 .syn-pricing [id]{scroll-margin-top:96px}
 .syn-pricing .sp-faq{padding-bottom:64px}
 .restored-nav .nav-brand-logo{height:auto!important}
-.restored-nav .sp-nav-toggle{display:none;padding:9px 14px;border:1px solid rgba(114,216,220,.4);border-radius:0;background:transparent;color:#eef4f4;font:400 11px/1.5 "IBM Plex Mono",monospace;cursor:pointer}
+.restored-nav .sp-nav-toggle{display:none;padding:9px 14px;border:1px solid rgba(114,216,220,.4);border-radius:0;background:transparent;color:var(--syn-beige);font:400 11px/1.5 "IBM Plex Mono",monospace;cursor:pointer}
 .restored-nav .sp-nav-toggle:focus-visible{outline:2px solid #72d8dc;outline-offset:4px}
 #contact .sp-contact-entry{position:relative;z-index:2;margin:0 0 30px}
-#contact .sp-contact-entry a{display:inline-flex;align-items:center;gap:40px;padding:14px 19px;border:1px solid rgba(114,216,220,.5);color:#eef4f4;font:400 13px/1.5 "itc-avant-garde-gothic-pro",Arial,sans-serif;text-decoration:none}
+#contact .sp-contact-entry a{display:inline-flex;align-items:center;gap:40px;padding:14px 19px;border:1px solid rgba(114,216,220,.5);color:var(--syn-beige);font:400 13px/1.5 "itc-avant-garde-gothic-pro",Arial,sans-serif;text-decoration:none}
 #contact .sp-contact-entry a span{color:#72d8dc;font-size:20px}
 #contact .sp-contact-entry a:hover{background:rgba(114,216,220,.08)}
 #contact .sp-contact-entry a:focus-visible{outline:2px solid #72d8dc;outline-offset:4px}
@@ -243,7 +243,7 @@
 
 .syn-pricing .sp-monthly .sp-monthly-subscription {
   display: block;
-  color: #f5f5f5;
+  color: var(--syn-beige);
   font-size: clamp(1.25rem, 2.1vw, 1.75rem);
   font-weight: 600;
   line-height: 1.2;

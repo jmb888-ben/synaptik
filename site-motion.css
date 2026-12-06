@@ -36,5 +36,5 @@
   :is(.studio-intro-link, .final-section-link):hover > span[aria-hidden="true"] {
     translate: 4px 0;
   }
-  .study-compare-toggle:hover { color: #fff; }
+  .study-compare-toggle:hover { color: var(--syn-beige); }
 }

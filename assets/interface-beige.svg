@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <filter id="teinte" x="0" y="0" width="1" height="1" color-interpolation-filters="sRGB">
+    <feComponentTransfer>
+      <feFuncR type="linear" slope="0.945098"/>
+      <feFuncG type="linear" slope="0.909804"/>
+      <feFuncB type="linear" slope="0.847059"/>
+    </feComponentTransfer>
+  </filter>
+</svg>

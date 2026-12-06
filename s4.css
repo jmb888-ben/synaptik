@@ -179,7 +179,7 @@
   color:var(--g6) !important;
 }
 .contact-signature strong{
-  color:#fff;
+  color:var(--syn-beige);
 }
 
 /* Footer — liens uniquement utiles et vérifiables */

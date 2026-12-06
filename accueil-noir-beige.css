@@ -1,6 +1,6 @@
 /* Palette de l’accueil sur fond beige. Les éléments de projection gardent leur propre contraste. */
 .paper-section {
-  --paper: #f1e8d8;
+  --paper: var(--syn-beige);
   --syn-ink: var(--paper);
   --syn-panel: var(--paper);
   --syn-copy: #1d211e;
@@ -63,7 +63,7 @@
 #dernier-film.paper-section .watch-cue {
   background: #101413;
   border-color: #b4cbc5 !important;
-  color: #fff;
+  color: var(--syn-beige);
 }
 
 #about.paper-section #services {

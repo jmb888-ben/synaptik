@@ -72,10 +72,12 @@
 .syn-project-actions .seo-cta{display:inline-flex;align-items:center;gap:12px;margin:0;min-height:44px}
 .syn-project-actions .seo-cta span{display:inline-block}
 .syn-project-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,2vw,22px);margin:24px 0 48px}
-.syn-project-card{display:flex;flex-direction:column;gap:10px;border:1px solid var(--syn-line,rgba(114,216,220,.24));border-radius:4px;overflow:hidden;background:var(--syn-panel,#101518);text-decoration:none!important;color:var(--syn-copy,#eef4f4)!important;min-width:0;padding-bottom:20px}
+.syn-project-card{display:flex;flex-direction:column;gap:10px;border:1px solid var(--syn-line,rgba(114,216,220,.24));border-radius:4px;overflow:hidden;background:var(--syn-panel,#101518);text-decoration:none!important;color:var(--syn-copy,var(--syn-beige))!important;min-width:0;padding-bottom:20px}
 .syn-project-thumb{position:relative;aspect-ratio:16/9;background:#000;overflow:hidden}
 .syn-project-thumb img{display:block;width:100%;height:100%;object-fit:contain;object-position:center}
-.syn-project-play{position:absolute;right:12px;bottom:12px;display:grid;place-items:center;width:34px;height:34px;border:1px solid rgba(220,242,244,.6);border-radius:50%;background:rgba(0,0,0,.62);font-size:12px;color:#eef4f4;pointer-events:none}
+.syn-project-play{position:absolute;right:12px;bottom:12px;display:grid;place-items:center;width:34px;height:34px;border:1px solid rgba(220,242,244,.6);border-radius:50%;background:rgba(0,0,0,.62);font-size:12px;color:var(--syn-beige);pointer-events:none}
+
+.pring svg path { fill: var(--syn-beige); }
 .syn-project-category{margin:5px 16px 0;font:400 10px/1.5 "IBM Plex Mono",monospace;letter-spacing:.03em;color:var(--syn-accent,#72d8dc)}
 .syn-project-name{display:flex;justify-content:space-between;align-items:baseline;gap:6px;margin:0 16px;font:500 clamp(17px,1.8vw,22px)/1.25 var(--type-editorial,"itc-avant-garde-gothic-pro",Arial,sans-serif);overflow-wrap:normal}
 .syn-project-name>span{font-size:14px;color:var(--syn-accent,#72d8dc);flex-shrink:0}
@@ -180,7 +182,7 @@ main > #creations {
 #about .studio-offer-link a,
 #reel .mid-cta-link,
 #vfeed .syn-film-description .syn-film-more {
-  color: #f5f5f5 !important;
+  color: var(--syn-beige) !important;
 }
 
 .home-hero-text .landing-role,
@@ -195,8 +197,8 @@ main > #creations {
 }
 
 .home-hero-text .landing-actions .landing-btn-primary {
-  background: #f5f5f5 !important;
-  border-color: #f5f5f5 !important;
+  background: var(--syn-beige) !important;
+  border-color: var(--syn-beige) !important;
   color: #161616 !important;
 }
 

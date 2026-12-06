@@ -23,7 +23,7 @@
   border:1px solid rgba(255,255,255,.18);
   background:rgba(0,0,0,.48);
   backdrop-filter:blur(8px);
-  color:#fff;
+  color:var(--syn-beige);
   font-family:var(--ff-m);
   font-size:.58rem;
   letter-spacing:.08em;
@@ -92,7 +92,7 @@ nav{
   right:0;
   bottom:-.38rem;
   height:1px;
-  background:#fff;
+  background:var(--syn-beige);
   transform:scaleX(0);
   transform-origin:left;
   transition:transform .2s ease;
@@ -143,7 +143,7 @@ nav{
 
 @media(max-width:700px){
   .nlinks a.is-active{
-    color:#fff !important;
+    color:var(--syn-beige) !important;
     opacity:1 !important;
   }
 }
@@ -247,7 +247,7 @@ nav{
 
 .scroll-cue:hover,
 .scroll-cue:focus-visible{
-  color:#fff;
+  color:var(--syn-beige);
 }
 
 .scroll-line{
@@ -266,7 +266,7 @@ nav{
   left:-60%;
   width:60%;
   height:1px;
-  background:#fff;
+  background:var(--syn-beige);
   animation:scrollCue 1.8s ease-in-out infinite;
 }
 

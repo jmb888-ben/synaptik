@@ -7,7 +7,7 @@
 
 :root{
   --black:#000;
-  --white:#eef4f4;
+  --white:var(--syn-beige);
   --g5:#b8c4c6;
   --g6:#d0d9da;
   --hud:#72d8dc;
@@ -50,7 +50,7 @@ button,input,textarea,select{font-family:var(--ff-t)}
 .restored-nav{
   --ff-t:"Barlow Condensed",sans-serif;
   --ff-m:"Space Mono",monospace;
-  --white:#E7EAED;
+  --white:var(--syn-beige);
   --g5:#A7AEB6;
   --accent:#8293A5;
   --accent-dim:rgba(130,147,165,.25);

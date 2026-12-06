@@ -1,10 +1,11 @@
 /* Synaptik redesign preview — editorial restraint, cinematic contrast, responsive rhythm. */
 :root {
+  --syn-beige: #f1e8d8;
   --syn-ink: #000;
   --syn-panel: var(--syn-ink);
   --syn-panel-soft: var(--syn-ink);
   --syn-line: rgba(227, 240, 244, .14);
-  --syn-copy: #f0f4f5;
+  --syn-copy: var(--syn-beige);
   --syn-muted: #a6b1b5;
   --syn-accent: #86D8E4;
   --syn-ease: cubic-bezier(.2, .72, .25, 1);
@@ -81,7 +82,7 @@ main > section:not(.syn-pricing) { padding-block: clamp(82px, 11vw, 156px) !impo
 #vfeed { margin-top: 16px; }
 .vfeed, .v-grid, .video-grid { gap: 16px !important; }
 .vcard, .video-card, .vitem { border: 1px solid var(--syn-line) !important; border-radius: 4px; overflow: hidden; background: var(--syn-panel) !important; transition: border-color .28s var(--syn-ease), transform .4s var(--syn-ease), box-shadow .4s var(--syn-ease); }
-.vitem-title { color: #fff !important; font-family: "itc-avant-garde-gothic-pro", Arial, sans-serif !important; font-weight: 600 !important; letter-spacing: -.045em !important; }
+.vitem-title { color: var(--syn-beige) !important; font-family: "itc-avant-garde-gothic-pro", Arial, sans-serif !important; font-weight: 600 !important; letter-spacing: -.045em !important; }
 :is(#vfeed,#reel-feed) .vitem .vitem-meta .vitem-title { font-size: clamp(3rem, 4.7vw, 4.5rem) !important; line-height: 1.2 !important; }
 .vcard:hover, .video-card:hover, .vitem:hover { border-color: rgba(134,216,228,.45) !important; transform: translateY(-4px); box-shadow: 0 18px 45px rgba(0,0,0,.32); }
 .vcard img, .video-card img, .vitem img { transition: transform .65s var(--syn-ease), filter .65s var(--syn-ease); }
@@ -340,7 +341,7 @@ main > section:not(.syn-pricing) { padding-block: clamp(82px, 11vw, 156px) !impo
 
 #about .shdr .stag {
   font-size: clamp(1.625rem, 3.12vw, 2.6rem) !important;
-  color: #fff !important;
+  color: var(--syn-beige) !important;
   text-transform: uppercase !important;
 }
 

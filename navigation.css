@@ -15,7 +15,7 @@ nav.syn-site-nav {
   border-bottom: 1px solid #282d30 !important;
   backdrop-filter: none !important;
   -webkit-backdrop-filter: none !important;
-  color: #e4e6e7;
+  color: var(--syn-beige);
 }
 
 .syn-site-nav-space { height: 76px; }
@@ -31,6 +31,7 @@ nav.syn-site-nav {
   display: block;
   width: clamp(146px, 15vw, 214px);
   height: auto;
+  filter: url('/assets/interface-beige.svg#teinte');
 }
 
 .syn-site-nav .sp-nav-links {
@@ -59,14 +60,14 @@ nav.syn-site-nav {
 }
 
 .syn-site-nav .sp-nav-links a[aria-current] {
-  color: #f5f5f5;
+  color: var(--syn-beige);
   text-decoration: underline;
   text-decoration-color: #83d6df;
   text-underline-offset: .4em;
 }
 
 .syn-site-nav .sp-nav-links a:hover,
-.syn-site-nav .sp-nav-toggle:hover { color: #fff; }
+.syn-site-nav .sp-nav-toggle:hover { color: var(--syn-beige); }
 
 .syn-site-nav :is(a, button):focus-visible {
   outline: 2px solid #83d6df;
@@ -80,6 +81,7 @@ nav.syn-site-nav {
   border: 1px solid #555e61;
   border-radius: 0;
   background: transparent;
+  color: var(--syn-beige);
   cursor: pointer;
 }
 

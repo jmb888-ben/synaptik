@@ -2,7 +2,7 @@
   --etudes-ink: var(--syn-ink, #080b0d);
   --etudes-panel: var(--syn-panel, #101518);
   --etudes-line: var(--syn-line, #2c383d);
-  --etudes-text: var(--syn-copy, #f0f4f5);
+  --etudes-text: var(--syn-copy, var(--syn-beige));
   --etudes-muted: var(--syn-muted, #a6b1b5);
   --etudes-accent: var(--syn-accent, #86d8e4);
   display: grid;
@@ -209,7 +209,7 @@
   display: inline-flex;
   align-items: center;
   min-height: 44px;
-  color: #f5f5f5;
+  color: var(--syn-beige);
   text-decoration: underline;
   text-decoration-color: #9c9c9c;
 }
@@ -219,7 +219,7 @@
 }
 
 .film-study-caption a:focus-visible {
-  outline-color: #f5f5f5;
+  outline-color: var(--syn-beige);
 }
 
 @media (max-width: 700px) {

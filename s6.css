@@ -19,7 +19,7 @@
   letter-spacing:.09em;
   text-transform:none;
 }
-.reel-kicker{color:#fff;}
+.reel-kicker{color:var(--syn-beige);}
 .reel-note{color:var(--g5);text-align:right;}
 
 /* Reel principal, dans un flux séparé. */
@@ -290,7 +290,7 @@ footer .flinks a:hover{
   border-bottom-color:rgba(255,255,255,.22) !important;
 }
 #contact .cemailw:hover{
-  border-bottom-color:#fff !important;
+  border-bottom-color:var(--syn-beige) !important;
 }
 
 /* Home: separate reel and portfolio, same graduated player frames. */
