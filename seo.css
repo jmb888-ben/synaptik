@@ -22,7 +22,8 @@ strong{font-weight:500}
   padding-block: 0 !important;
 }
 
-.studio-faq > p {
+.studio-faq > p,
+.seo-film-examples > p {
   font-weight: 400;
 }
 
