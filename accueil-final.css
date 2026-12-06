@@ -268,14 +268,24 @@
   font-size: clamp(1.7rem, 17cqi, 13rem) !important;
 }
 
+.hero-proto--bande :is(.hero-studio-description, .landing-role) {
+  text-align: justify;
+  text-align-last: justify;
+  white-space: nowrap;
+}
+
+.hero-proto--bande .hero-studio-description {
+  width: var(--bande-description-width, 100%);
+  margin: clamp(8px, 1vw, 14px) 0 0 var(--bande-description-offset, 0px);
+  color: #e7eaed;
+  font-size: min(2.9cqi, 1.4rem);
+  line-height: 1.4;
+}
+
 .hero-proto--bande .landing-role {
-  display: flex;
-  justify-content: space-between;
-  flex-wrap: nowrap;
   width: var(--bande-role-width, 100%);
   margin: clamp(5px, .6vw, 9px) 0 0 var(--bande-role-offset, 0px);
   font-size: clamp(.69rem, 3.95cqi, 1.58rem) !important;
-  white-space: nowrap;
 }
 
 .hero-proto--bande .landing-role > span:nth-child(even) {
@@ -400,7 +410,7 @@
   }
 }
 @media (max-width: 359px) {
-  .hero-proto .landing-role > span:nth-child(even) { display: none; }
+  .hero-proto:not(.hero-proto--bande) .landing-role > span:nth-child(even) { display: none; }
   .hero-proto--bande .landing-actions .landing-btn { padding-inline: .5rem !important; }
 }
 

@@ -42,7 +42,8 @@ function initFilmChapterJumps() {
 function alignBandeTypography() {
   const title = document.querySelector('.hero-proto--bande h1');
   if (!title) return;
-  const formats = title.nextElementSibling;
+  const description = title.parentElement.querySelector('.hero-studio-description');
+  const formats = title.parentElement.querySelector('.landing-role');
   const tagline = document.querySelector('.proto-bande-slogan .landing-tagline');
   const context = document.createElement('canvas').getContext('2d');
 
@@ -63,8 +64,12 @@ function alignBandeTypography() {
     const titleLeft = first.getBoundingClientRect().left + inkInset(first, 'L', 'start');
     const titleRight = last.getBoundingClientRect().right - inkInset(last, 'A', 'end');
     const formatsLeft = titleLeft - inkInset(formats.firstElementChild, 'F', 'start');
-    const formatsRight = titleRight + inkInset(formats.lastElementChild, 'e', 'end');
+    const formatsRight = titleRight + inkInset(formats.lastElementChild, 'n', 'end');
     const taglineLeft = titleLeft - inkInset(tagline.firstElementChild, 'L', 'start');
+    const descriptionLeft = titleLeft - inkInset(description, 'S', 'start');
+    const descriptionRight = titleRight + inkInset(description, '.', 'end');
+    description.style.setProperty('--bande-description-offset', `${descriptionLeft - origin}px`);
+    description.style.setProperty('--bande-description-width', `${descriptionRight - descriptionLeft}px`);
     formats.style.setProperty('--bande-role-offset', `${formatsLeft - origin}px`);
     formats.style.setProperty('--bande-role-width', `${formatsRight - formatsLeft}px`);
     tagline.style.setProperty('--bande-slogan-left', `${taglineLeft - origin}px`);
