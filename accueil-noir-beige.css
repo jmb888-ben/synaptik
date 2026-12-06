@@ -1,6 +1,6 @@
 /* Palette de l’accueil sur fond beige. Les éléments de projection gardent leur propre contraste. */
 .paper-section {
-  --paper: #f8f4eb;
+  --paper: #f1e8d8;
   --syn-ink: var(--paper);
   --syn-panel: var(--paper);
   --syn-copy: #1d211e;
