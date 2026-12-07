@@ -90,18 +90,26 @@
 
 #contact.paper-section {
   isolation: isolate;
+  min-height: 90svh !important;
 }
 
 #contact.paper-section .contact-reference {
+  inset: 0 !important;
+  width: 100% !important;
+  opacity: 1 !important;
+  scale: 0.64;
+  transform-origin: right center;
   mix-blend-mode: multiply;
 }
 
 #contact.paper-section .contact-reference img {
+  object-fit: cover !important;
+  object-position: left center !important;
   filter: grayscale(1) invert(1) !important;
 }
 
 #contact.paper-section::after {
-  background: linear-gradient(90deg, var(--paper) 22%, color-mix(in srgb, var(--paper) 88%, transparent) 39%, transparent 76%) !important;
+  background: linear-gradient(90deg, var(--paper) 25%, color-mix(in srgb, var(--paper) 94%, transparent) 43%, transparent 72%) !important;
 }
 
 #contact.paper-section :is(.cpre, .contact-location) {
@@ -135,14 +143,25 @@
   #contact.paper-section > .abody {
     max-width: min(46vw, 36rem) !important;
   }
+}
 
-  #contact.paper-section .contact-reference {
-    width: 47% !important;
+@media (min-width: 701px) and (max-width: 1000px) {
+  #contact.paper-section .contact-reference img {
+    object-position: 14% center !important;
   }
 }
 
 @media (max-width: 700px) {
+  #contact.paper-section .contact-reference {
+    top: 28% !important;
+    transform-origin: center;
+  }
+
+  #contact.paper-section .contact-reference img {
+    object-position: 42% center !important;
+  }
+
   #contact.paper-section::after {
-    background: linear-gradient(180deg, var(--paper) 22%, color-mix(in srgb, var(--paper) 86%, transparent) 64%, transparent) !important;
+    background: linear-gradient(180deg, var(--paper) 37%, color-mix(in srgb, var(--paper) 80%, transparent) 62%, transparent 94%) !important;
   }
 }
