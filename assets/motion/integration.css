@@ -1,0 +1,158 @@
+.paper-section.syn-motion-dark {
+  --paper: #000;
+  --syn-copy: var(--syn-beige);
+  --syn-muted: #a6b1b5;
+  --syn-accent: #86d8e4;
+  --syn-line: #283237;
+  color-scheme: dark;
+}
+
+.syn-motion-panel {
+  position: relative;
+  min-width: 0;
+  overflow: hidden;
+  isolation: isolate;
+  aspect-ratio: 16 / 9;
+  background: #000;
+  --motion-fade-x: clamp(22px, 5%, 68px);
+  --motion-fade-y: clamp(18px, 9%, 52px);
+  --motion-fade-horizontal: linear-gradient(90deg, transparent, #000 var(--motion-fade-x), #000 calc(100% - var(--motion-fade-x)), transparent);
+  --motion-fade-vertical: linear-gradient(180deg, transparent, #000 var(--motion-fade-y), #000 calc(100% - var(--motion-fade-y)), transparent);
+  -webkit-mask-image: var(--motion-fade-horizontal), var(--motion-fade-vertical);
+  -webkit-mask-composite: source-in;
+  mask-image: var(--motion-fade-horizontal), var(--motion-fade-vertical);
+  mask-composite: intersect;
+}
+.syn-motion-frame {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+.syn-motion-panel[id],
+.syn-motion-earth[id] {
+  scroll-margin-top: 6rem;
+}
+.syn-static-hero,
+.syn-static-hero *,
+.syn-static-hero *::before,
+.syn-static-hero *::after {
+  animation: none !important;
+  transition: none !important;
+}
+.motion-js .motion-live .syn-static-hero :is(.landing-boot-row, .landing-role, .landing-tagline, .landing-actions) {
+  opacity: 1 !important;
+  transform: none !important;
+}
+.hero-proto .vitruve-visual {
+  background: transparent !important;
+  --vitruve-fade-x: linear-gradient(90deg, transparent 3%, #000 9% 91%, transparent 97%);
+  --vitruve-fade-y: linear-gradient(180deg, transparent 4%, #000 12% 84%, transparent 92%);
+  -webkit-mask-image: var(--vitruve-fade-x), var(--vitruve-fade-y);
+  -webkit-mask-composite: source-in;
+  mask-image: var(--vitruve-fade-x), var(--vitruve-fade-y);
+  mask-composite: intersect;
+}
+.hero-proto .vitruve-visual::before,
+.hero-proto .vitruve-visual::after {
+  content: none !important;
+}
+.vitruve-visual .vitruve-effects {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  pointer-events: none;
+  mix-blend-mode: screen;
+}
+#about .syn-motion-studio {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  isolation: isolate;
+}
+.syn-motion-studio > .studio-intro,
+.syn-motion-studio-panel {
+  grid-area: 1 / 1;
+}
+.syn-motion-studio > .studio-intro {
+  align-self: start;
+  z-index: 1;
+  text-shadow: 0 1px 5px #000, 0 0 18px #000;
+}
+.syn-motion-studio-panel {
+  /* The former right column took .92 of 1.92 shares, now scaled by 1.2. */
+  width: calc((min(100%, 70rem) - clamp(1.35rem, 3.2vw, 3.5rem)) * .575);
+  aspect-ratio: 7 / 5;
+  align-self: center;
+  justify-self: end;
+  opacity: .7;
+  pointer-events: none;
+}
+.syn-motion-flow {
+  aspect-ratio: 11 / 3;
+  margin-block: clamp(.85rem, 2vw, 1.65rem) clamp(1.65rem, 3.2vw, 2.75rem);
+  --motion-fade-horizontal: linear-gradient(90deg, transparent, #0003 4%, #000b 9%, #000 15% 85%, #000b 91%, #0003 96%, transparent);
+  --motion-fade-vertical: linear-gradient(180deg, transparent, #0003 5%, #000b 11%, #000 20% 80%, #000b 89%, #0003 95%, transparent);
+}
+.syn-motion-flow .syn-motion-frame {
+  filter: saturate(.65) brightness(.8);
+}
+#contact.paper-section.syn-motion-contact {
+  min-height: auto !important;
+  padding: clamp(2.5rem, 6vw, 6rem) clamp(1.25rem, 4vw, 4rem) !important;
+}
+#contact.paper-section.syn-motion-contact::after {
+  content: none;
+}
+.syn-motion-contact-layout {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+  align-items: center;
+  gap: clamp(1.6rem, 4vw, 5rem);
+  width: min(100%, 79rem);
+  margin-inline: auto;
+}
+#contact.paper-section.syn-motion-contact .syn-motion-contact-copy {
+  min-width: 0;
+}
+#contact.paper-section.syn-motion-contact .abody {
+  width: 100% !important;
+  max-width: 36rem !important;
+}
+#contact.paper-section.syn-motion-contact .cbig {
+  font-size: clamp(2.45rem, 6vw, 6.9rem) !important;
+  white-space: normal !important;
+}
+.syn-motion-earth {
+  min-width: 0;
+  margin: 0;
+}
+.syn-motion-earth .syn-motion-panel {
+  aspect-ratio: 40 / 39;
+}
+.syn-motion-earth figcaption {
+  font-size: .75rem;
+  margin-top: .55rem;
+  text-align: right;
+}
+.syn-motion-earth figcaption a {
+  color: var(--syn-accent);
+  text-decoration: underline;
+  text-underline-offset: .16em;
+}
+@media (max-width: 800px) {
+  .syn-motion-contact-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .syn-motion-studio-panel {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    opacity: .52;
+  }
+  .syn-motion-flow { aspect-ratio: 18 / 8; }
+  #contact.paper-section.syn-motion-contact { padding-inline: clamp(1rem, 4vw, 2rem) !important; }
+}

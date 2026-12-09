@@ -120,7 +120,7 @@
     if (root instanceof HTMLElement && root.matches(content)) elements.unshift(root);
     for (const element of elements) {
       if (visited.has(element) || !element.textContent.trim() || element.matches(legacy) ||
-          element.closest('.syn-site-nav, .landing-boot, .film-index, [hidden], .synaptik-etudes-index, .sp-form-result') ||
+          element.closest('.syn-site-nav, .syn-static-hero, .landing-boot, .film-index, [hidden], .synaptik-etudes-index, .sp-form-result') ||
           element.querySelector(content)) continue;
       if (element.closest('.hero-proto') &&
           document.documentElement.classList.contains('hero-entrance-preview') &&

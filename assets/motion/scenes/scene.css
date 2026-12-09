@@ -1,0 +1,32 @@
+* { box-sizing: border-box; }
+html, body { height: 100%; margin: 0; background: transparent; overflow: hidden; }
+canvas { display: block; width: 100%; height: 100%; }
+#earth3 { touch-action: pan-y; cursor: grab; }
+#earth3:active { cursor: grabbing; }
+#message {
+  position: absolute;
+  bottom: .7rem;
+  left: 50%;
+  transform: translateX(-50%);
+  width: max-content;
+  max-width: calc(100% - 1.4rem);
+  margin: 0;
+  padding: .3rem .6rem;
+  border-radius: .25rem;
+  background: #101c31;
+  color: #dceaff;
+  font: .82rem/1.35 system-ui, sans-serif;
+  text-align: center;
+  pointer-events: none;
+}
+canvas.still { visibility: hidden; }
+#earth-fallback { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; }
+body.earth-sky {
+  background: #02040a url('../textures/stars.jpg') center 53% / cover no-repeat;
+}
+#routes {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+#routes[hidden], #earth-fallback[hidden], #message[hidden] { display: none; }
