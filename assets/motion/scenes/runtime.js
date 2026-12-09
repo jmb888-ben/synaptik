@@ -101,7 +101,12 @@
       }
       const mobile = compact();
       const elapsed = last === null ? 0 : now - last;
-      if (!dirty && elapsed + 1.5 < (mobile ? 1000 / 30 : 1000 / 60)) {
+      // After a pause, draw the first frame to re-establish the clock.
+      if (
+        last !== null &&
+        !dirty &&
+        elapsed + 1.5 < (mobile ? 1000 / 30 : 1000 / 60)
+      ) {
         schedule();
         return;
       }
