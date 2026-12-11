@@ -158,3 +158,9 @@ html body .syn-watch-video .film-player {
     clip-path: inset(4px 0 0 round 12px);
   }
 }
+
+@media (max-width: 600px) {
+  html[data-theme='light'] .syn-watch-portrait .film-player[data-video-id='1254498521'] {
+    --page-film: #000;
+  }
+}
