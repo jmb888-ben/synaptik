@@ -2,12 +2,16 @@
 (() => {
   'use strict';
   const vertexSource = `attribute vec2 p;varying vec2 uv;void main(){uv=p;gl_Position=vec4(p,0.,1.);}`;
+  // The iframe can be narrow even on desktop. Use the host viewport for this choice.
+  let mobileComposite = matchMedia('(max-width: 600px)').matches;
+  try { mobileComposite = parent.matchMedia('(max-width: 600px)').matches; } catch { /* Cross-origin embed. */ }
   const fragmentSource = `#ifdef GL_FRAGMENT_PRECISION_HIGH
 precision highp float;
 #else
 precision mediump float;
 #endif
 varying vec2 uv;uniform vec2 res;uniform float angle,tilt,lights,halo;uniform sampler2D night,day,cloud;uniform float transparent;
+  vec4 composite(vec3 rgb, float alpha){return vec4(${mobileComposite ? "rgb * alpha" : "rgb"},alpha);}
   void main(){
   vec2 p=uv*res/min(res.x,res.y)/.83;float r=length(p);
   vec3 col=vec3(.001,.003,.009);
@@ -19,7 +23,7 @@ varying vec2 uv;uniform vec2 res;uniform float angle,tilt,lights,halo;uniform sa
   col+=vec3(.015,.20,.65)*glow;
   if(transparent>.5){
     float wing=1.-exp(-glow*.92);
-    gl_FragColor=vec4(vec3(.026,.29,.88),wing);
+    gl_FragColor=composite(vec3(.026,.29,.88),wing);
     return;
   }
   }else{
@@ -41,7 +45,7 @@ varying vec2 uv;uniform vec2 res;uniform float angle,tilt,lights,halo;uniform sa
   }
   float edge=1.5/min(res.x,res.y);
   float mask=transparent>.5 ? 1.-smoothstep(1.-edge,1.,r) : 1.;
-  gl_FragColor=vec4(1.-exp(-col*1.35),mask);
+  gl_FragColor=composite(1.-exp(-col*1.35),mask);
   }`;
   const canvas = document.querySelector('canvas');
   const routesCanvas = document.getElementById('routes');
@@ -52,7 +56,7 @@ varying vec2 uv;uniform vec2 res;uniform float angle,tilt,lights,halo;uniform sa
     antialias: false,
     depth: false,
     stencil: false,
-    premultipliedAlpha: false,
+    premultipliedAlpha: mobileComposite,
   });
 
   function showFallback(text) {

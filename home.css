@@ -173,17 +173,18 @@
   .hero-wave > .ripple-trigger { top:16px; }
   .proto-heading .landing-tagline-line,
   .proto-heading .landing-tagline-line:last-child {
-    padding-left: var(--mobile-line-inset, 0px);
+    /* Optical inset follows the mobile title size (24vw, capped at 8.64rem). */
+    padding-inline-start: clamp(5px, calc(2.2vw - 1.5px), 11px);
     text-align: left;
     text-align-last: left;
   }
-  #main-content a.syn-film-more.menu-link {
+  #main-content :is(a.syn-film-more.menu-link, .sp-contact-entry a) {
     display:inline-flex; align-items:center; justify-content:center;
     width:fit-content; min-height:44px; padding:8px 16px; gap:7px;
     background:var(--surface); color:var(--ink); border:1px solid var(--control-edge);
     border-radius:24px; box-shadow:var(--control-shadow); text-decoration:none;
   }
-  #main-content a.syn-film-more.menu-link:active { box-shadow:var(--inset); }
+  #main-content :is(a.syn-film-more.menu-link, .sp-contact-entry a):active { box-shadow:var(--inset); }
 }
 
 #main-content .wave-cta {
@@ -277,4 +278,22 @@ html[data-theme='dark'] .creation-art picture { background: transparent; }
 
 @media (max-width: 1060px) {
   #navigation a[href="#approche"] { display: none; }
+}
+
+@media (max-width: 600px) {
+  .proto-heading .landing-role {
+    /* Optical guides for the first L and the final A in the mobile title. */
+    --categories-start: clamp(5px, calc(2.2vw - 1px), 12px);
+    margin-inline-start: var(--categories-start);
+    width: calc(clamp(204px, 68.2vw, 393.5px) + 1px - var(--categories-start));
+  }
+}
+
+@media (min-width: 601px) {
+  html[data-theme='light'] .sp-contact-entry a {
+    background: var(--surface);
+    color: var(--ink);
+    border-color: var(--control-edge);
+  }
+  html[data-theme='light'] .sp-contact-entry a:active { box-shadow: var(--inset); }
 }

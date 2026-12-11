@@ -10,15 +10,15 @@ const contactLink = navigation.querySelector('[href="#contact"]');
 const waveLabel = document.querySelector('#ripple-trigger').lastElementChild;
 const context = document.createElement('canvas').getContext('2d');
 
-function inkAt(element, index, node = element.firstChild, precision = 1) {
+function inkAt(element, index, node = element.firstChild) {
   const range = document.createRange();
   range.setStart(node, index);
   range.setEnd(node, index + 1);
   const origin = range.getBoundingClientRect().left;
   const font = getComputedStyle(element);
-  context.font = `${font.fontWeight} ${parseFloat(font.fontSize) * precision}px ${font.fontFamily}`;
+  context.font = `${font.fontWeight} ${font.fontSize} ${font.fontFamily}`;
   const glyph = context.measureText(node.data[index]);
-  return { left: origin - glyph.actualBoundingBoxLeft / precision, right: origin + glyph.actualBoundingBoxRight / precision };
+  return { left: origin - glyph.actualBoundingBoxLeft, right: origin + glyph.actualBoundingBoxRight };
 }
 
 function alignType() {
@@ -33,14 +33,6 @@ function alignType() {
   document.documentElement.style.setProperty('--boot-guide', `${bootGuide - header.getBoundingClientRect().left}px`);
   heading.style.setProperty('--role-left', `${left - leftBearing - heading.getBoundingClientRect().left}px`);
   heading.style.setProperty('--role-width', `${right - left + leftBearing + rightBearing}px`);
-  if (matchMedia('(max-width:600px)').matches) {
-    const guide = inkAt(firstLine, 0, firstLine.firstChild, 8).left;
-    for (const line of heading.querySelectorAll('.landing-tagline-line')) {
-      const current = parseFloat(getComputedStyle(line).paddingLeft) || 0;
-      const start = inkAt(line, 0, line.firstChild, 8).left;
-      line.style.setProperty('--mobile-line-inset', (current + guide - start) + 'px');
-    }
-  }
   if (desktop) {
     if (waveLabel.getClientRects().length) {
       const contactEnd = inkAt(contactLink, contactLink.textContent.length - 1).right;
