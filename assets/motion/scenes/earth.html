@@ -5,19 +5,26 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <link rel="icon" href="data:," />
     <title>Synaptik · Earth V3, la Terre nocturne</title>
-    <link rel="stylesheet" href="scene.css?v=140" />
+    <link rel="stylesheet" href="scene.css?v=141" />
     <script defer src="runtime.js?v=140"></script>
     <script defer src="earth-routes.js?v=89"></script>
     <script defer src="earth.js?v=140"></script>
   </head>
   <body class="earth-scene">
+    <script>
+      const sceneOptions = new URLSearchParams(location.search);
+      document.body.classList.toggle(
+        'earth-sky',
+        sceneOptions.get('sky') !== 'false' && sceneOptions.get('transparent') !== 'true'
+      );
+    </script>
     <canvas
       id="earth3"
       role="img"
       aria-label="Earth V3, la Terre nocturne"
     ></canvas>
     <canvas id="routes" aria-hidden="true"></canvas>
-    <img id="earth-fallback" src="../textures/earth-poster.jpg" alt="" />
+    <img id="earth-fallback" src="../textures/earth-poster.png" alt="" />
     <p id="message" role="status" hidden></p>
   </body>
 </html>

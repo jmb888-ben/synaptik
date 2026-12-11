@@ -2,12 +2,12 @@
 .site-header .brand { display:block; width:clamp(148px,14vw,218px); padding:7px; border-radius:6px; background:#eef0f2; }
 .brand-relief { display:block; filter:drop-shadow(0 1px 1px #8f99a4) drop-shadow(1px 2px 2px #b1b8bf); }
 .brand-relief::before { content:''; display:block; aspect-ratio:851/193; background:white; mask:url('/assets/synaptik-logo.svg') center/contain no-repeat; mask-mode:luminance; }
-.pearl-site :is(.sp-button,.seo-cta,.seo-links a,.syn-watch-external a,.sp-contact-entry a,.back-top) {
+.pearl-site :is(.sp-button,.seo-cta,.seo-links a,.syn-watch-external a,.sp-contact-entry a,.sp-related-heading > a,.back-top) {
   display:inline-flex; align-items:center; justify-content:center; min-height:40px; padding:8px 17px;
   border:1px solid var(--control-edge); border-radius:24px; background:var(--surface); color:var(--ink);
   box-shadow:var(--control-shadow); text-decoration:none; font-size:.875rem;
 }
-.pearl-site :is(.filter.is-active,.sp-button:active,.seo-cta:active) { box-shadow:var(--inset); }
+.pearl-site :is(.filter.is-active,.sp-related-heading > a:active,.sp-button:active,.seo-cta:active) { box-shadow:var(--inset); }
 .pearl-site :is(.seo-card,.sp-card,.sp-monthly,.soft-card,.sp-project-form) { background:var(--page-panel); color:var(--ink); border:1px solid var(--page-edge); border-radius:24px; box-shadow:var(--raised); }
 .privacy-notice a,.privacy-footer a { color:var(--ink); }
 .syn-contact-page-art iframe { display:block; width:100%; aspect-ratio:1942 / 809; border:0; border-radius:20px; }
@@ -109,4 +109,52 @@
 
 html[data-theme='dark'] .site-header #navigation.filters {
   box-shadow: inset 3px 3px 6px #010304, inset -3px -3px 6px var(--relief-soft, #13242a);
+}
+
+.synaptik-etudes-index {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding: 6px;
+  border: 0;
+  border-radius: 24px;
+  background: var(--surface);
+  box-shadow: var(--inset);
+}
+.synaptik-etudes-index a,
+.synaptik-etudes-index a[href$='-variations'] {
+  margin: 0;
+  padding: 9px 13px;
+  min-height: 44px;
+  border: 0;
+  border-radius: 20px;
+  white-space: normal;
+  transition: background .2s, box-shadow .2s, color .2s;
+}
+.synaptik-etudes-index a:is(:hover, :focus-visible, [aria-current]) {
+  color: var(--ink);
+  background: var(--surface);
+  box-shadow: var(--control-shadow);
+}
+.synaptik-etudes-index a:active { box-shadow: var(--inset); }
+
+@media (max-width: 820px) {
+  .synaptik-etudes-index {
+    align-self: start;
+    max-height: min(28svh, 180px);
+    margin-inline: 0;
+  }
+  .synaptik-etudes-sheet, .synaptik-etudes-variations {
+    scroll-margin-top: calc(min(28svh, 180px) + 12px);
+  }
+}
+
+/* Hide the source's top matte on the poster and during playback. */
+html body .syn-watch-video .film-player {
+  clip-path: inset(4px 0 0 round 20px);
+}
+@media (max-width: 600px) {
+  html body .syn-watch-video .film-player {
+    clip-path: inset(4px 0 0 round 12px);
+  }
 }

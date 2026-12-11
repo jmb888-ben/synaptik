@@ -352,3 +352,11 @@ html[data-theme='dark'] .creation-art picture { background: transparent; }
   .intro-logo { animation-duration: 1.85s; }
   .intro-progress::after { animation-duration: 2.4s; }
 }
+
+@media (min-width: 1061px) {
+  #about .studio-support {
+    max-width: none;
+    font-size: clamp(.85rem, 1.32vw, 1rem);
+    white-space: nowrap;
+  }
+}

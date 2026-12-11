@@ -285,7 +285,6 @@ html[data-preview-tone='encre-mixte'][data-theme='dark'] {
   --relief-soft: #1a2428;
 }
 
-html[data-theme='dark'] .site-header .brand { background: #101417; }
 html[data-theme='dark'] .site-header .brand-relief { filter: none; }
 html[data-theme='dark'] .site-header .brand-relief::before { background: #fff; }
 
@@ -406,4 +405,29 @@ label.intro-control.intro-theme-control {
   .site-header #navigation.filters > a.filter:first-child:is(:active, .is-pressed) {
     box-shadow: var(--inset);
   }
+}
+
+html[data-theme] .site-header .brand {
+  background: var(--surface);
+  box-shadow: var(--inset);
+}
+.site-header .brand .brand-relief {
+  filter: none;
+}
+.site-header .brand .brand-relief::before {
+  scale: .92;
+}
+
+html[data-theme='dark'] .site-header .brand {
+  background: transparent;
+}
+
+html[data-theme='light'] .site-header .brand .brand-relief::before {
+  background: #000;
+}
+
+.site-header .theme-control {
+  background: var(--surface);
+  color: var(--ink);
+  border-color: transparent;
 }

@@ -290,21 +290,42 @@ function makeStudyBook(film, videoId, title) {
 }
 
 function highlightStudyIndex(book) {
-  if (!('IntersectionObserver' in window)) return;
-  const links = Array.from(book.querySelectorAll('.synaptik-etudes-index a'));
-  const linkBySection = new Map(links.map(link => [link.hash.slice(1), link]));
-  const active = id => {
-    links.forEach(link => link.removeAttribute('aria-current'));
-    linkBySection.get(id)?.setAttribute('aria-current', 'location');
-  };
-  const observer = new IntersectionObserver(entries => {
-    const visible = entries.find(entry => entry.isIntersecting);
-    if (visible) active(visible.target.id);
-  }, {rootMargin: '-18% 0px -70% 0px'});
-  linkBySection.forEach((link, id) => {
-    observer.observe(document.getElementById(id));
-    link.addEventListener('click', () => active(id));
-  });
+  const index = book.querySelector('.synaptik-etudes-index');
+  const links = [...index.querySelectorAll('a')];
+  const targets = links.map(link => document.getElementById(link.hash.slice(1)));
+  let current;
+  let frame = 0;
+  function update() {
+    frame = 0;
+    const compact = matchMedia('(max-width: 820px)').matches;
+    const guide = compact ? Math.max(0, index.getBoundingClientRect().bottom) + 40 : innerHeight * .25;
+    let active = links[0];
+    let lastTop = -Infinity;
+    targets.forEach((target, i) => {
+      if (!target) return;
+      const top = target.getBoundingClientRect().top;
+      if (top <= guide && top >= lastTop) {
+        active = links[i];
+        lastTop = top;
+      }
+    });
+    if (!active || active === current) return;
+    current?.removeAttribute('aria-current');
+    active.setAttribute('aria-current', 'location');
+    current = active;
+    const item = active.getBoundingClientRect();
+    const menu = index.getBoundingClientRect();
+    if (item.top < menu.top) index.scrollTop += item.top - menu.top;
+    else if (item.bottom > menu.bottom) index.scrollTop += item.bottom - menu.bottom;
+  }
+  function schedule() {
+    if (!frame) frame = requestAnimationFrame(update);
+  }
+  window.addEventListener('scroll', schedule, { passive: true });
+  window.addEventListener('resize', schedule);
+  const observer = new ResizeObserver(schedule);
+  observer.observe(book);
+  schedule();
 }
 
 function insertStudyBook(player, film, id, title) {
