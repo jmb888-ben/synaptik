@@ -281,3 +281,36 @@ html[data-theme='dark'] #synaptik-intro .intro-control {
 }
 html[data-theme='dark'] .intro-progress { background:var(--line); }
 html[data-theme='dark'] .intro-progress::after { background:var(--muted); }
+
+.site-header label.theme-control,
+label.intro-control.intro-theme-control {
+  width: 146px;
+  padding-inline: 9px;
+  gap: 5px;
+}
+.site-header label.theme-control .theme-icon,
+.intro-theme-control .theme-icon {
+  display: block;
+  width: 26px;
+  height: 26px;
+  flex: 0 0 26px;
+}
+.site-header label.theme-control select,
+.intro-theme-control .intro-control-label {
+  padding-left: 4px;
+  font-size: .75rem;
+  white-space: nowrap;
+}
+
+.site-header label.theme-control select:has(option[value="system"]:checked),
+.intro-theme-control:has(option[value="system"]:checked) .intro-control-label {
+  font-size: .6875rem;
+}
+.site-header label.theme-control select option,
+.intro-theme-control select option {
+  font-size: .75rem;
+}
+
+.site-header label.theme-control select {
+  border-radius: 0;
+}
