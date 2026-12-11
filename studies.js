@@ -274,7 +274,7 @@ function makeStudyBook(film, videoId, title) {
     const article = studySheet(sheet, sheet.items, sketches.id + '-' + (index + 1));
     const sourceAnchor = id + '-planche-' + sheet.reference.sheet;
     const references = film.studies[sheet.reference.sheet - 1]?.items.filter(item => item.kind === 'Image de référence');
-    const drawingIndex = sheet.items.findIndex(item => item.kind.startsWith('Croquis'));
+    const drawingIndex = sheet.items.findIndex(item => item.kind === 'Étude préliminaire' || item.kind.startsWith('Croquis'));
     if (references?.length === 1 && drawingIndex >= 0) {
       addStudyComparison(article, references[0], sourceAnchor, drawingIndex);
     } else {
@@ -366,7 +366,7 @@ async function mountStudyBooks() {
   const portfolio = document.querySelectorAll('#vfeed .vitem[data-film]');
   const players = document.querySelectorAll('.seo-main .seo-video[data-player-id]');
   if (!portfolio.length && !players.length) return;
-  const response = await fetch(studiesRoot + 'planches.json?v=atelier-montage');
+  const response = await fetch(studiesRoot + 'planches.json?v=109');
   if (!response.ok) throw new Error('Études préparatoires indisponibles');
   const catalog = await response.json();
   portfolio.forEach(item => insertPortfolioStudy(item, catalog[item.dataset.film]));

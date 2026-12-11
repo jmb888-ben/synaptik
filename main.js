@@ -1,3 +1,4 @@
+import { prepareFilmReveal } from './film-reveal.js?v=104';
 import './theme.js?v=77';
 import { triggerWater, setWaterPaused } from './water.js?v=61';
 
@@ -23,6 +24,14 @@ document.addEventListener('keydown', event => {
   }
 });
 
+const selectionTitle = document.querySelector('#selected-films-title span');
+const selectionFilters = document.querySelector('#videos .film-toolbar .filters');
+if (selectionTitle && selectionFilters) {
+  new ResizeObserver(() => {
+    selectionFilters.style.width = selectionTitle.getBoundingClientRect().width + 'px';
+  }).observe(selectionTitle);
+}
+
 const cards = [...document.querySelectorAll('#vfeed > .vitem')];
 const filters = [...document.querySelectorAll('.filter[data-filter]')];
 const indexLinks = [...document.querySelectorAll('.film-index a')];
@@ -32,6 +41,7 @@ let currentPlayer;
 function stopPlayer() {
   if (!currentPlayer) return;
   const { frame, link } = currentPlayer;
+  currentPlayer.cancelReveal();
   frame.remove();
   link.hidden = false;
   currentPlayer = null;
@@ -99,10 +109,11 @@ document.querySelectorAll('[data-play]').forEach(link => {
         }
       }, { once: true });
     }
+    const cancelReveal = prepareFilmReveal(frame);
     link.parentElement.append(frame);
     link.hidden = true;
     frame.focus({ preventScroll: true });
-    currentPlayer = { frame, link };
+    currentPlayer = { frame, link, cancelReveal };
   });
 });
 

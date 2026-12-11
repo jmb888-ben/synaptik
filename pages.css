@@ -498,3 +498,56 @@ body>footer:not(.site-footer){display:flex;align-items:center;justify-content:sp
     pointer-events:none;
   }
 }
+
+html[data-theme='dark'] :is(.vitem .video-frame, .syn-watch-video, .syn-project-thumb) {
+  border-color: transparent;
+}
+html[data-theme='dark'] :is(.film-player, .vwrap) iframe {
+  transition: opacity 140ms ease-out;
+}
+html[data-theme='dark'] :is(.film-player, .vwrap) iframe.film-loading {
+  opacity: 0;
+}
+html[data-theme='dark'] .film-player.is-playing .player-poster {
+  visibility: visible;
+}
+@media (prefers-reduced-motion: reduce) {
+  html[data-theme='dark'] :is(.film-player, .vwrap) iframe { transition: none; }
+}
+
+/* Match the 7:4 Vimeo presentation so the film fills its frame edge to edge. */
+.film-player[data-video-id='1231054783'] { aspect-ratio: 7 / 4; }
+.film-player[data-video-id='1231054783'] .player-poster,
+.syn-project-card[href='/films/fuck-it/'] .syn-project-thumb img { object-fit: cover; }
+
+/* The opening artwork includes narrow side mattes inside its 16:9 image. */
+.film-player[data-video-id='1159610980'] :is(.player-poster, iframe),
+.syn-project-card[href='/films/ai-akira/'] .syn-project-thumb img {
+  scale: 1.03;
+}
+
+/* Paint portrait side margins on the page, outside the embedded player. */
+html[data-theme='dark'] .syn-watch-portrait .film-player,
+html[data-theme='dark'] .syn-project-card:is(
+  [href='/films/truc-de-fou-drink/'], [href='/films/puma-rabbits/'],
+  [href='/films/spring-2026/'], [href='/films/mamie-cannes/'],
+  [href='/films/papys-brindillette/']
+) .syn-project-thumb {
+  --page-film: #000;
+}
+html[data-theme='dark'] .syn-watch-portrait .film-player iframe:not(:fullscreen) {
+  width: auto;
+  height: 100%;
+  aspect-ratio: 9 / 16;
+  margin-inline: auto;
+}
+
+/* Clip the top scanlines of both the poster and the embedded player. */
+html[data-theme='dark'] :is(.vwrap, .film-player, .syn-project-thumb) {
+  clip-path: inset(2px 0 0 round 20px);
+}
+@media (max-width: 600px) {
+  html[data-theme='dark'] :is(.vwrap, .film-player, .syn-project-thumb) {
+    clip-path: inset(2px 0 0 round 12px);
+  }
+}

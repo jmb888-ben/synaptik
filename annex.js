@@ -1,3 +1,4 @@
+import { prepareFilmReveal } from './film-reveal.js?v=104';
 import './workflow-prices.js?v=85';
 import './theme.js?v=61';
 
@@ -42,6 +43,7 @@ for (const player of document.querySelectorAll('.film-player')) {
     frame.src = 'https://player.vimeo.com/video/' + player.dataset.videoId + '?autoplay=1&dnt=1';
     frame.allow = 'autoplay; fullscreen; picture-in-picture';
     frame.allowFullscreen = true;
+    prepareFilmReveal(frame);
     player.append(frame);
     player.classList.add('is-playing');
     frame.focus();
