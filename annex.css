@@ -2,13 +2,12 @@
 .site-header .brand { display:block; width:clamp(148px,14vw,218px); padding:7px; border-radius:6px; background:#eef0f2; }
 .brand-relief { display:block; filter:drop-shadow(0 1px 1px #8f99a4) drop-shadow(1px 2px 2px #b1b8bf); }
 .brand-relief::before { content:''; display:block; aspect-ratio:851/193; background:white; mask:url('/assets/synaptik-logo.svg') center/contain no-repeat; mask-mode:luminance; }
-#navigation.filters { box-shadow:none; background:transparent; gap:7px; }
-.pearl-site :is(#navigation .filter,.sp-button,.seo-cta,.seo-links a,.syn-watch-external a,.sp-contact-entry a,.back-top) {
+.pearl-site :is(.sp-button,.seo-cta,.seo-links a,.syn-watch-external a,.sp-contact-entry a,.back-top) {
   display:inline-flex; align-items:center; justify-content:center; min-height:40px; padding:8px 17px;
   border:1px solid var(--control-edge); border-radius:24px; background:var(--surface); color:var(--ink);
   box-shadow:var(--control-shadow); text-decoration:none; font-size:.875rem;
 }
-.pearl-site :is(#navigation a[aria-current],.filter.is-active,.sp-button:active,.seo-cta:active) { box-shadow:var(--inset); }
+.pearl-site :is(.filter.is-active,.sp-button:active,.seo-cta:active) { box-shadow:var(--inset); }
 .pearl-site :is(.seo-card,.sp-card,.sp-monthly,.soft-card,.sp-project-form) { background:var(--page-panel); color:var(--ink); border:1px solid var(--page-edge); border-radius:24px; box-shadow:var(--raised); }
 .privacy-notice a,.privacy-footer a { color:var(--ink); }
 .syn-contact-page-art iframe { display:block; width:100%; aspect-ratio:1942 / 809; border:0; border-radius:20px; }
@@ -69,20 +68,45 @@
   .syn-contact-page-art.video-frame > iframe { border-radius:0; background:#02040a; }
 }
 
-@media (max-width: 600px) {
+/* Match the home navigation while retaining the annex header grid. */
+.site-header #navigation.filters { gap: 5px; padding: 6px; border-radius: 36px; }
+.site-header #navigation.filters .filter {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  white-space: nowrap;
+  min-height: 48px;
+  padding: 9px clamp(7px, 1vw, 15px);
+}
+.site-header #navigation.filters .filter:is(:hover, :focus-visible) {
+  background: var(--surface);
+  box-shadow: var(--control-shadow);
+}
+.site-header #navigation.filters .filter:is(:active, .is-pressed) {
+  background: var(--surface);
+  box-shadow: var(--inset);
+}
+
+@media (max-width: 1060px) {
+  .site-header #navigation.filters { display: none; }
   .site-header #navigation.filters.is-open {
-    flex-flow: row nowrap;
-    align-items: center;
-    justify-content: flex-start;
-    overflow-x: auto;
-    gap: 5px;
-    padding: 8px;
+    display: flex;
+    position: absolute;
+    z-index: 20;
+    inset: auto 0 auto auto;
+    top: calc(100% + 4px);
+    width: max-content;
+    max-width: 100%;
+    flex-flow: row wrap;
+    justify-content: flex-end;
     background: var(--surface);
   }
-  .site-header #navigation.filters a.filter {
-    flex: 1 0 auto;
-    white-space: nowrap;
-    min-height: 44px;
-    padding-inline: 8px;
-  }
+  .site-header .menu-toggle { display: inline-flex; grid-column: 3; grid-row: 1; justify-self: end; }
+  .site-header #navigation.filters .filter { min-height: 40px; padding: 8px clamp(8px, 1vw, 16px); }
+  .site-header #navigation.filters a.filter[href="/approche/"] { display: none; }
+}
+
+
+html[data-theme='dark'] .site-header #navigation.filters {
+  box-shadow: inset 3px 3px 6px #010304, inset -3px -3px 6px var(--relief-soft, #13242a);
 }

@@ -194,6 +194,6 @@
       status.hidden = !text;
     };
     invalidate();
-    return { invalidate, setStatus };
+    return { invalidate, setStatus, compact, settings };
   };
 })();

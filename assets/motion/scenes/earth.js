@@ -177,7 +177,6 @@ varying vec2 uv;uniform vec2 res;uniform float angle,tilt,lights,halo;uniform sa
   async function load(profile, preferred = profile) {
     const version = ++generation;
     requested = preferred;
-    if (!ready) scene.setStatus('loading', 'Chargement des textures locales…');
     try {
       const images = await Promise.all(
         layers.map(({ name }) => imageFor(name, profile)),
@@ -203,7 +202,6 @@ varying vec2 uv;uniform vec2 res;uniform float angle,tilt,lights,halo;uniform sa
       canvas.dataset.texture = profile;
       canvas.classList.remove('still');
       routesCanvas.hidden = false;
-      fallback.hidden = true;
       scene.setStatus('ready');
       scene.invalidate();
     } catch {
@@ -253,6 +251,7 @@ varying vec2 uv;uniform vec2 res;uniform float angle,tilt,lights,halo;uniform sa
       gl.uniform1f(uniforms.halo, settings.halo);
       gl.uniform1f(uniforms.transparent, settings.transparent || sky ? 1 : 0);
       gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
+      fallback.hidden = true;
       drawEarthRoutes({
         w,
         h,
@@ -265,6 +264,8 @@ varying vec2 uv;uniform vec2 res;uniform float angle,tilt,lights,halo;uniform sa
       });
     },
   });
+
+  load(textureProfile(scene.compact(), scene.settings));
 
   canvas.addEventListener('webglcontextlost', (event) => {
     event.preventDefault();
