@@ -1,11 +1,15 @@
-import './workflow-prices.js?v=85';
+import './workflow-prices.js?v=124';
 // Use the painted outlines in the current font, including its side bearings.
 // A text range supplies the glyph origin after kerning and letter spacing.
 const header = document.querySelector('.site-header');
 const heading = document.querySelector('.proto-heading');
 const [firstLine, secondLine] = heading.querySelectorAll('.hero-title-part');
+const actions = document.querySelector('.home-hero .landing-actions');
 const roles = heading.querySelector('.landing-role');
 const navigation = header.querySelector('#navigation');
+const mode = header.querySelector('.theme-control');
+const firstNavLink = navigation.querySelector('a');
+const boot = header.querySelector('.landing-boot');
 const contactLink = navigation.querySelector('[href="#contact"]');
 const waveLabel = document.querySelector('#ripple-trigger').lastElementChild;
 const context = document.createElement('canvas').getContext('2d');
@@ -34,6 +38,9 @@ function alignType() {
   heading.style.setProperty('--role-left', `${left - leftBearing - heading.getBoundingClientRect().left}px`);
   heading.style.setProperty('--role-width', `${right - left + leftBearing + rightBearing}px`);
   if (desktop) {
+    actions.style.setProperty('--actions-left', `${bootGuide - actions.getBoundingClientRect().left}px`);
+    actions.style.setProperty('--actions-width', `${right - bootGuide}px`);
+
     if (waveLabel.getClientRects().length) {
       const contactEnd = inkAt(contactLink, contactLink.textContent.length - 1).right;
       const waveEnd = inkAt(waveLabel, waveLabel.textContent.length - 1).right;
@@ -54,7 +61,11 @@ function alignType() {
     lastLine.style.setProperty('--tagline-end-offset', `${(offset + right - wordEnd).toFixed(3)}px`);
 
     const hero = heading.closest('.home-hero');
-    const boot = header.querySelector('.landing-boot');
+    const targetCenter = (boot.getBoundingClientRect().right + firstNavLink.getBoundingClientRect().left) / 2;
+    const modeRect = mode.getBoundingClientRect();
+    const previousOffset = parseFloat(mode.style.getPropertyValue('--mode-offset')) || 0;
+    const modeCenter = modeRect.left + modeRect.width / 2;
+    mode.style.setProperty('--mode-offset', `${(previousOffset + targetCenter - modeCenter).toFixed(3)}px`);
     hero.style.setProperty('--wave-top', `${boot.getBoundingClientRect().bottom - hero.getBoundingClientRect().top}px`);
   }
 }
@@ -63,6 +74,9 @@ if (context) {
   const sizeObserver = new ResizeObserver(alignType);
   sizeObserver.observe(heading);
   sizeObserver.observe(waveLabel);
+  sizeObserver.observe(boot);
+  sizeObserver.observe(navigation);
+  sizeObserver.observe(mode);
   sizeObserver.observe(document.querySelector('.home-hero'));
   document.fonts.ready.then(alignType);
   alignType();

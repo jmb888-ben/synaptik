@@ -3,7 +3,6 @@
 
   const canvas = document.querySelector('#vitruve-effects');
   if (!canvas) return;
-  const desktop = matchMedia('(min-width: 1061px)');
   const image = canvas.parentElement.querySelector('img');
   const ctx = canvas.getContext('2d');
   if (!ctx) return;
@@ -235,7 +234,7 @@
   }
 
   function resize() {
-    if (!desktop.matches || canvas.hidden) return;
+    if (canvas.hidden) return;
     const ratio = Math.min(devicePixelRatio || 1, 1.6);
     canvas.width = Math.max(1, Math.round(canvas.clientWidth * ratio));
     canvas.height = Math.max(1, Math.round(canvas.clientHeight * ratio));
@@ -255,7 +254,7 @@
   }
 
   function syncPlayback() {
-    const enabled = desktop.matches && !motionPreference.matches;
+    const enabled = !motionPreference.matches;
     const wasHidden = canvas.hidden;
     canvas.hidden = !enabled;
     if (enabled && wasHidden) resize();
@@ -272,7 +271,6 @@
     }
   }
 
-  desktop.addEventListener('change', syncPlayback);
   motionPreference.addEventListener('change', syncPlayback);
   new MutationObserver(syncPlayback).observe(document.documentElement, {
     attributes: true, attributeFilter: ['class']

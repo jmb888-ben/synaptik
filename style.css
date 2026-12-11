@@ -369,3 +369,26 @@ label.intro-control.intro-theme-control {
   }
   .intro-theme-control .intro-control-label { padding-inline: 0; text-align: center; }
 }
+
+@media (max-width: 1060px) {
+  .site-header #navigation.filters > a.filter:first-child,
+  .site-header #navigation.filters > a.filter:is(:active, .is-pressed) {
+    background: var(--surface);
+    color: var(--ink);
+    box-shadow: var(--inset);
+  }
+  .site-header #navigation.filters > a.filter:is(:active, .is-pressed) {
+    transform: translateY(1px);
+  }
+}
+
+@media (width > 1060px) {
+  .site-header #navigation.filters > a.filter:first-child:where(:not(:active):not(.is-pressed)) {
+    background: var(--surface);
+    color: var(--ink);
+    box-shadow: var(--control-shadow);
+  }
+  .site-header #navigation.filters > a.filter:first-child:is(:active, .is-pressed) {
+    box-shadow: var(--inset);
+  }
+}

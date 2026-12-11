@@ -28,8 +28,8 @@ for (const price of document.querySelectorAll('.sp-price')) {
     cancelAnimationFrame(frame);
     digits.textContent = original;
   }
-  card.addEventListener('pointerenter', event => {
-    if (event.pointerType !== 'mouse' || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  function animatePrice() {
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
     resetPrice();
     digits.textContent = '0000 ';
     const start = performance.now();
@@ -41,6 +41,18 @@ for (const price of document.querySelectorAll('.sp-price')) {
       frame = requestAnimationFrame(count);
     }
     frame = requestAnimationFrame(count);
+  }
+  card.addEventListener('pointerenter', event => {
+    if (event.pointerType === 'mouse') animatePrice();
   });
-  card.addEventListener('pointerleave', resetPrice);
+  card.addEventListener('pointerleave', event => {
+    if (event.pointerType === 'mouse') resetPrice();
+  });
+  const visibility = new IntersectionObserver(([entry]) => {
+    if (entry.isIntersecting && matchMedia('(hover: none) and (pointer: coarse)').matches) {
+      animatePrice();
+      visibility.unobserve(price);
+    }
+  }, { threshold: .6 });
+  visibility.observe(price);
 }

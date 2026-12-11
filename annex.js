@@ -1,5 +1,6 @@
+import './menu-press.js';
 import { prepareFilmReveal } from './film-reveal.js?v=104';
-import './workflow-prices.js?v=85';
+import './workflow-prices.js?v=124';
 import './theme.js?v=61';
 
 const menu = document.querySelector('.menu-toggle');

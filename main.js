@@ -1,3 +1,4 @@
+import './menu-press.js';
 import { prepareFilmReveal } from './film-reveal.js?v=104';
 import './theme.js?v=77';
 import { triggerWater, setWaterPaused } from './water.js?v=61';

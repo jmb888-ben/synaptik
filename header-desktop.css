@@ -25,10 +25,10 @@
 }
 .site-header :is(.landing-boot, nav.filters, .theme-control) { transform: translateY(12px); }
 .site-header nav.filters {
-  width: max-content; padding: 0; gap: 5px; background: transparent; box-shadow: none;
+  width: max-content; padding: 6px; gap: 5px;
   translate: var(--nav-shift, 0px) 0;
 }
-.site-header .theme-control { translate: calc(var(--nav-shift, 0px) / 2) 0; }
+.site-header .theme-control { translate: var(--mode-offset, 0px) 0; }
 /* Trim the space the raised button row would otherwise leave in the grid. */
 .home-hero { --actions-lift: -75px; padding-block: clamp(42px, 7vw, 110px) 16px; }
 .home-hero .proto-composition { align-items: center; margin-block-end: var(--actions-lift); }
