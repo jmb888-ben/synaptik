@@ -171,12 +171,11 @@
 @media (min-width:601px) { #main-content a.mobile-project-link { display:none; } }
 @media (max-width:600px) {
   .hero-wave > .ripple-trigger { top:16px; }
-  .proto-heading .landing-tagline-line:first-child { text-indent:var(--means-indent,0px); }
+  .proto-heading .landing-tagline-line,
   .proto-heading .landing-tagline-line:last-child {
-    text-align:right;
-    text-align-last:right;
-    position:relative;
-    left:var(--direction-shift,0px);
+    padding-left: var(--mobile-line-inset, 0px);
+    text-align: left;
+    text-align-last: left;
   }
   #main-content a.syn-film-more.menu-link {
     display:inline-flex; align-items:center; justify-content:center;
@@ -274,4 +273,8 @@ html[data-theme='dark'] .creation-art picture { background: transparent; }
 }
 @media (max-width: 820px) {
   #videos .film-toolbar .filter { padding-inline: 5px; }
+}
+
+@media (max-width: 1060px) {
+  #navigation a[href="#approche"] { display: none; }
 }
