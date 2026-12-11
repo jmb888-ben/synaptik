@@ -534,8 +534,17 @@ html[data-theme='dark'] .syn-project-card:is(
   [href='/films/papys-brindillette/']
 ) .syn-project-thumb {
   --page-film: #000;
+  --portrait-trim: clamp(3px, 1%, 6px);
 }
-html[data-theme='dark'] .syn-watch-portrait .film-player iframe:not(:fullscreen) {
+html[data-theme='dark'] .syn-watch-portrait .film-player :is(.player-poster, iframe:not(:fullscreen)),
+html[data-theme='dark'] .syn-project-card:is(
+  [href='/films/truc-de-fou-drink/'], [href='/films/puma-rabbits/'],
+  [href='/films/spring-2026/'], [href='/films/mamie-cannes/'],
+  [href='/films/papys-brindillette/']
+) .syn-project-thumb img {
+  position: absolute;
+  inset: 0;
+  clip-path: inset(0 var(--portrait-trim));
   width: auto;
   height: 100%;
   aspect-ratio: 9 / 16;
