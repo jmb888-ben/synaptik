@@ -1,0 +1,35 @@
+/* Let the selected theme show through the departing pearl screen. */
+#synaptik-intro { transition: opacity 550ms ease-in-out; }
+#synaptik-intro.is-skipped { transition-duration: 120ms; }
+#synaptik-intro.is-leaving { visibility: visible; }
+.intro-film-shot:not([hidden]) {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  object-fit: cover;
+  object-position: 50% 46%;
+  pointer-events: none;
+  animation: film-insert 583ms linear both;
+}
+.intro-film-shot:first-of-type {
+  animation-duration: 375ms;
+}
+@keyframes film-insert {
+  from { transform: scale(1.03); }
+  to { transform: scale(1.065); }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .intro-logo { animation-duration: 1.85s; }
+  .intro-progress::after { animation-duration: 2.4s; }
+}
+@media (prefers-reduced-motion: reduce) {
+  #synaptik-intro { transition-duration: 120ms; }
+}
+
+.creation-art .vitruve-visual { position: relative; overflow: hidden; border-radius: 22px; }
+
+.intro-water > .water-stage { position: absolute; }
+html[data-theme='dark'] #synaptik-intro { background: #eef0f2; color: #14181b; }

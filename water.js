@@ -333,6 +333,22 @@ export function borrowHeroWater(host) {
   };
 }
 
+export function startIntroWater(host) {
+  const stage = document.createElement('div');
+  stage.className = 'water-stage';
+  const canvas = stage.appendChild(document.createElement('canvas'));
+  host.append(stage);
+  const surface = new WaterSurface(canvas);
+  surface.visible = true;
+  surface.ripple(0, 0, 1.3);
+  surfaces.push(surface);
+  schedule();
+  return () => {
+    surfaces.splice(surfaces.indexOf(surface), 1);
+    schedule();
+  };
+}
+
 export function setWaterPaused(value) {
   paused = Boolean(value);
   schedule();

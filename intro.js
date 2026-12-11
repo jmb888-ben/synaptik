@@ -1,4 +1,4 @@
-import { borrowHeroWater } from './water.js?v=61';
+import { borrowHeroWater, startIntroWater } from './water.js?v=139';
 
 const intro = document.querySelector('#synaptik-intro');
 if (intro && document.documentElement.classList.contains('syn-intro-pending')) {
@@ -23,12 +23,15 @@ if (intro && document.documentElement.classList.contains('syn-intro-pending')) {
 
   const desktop = window.matchMedia('(min-width: 1061px)');
   const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
-  const restoreWater = borrowHeroWater(intro.querySelector('.intro-water'));
+  const waterHost = intro.querySelector('.intro-water');
+  const restoreWater = document.querySelector('.hero-wave canvas[data-water="hero"]')
+    ? borrowHeroWater(waterHost)
+    : startIntroWater(waterHost);
   intro.classList.add('is-running');
   const shots = [];
   let shotsReady = false;
   if (desktop.matches && !reducedMotion.matches) {
-    for (const path of ['assets/posters/1232085603.jpg', 'assets/etudes/duel/le-regard.jpg']) {
+    for (const path of ['/assets/posters/1232085603.jpg', '/assets/etudes/duel/le-regard.jpg']) {
       const shot = new Image();
       shot.alt = '';
       shot.className = 'intro-film-shot';
@@ -84,8 +87,8 @@ if (intro && document.documentElement.classList.contains('syn-intro-pending')) {
 
     if (desktop.matches) {
       intro.inert = true;
-      if (!reducedMotion.matches) {
-        const boot = document.querySelector('.site-header .landing-boot');
+      const boot = document.querySelector('.site-header .landing-boot');
+      if (boot && !reducedMotion.matches) {
         const title = boot.querySelector('.landing-boot-title');
         const bootBox = boot.getBoundingClientRect();
         const collapsedHeight = title.getBoundingClientRect().bottom - bootBox.top + parseFloat(getComputedStyle(boot).paddingTop);
@@ -108,8 +111,7 @@ if (intro && document.documentElement.classList.contains('syn-intro-pending')) {
 
   skip.addEventListener('click', () => finishIntro(true));
   intro.focus({ preventScroll: true });
-  const hold = desktop.matches ? 2500 : 3620;
   reducedMotion.addEventListener('change', endScreening);
   desktop.addEventListener('change', endScreening);
-  cutTimer = window.setTimeout(playMontage, reducedMotion.matches ? 700 : hold);
+  cutTimer = window.setTimeout(playMontage, reducedMotion.matches ? 700 : 2500);
 }

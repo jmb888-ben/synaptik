@@ -133,6 +133,7 @@
   .proto-heading h1 { font-size: min(7.2rem, 15vw); }
 }
 @media (max-width: 1060px) {
+  .proto-heading .proto-bande-slogan { margin-top: 16px; }
   .site-header nav.filters { display: none; position: absolute; z-index: 20; grid-area: auto; inset: auto 0 auto auto; top: calc(100% + 4px); width: max-content; max-width: 100%; flex-flow: row wrap; justify-content: flex-end; background: var(--surface); }
   .site-header nav.filters.is-open { display: flex; }
   .site-header .menu-toggle { display: inline-flex; min-height: 42px; }
@@ -332,4 +333,22 @@ html[data-theme='dark'] .creation-art picture { background: transparent; }
 
 @media (min-width: 1061px) {
   .site-header .theme-control { translate: var(--mode-offset, 0px) 0; }
+}
+
+
+.proto-heading .landing-tagline-line:last-child {
+  position: relative;
+  left: var(--tagline-end-offset, 0px);
+  text-align: right;
+  text-align-last: right;
+  padding-inline-start: 0;
+}
+
+@media (max-width: 1060px) {
+  #reel .reel-kicker { display: none; }
+}
+
+@media (max-width: 1060px) and (prefers-reduced-motion: no-preference) {
+  .intro-logo { animation-duration: 1.85s; }
+  .intro-progress::after { animation-duration: 2.4s; }
 }

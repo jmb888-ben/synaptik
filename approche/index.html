@@ -4,8 +4,23 @@
 <script>(()=>{let p='system';try{const s=localStorage.getItem('synaptik-theme');if(s==='light'||s==='dark')p=s}catch{}if(document.documentElement.dataset.previewTone)p='dark';const t=p==='system'?(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'):p;document.documentElement.dataset.themePreference=p;document.documentElement.dataset.theme=t;document.querySelector('meta[name="theme-color"]').content=t==='dark'?'#101417':'#eef0f2'})();</script>
 <style>html{background:#eef0f2;color-scheme:light}html[data-theme="dark"]{background:#101417;color-scheme:dark}</style>
 <link as="font" crossorigin="" href="/assets/inter-latin-variable.woff2" rel="preload" type="font/woff2"/>
-<link href="/style.css?v=127" rel="stylesheet"/><link href="/pages.css?v=113" rel="stylesheet"/><link href="/annex.css?v=95" rel="stylesheet"/>
-<link href="/assets/synaptik-logo.svg" rel="icon" type="image/svg+xml"/></head><body class="pearl-site"><a class="skip-link" href="#main-content">Aller au contenu</a><header class="site-header shell"><a aria-label="Synaptik — Accueil" class="brand" href="/"><span aria-hidden="true" class="brand-relief"></span></a>
+<link href="/style.css?v=137" rel="stylesheet"/><link href="/pages.css?v=113" rel="stylesheet"/><link href="/annex.css?v=95" rel="stylesheet"/>
+<link href="/assets/synaptik-logo.svg" rel="icon" type="image/svg+xml"/><script>
+(() => {
+  const url = new URL(location.href);
+  const replay = url.searchParams.get('intro') === 'revoir';
+  const reload = performance.getEntriesByType('navigation')[0]?.type === 'reload';
+  if (!reload && !replay) return;
+  document.documentElement.classList.add('syn-intro-pending');
+  if (replay) {
+    url.searchParams.delete('intro');
+    history.replaceState(history.state, '', url);
+  }
+})();
+</script>
+<style>html.syn-intro-pending body>:not(#synaptik-intro){visibility:hidden}</style>
+<link rel="stylesheet" href="/intro-annex.css?v=139">
+</head><body class="pearl-site"><a class="skip-link" href="#main-content">Aller au contenu</a><header class="site-header shell"><a aria-label="Synaptik — Accueil" class="brand" href="/"><span aria-hidden="true" class="brand-relief"></span></a>
 <nav aria-label="Navigation principale" class="filters" id="navigation"><a class="filter" href="/films/">Films</a><a class="filter" href="/studio-ia-generative/">Le Studio</a><a class="filter" href="/tarifs/">Tarifs</a><a class="filter" href="/contact/">Contact</a></nav>
 <label class="theme-control" for="site-theme"><svg aria-hidden="true" class="theme-icon" fill="none" height="18" viewbox="0 0 20 20" width="18"><circle cx="10" cy="10" r="6.75" stroke="currentColor" stroke-width="1.3"></circle><path d="M10 3.25a6.75 6.75 0 0 1 0 13.5Z" fill="currentColor"></path></svg><span class="sr-only">Thème du site</span><span class="mobile-mode-label" aria-hidden="true"></span><select aria-label="Thème du site" id="site-theme"><option value="system">MODE AUTO</option><option value="light">CLAIR</option><option value="dark">FONCÉ</option></select></label>
 <button aria-controls="navigation" aria-expanded="false" class="menu-toggle button button-soft" type="button">Menu</button></header><main id="main-content"><section aria-labelledby="approach-title" class="section approach-section shell" id="approche">
@@ -26,4 +41,21 @@
 </article>
 </div>
 <div class="hybrid-note"><p>Un film entièrement généré, une production hybride ou une séquence dans votre projet.</p><span>Synaptik prend en charge le film ou rejoint votre équipe.</span></div>
-</section></main><footer class="seo-footer">© 2026 Synaptik · Paris, France · <a href="/">synaptikstudio.fr</a></footer><script src="/annex.js?v=125" type="module"></script></body></html>
+</section></main><footer class="seo-footer">© 2026 Synaptik · Paris, France · <a href="/">synaptikstudio.fr</a></footer><script src="/annex.js?v=125" type="module"></script>  <section id="synaptik-intro" tabindex="-1" aria-label="Introduction Synaptik" aria-modal="true" role="dialog">
+    <label class="intro-control intro-theme-control" for="intro-theme">
+      <svg class="theme-icon" viewBox="0 0 20 20" width="18" height="18" fill="none" aria-hidden="true"><defs><g id="intro-mode-symbol"><circle cx="10" cy="10" r="6.75" stroke="currentColor" stroke-width="1.3"/><path d="M10 3.25a6.75 6.75 0 0 1 0 13.5Z" fill="currentColor"/></g></defs><use href="#intro-mode-symbol"/></svg>
+      <span class="intro-control-label" id="intro-mode-label" aria-hidden="true">MODE AUTO</span>
+      <select id="intro-theme" aria-label="Choisir le thème du site"><option value="system">MODE AUTO</option><option value="light">CLAIR</option><option value="dark">FONCÉ</option></select>
+    </label>
+    <div class="intro-water" aria-hidden="true"></div>
+    <div class="intro-center" aria-hidden="true">
+      <div class="intro-logo" role="img" aria-label="Logo Synaptik"></div>
+      <span class="intro-progress"></span>
+    </div>
+    <button id="skip-intro" class="intro-control intro-skip" type="button">
+      <svg class="theme-icon" viewBox="0 0 20 20" width="18" height="18" fill="none" aria-hidden="true"><use href="#intro-mode-symbol"/></svg>
+      <span class="intro-control-label">Passer</span>
+    </button>
+  </section>
+  <script type="module" src="/intro.js?v=139"></script>
+</body></html>

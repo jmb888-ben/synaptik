@@ -34,7 +34,7 @@
 .home-hero .proto-composition { align-items: center; margin-block-end: var(--actions-lift); }
 .proto-heading { align-self: auto; top: clamp(-68px, -4.2vw, -23px); }
 .proto-heading .landing-role { translate: 0 6px; }
-.proto-heading .proto-bande-slogan { margin-top: 1.6cqw; transform: translateY(-18px); }
+.proto-heading .proto-bande-slogan { margin-top: 34px; }
 .proto-heading .landing-tagline-line:first-child { text-indent: var(--tagline-indent, 0px); }
 .proto-heading .landing-tagline-line:last-child {
   position: relative; left: var(--tagline-end-offset, 0px);

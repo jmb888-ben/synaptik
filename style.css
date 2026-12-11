@@ -35,7 +35,22 @@
 .theme-icon{display:block;width:14px;height:14px;flex:0 0 14px;pointer-events:none}
 .theme-control select{appearance:none;-webkit-appearance:none;display:block;width:100%;min-width:0;margin:0;padding:11px 13px 11px 0;border:0;border-radius:999px;background:transparent;color:inherit;font:450 .875rem/1.3 Inter,Arial,sans-serif;cursor:pointer}
 .theme-control:after{content:'';position:absolute;right:12px;top:50%;width:5px;height:5px;margin-top:-4px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(45deg);pointer-events:none}
-.theme-control:focus-within{outline:2px solid var(--focus-ring);outline-offset:5px}
+.theme-control {
+  transition: background .2s, box-shadow .2s;
+}
+.theme-control:has(select:focus-visible) {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 5px;
+}
+.theme-control:is(:active, .is-pressed),
+.theme-control:has(select:open) {
+  top: 1px;
+  background: var(--surface);
+  color: var(--ink);
+  border-color: transparent;
+  outline: none;
+  box-shadow: var(--inset);
+}
 .theme-control select:focus-visible{outline:none}
 .theme-control option{background:var(--surface);color:var(--ink)}
 

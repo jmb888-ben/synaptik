@@ -14,3 +14,11 @@ menu.addEventListener('pointerdown', event => {
 for (const type of ['pointerup', 'pointercancel', 'blur', 'pagehide']) {
   window.addEventListener(type, release);
 }
+
+const theme = document.querySelector('.site-header .theme-control');
+theme?.addEventListener('pointerdown', () => {
+  release();
+  pressed = theme;
+  pressed.classList.add('is-pressed');
+});
+theme?.querySelector('select')?.addEventListener('change', release);

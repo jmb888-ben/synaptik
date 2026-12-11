@@ -37,6 +37,11 @@ function alignType() {
   document.documentElement.style.setProperty('--boot-guide', `${bootGuide - header.getBoundingClientRect().left}px`);
   heading.style.setProperty('--role-left', `${left - leftBearing - heading.getBoundingClientRect().left}px`);
   heading.style.setProperty('--role-width', `${right - left + leftBearing + rightBearing}px`);
+  const lastLine = heading.querySelector('.landing-tagline-line:last-child');
+  const punctuation = lastLine.lastChild;
+  const periodRight = inkAt(lastLine, punctuation.data.lastIndexOf('.'), punctuation).right;
+  const offset = parseFloat(getComputedStyle(lastLine).left) || 0;
+  lastLine.style.setProperty('--tagline-end-offset', `${(offset + right - periodRight).toFixed(3)}px`);
   if (desktop) {
     actions.style.setProperty('--actions-left', `${bootGuide - actions.getBoundingClientRect().left}px`);
     actions.style.setProperty('--actions-width', `${right - bootGuide}px`);
@@ -53,13 +58,6 @@ function alignType() {
     const currentIndent = parseFloat(getComputedStyle(line).textIndent) || 0;
     const indent = currentIndent + bootGuide - inkAt(line, 0).left;
     tagline.style.setProperty('--tagline-indent', `${indent.toFixed(3)}px`);
-    // Hang the period outside the shared A/e guide.
-    const lastLine = tagline.lastElementChild;
-    const word = lastLine.querySelector('.landing-tagline-emphasis');
-    const wordEnd = inkAt(word, word.textContent.length - 1).right;
-    const offset = parseFloat(getComputedStyle(lastLine).left) || 0;
-    lastLine.style.setProperty('--tagline-end-offset', `${(offset + right - wordEnd).toFixed(3)}px`);
-
     const hero = heading.closest('.home-hero');
     const targetCenter = (boot.getBoundingClientRect().right + firstNavLink.getBoundingClientRect().left) / 2;
     const modeRect = mode.getBoundingClientRect();

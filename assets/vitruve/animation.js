@@ -147,8 +147,9 @@
   }
 
   function kneeFlexion(t) {
+    const phase = t % 13;
     for (const onset of [.7, 4.8, 8.9]) {
-      const dt = t - onset;
+      const dt = phase - onset;
       if (dt >= 0 && dt < 3.5) return (1 - Math.cos(tau * dt / 3.5)) / 2;
     }
     return 0;
