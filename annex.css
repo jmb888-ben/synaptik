@@ -160,7 +160,17 @@ html body .syn-watch-video .film-player {
 }
 
 @media (max-width: 600px) {
-  html[data-theme='light'] .syn-watch-portrait .film-player[data-video-id='1254498521'] {
+  html[data-theme='light'] .syn-watch-portrait .film-player {
     --page-film: #000;
+    --portrait-trim: clamp(3px, 1%, 6px);
+  }
+  html[data-theme='light'] .syn-watch-portrait .film-player :is(.player-poster, iframe:not(:fullscreen)) {
+    position: absolute;
+    inset: 0;
+    clip-path: inset(0 var(--portrait-trim));
+    width: auto;
+    height: 100%;
+    aspect-ratio: 9 / 16;
+    margin-inline: auto;
   }
 }
