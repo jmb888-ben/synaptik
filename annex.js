@@ -1,0 +1,49 @@
+import './workflow-prices.js?v=85';
+import './theme.js?v=61';
+
+const menu = document.querySelector('.menu-toggle');
+const nav = document.querySelector('#navigation');
+function toggleMenu(open) {
+  nav.classList.toggle('is-open', open);
+  menu.setAttribute('aria-expanded', String(open));
+  menu.textContent = open ? 'Fermer' : 'Menu';
+}
+menu.addEventListener('click', () => toggleMenu(menu.getAttribute('aria-expanded') !== 'true'));
+document.addEventListener('keydown', event => {
+  if (event.key === 'Escape' && nav.classList.contains('is-open')) {
+    toggleMenu(false);
+    menu.focus();
+  }
+});
+
+for (const toolbar of document.querySelectorAll('[data-filter-target]')) {
+  const cards = [...document.querySelectorAll(toolbar.dataset.filterTarget)];
+  function filter(category) {
+    for (const card of cards) card.hidden = category !== 'all' && card.dataset.category !== category;
+    for (const button of toolbar.querySelectorAll('.filter')) {
+      const active = button.dataset.filter === category;
+      button.classList.toggle('is-active', active);
+      button.setAttribute('aria-pressed', String(active));
+    }
+    const count = cards.filter(card => !card.hidden).length;
+    toolbar.querySelector('.film-count').textContent = count + (count > 1 ? ' films' : ' film');
+  }
+  toolbar.addEventListener('click', event => {
+    const button = event.target.closest('[data-filter]');
+    if (button) filter(button.dataset.filter);
+  });
+  filter('all');
+}
+
+for (const player of document.querySelectorAll('.film-player')) {
+  player.querySelector('button').addEventListener('click', () => {
+    const frame = document.createElement('iframe');
+    frame.title = player.dataset.title;
+    frame.src = 'https://player.vimeo.com/video/' + player.dataset.videoId + '?autoplay=1&dnt=1';
+    frame.allow = 'autoplay; fullscreen; picture-in-picture';
+    frame.allowFullscreen = true;
+    player.append(frame);
+    player.classList.add('is-playing');
+    frame.focus();
+  }, { once: true });
+}

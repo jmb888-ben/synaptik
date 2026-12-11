@@ -30,3 +30,5 @@ body.earth-sky {
   pointer-events: none;
 }
 #routes[hidden], #earth-fallback[hidden], #message[hidden] { display: none; }
+
+html { filter: saturate(.8); }

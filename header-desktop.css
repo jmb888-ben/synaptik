@@ -1,0 +1,138 @@
+/* Desktop composition from the approved header. The left edge of the L
+   sets the guide. The middle track is the space between the boot and menu. */
+.site-header {
+  --brand-width: clamp(200px, 19vw, 260px);
+  --image-inset: 18px;
+  padding-inline: 0 var(--image-inset);
+  grid-template-columns: calc(var(--boot-guide, 0px) + var(--brand-width) + 10px) minmax(0, 1fr) max-content;
+  gap: 21px 16px;
+  margin-bottom: -16px;
+}
+/* The boot and the painted logo share both optical edges. */
+.site-header .brand, .site-header .landing-boot {
+  margin-inline-start: var(--boot-guide, 0px);
+  width: calc(var(--brand-width) + 10px);
+}
+.site-header .brand {
+  position: relative;
+  height: calc((var(--brand-width) - 12px) * 193 / 851 + 12px);
+}
+/* The 851-unit image contains 834 visible units, starting at x = 8. */
+.site-header .brand-relief {
+  position: absolute; left: 0; top: 50%;
+  width: calc(100% * 851 / 834);
+  translate: calc(-8 / 851 * 100%) -50%;
+}
+.site-header :is(.landing-boot, nav.filters, .theme-control) { transform: translateY(12px); }
+.site-header nav.filters {
+  width: max-content; padding: 0; gap: 5px; background: transparent; box-shadow: none;
+  translate: var(--nav-shift, 0px) 0;
+}
+.site-header .theme-control { translate: calc(var(--nav-shift, 0px) / 2) 0; }
+/* Trim the space the raised button row would otherwise leave in the grid. */
+.home-hero { --actions-lift: -75px; padding-block: clamp(42px, 7vw, 110px) 16px; }
+.home-hero .proto-composition { align-items: center; margin-block-end: var(--actions-lift); }
+.proto-heading { align-self: auto; top: clamp(-68px, -4.2vw, -23px); }
+.proto-heading .landing-role { translate: 0 6px; }
+.proto-heading .proto-bande-slogan { margin-top: 1.6cqw; transform: translateY(-18px); }
+.proto-heading .landing-tagline-line:first-child { text-indent: var(--tagline-indent, 0px); }
+.proto-heading .landing-tagline-line:last-child {
+  position: relative; left: var(--tagline-end-offset, 0px);
+  text-align: right; text-align-last: right;
+}
+.home-hero .landing-actions {
+  margin-top: -1.4em;
+  transform: translate(var(--boot-guide, 0px), var(--actions-lift));
+}
+.proto-art .reel-preview { display: none; }
+.hero-wave { top: calc(var(--wave-top, 28px) - 12px); }
+.hero-wave > .ripple-trigger { top: -10px; right: 2px; padding-block: 10px; align-items: center; }
+@media (max-width: 1100px) {
+  .site-header { --image-inset: 0px; }
+}
+
+/* Let the selected theme show through the departing pearl screen. */
+#synaptik-intro { transition: opacity 550ms ease-in-out; }
+#synaptik-intro.is-skipped { transition-duration: 120ms; }
+#synaptik-intro.is-leaving { visibility: visible; }
+.intro-film-shot:not([hidden]) {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  object-fit: cover;
+  object-position: 50% 46%;
+  pointer-events: none;
+  animation: film-insert 583ms linear both;
+}
+.intro-film-shot:first-of-type {
+  animation-duration: 375ms;
+}
+@keyframes film-insert {
+  from { transform: scale(1.03); }
+  to { transform: scale(1.065); }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .intro-logo { animation-duration: 1.85s; }
+  .intro-progress::after { animation-duration: 2.4s; }
+}
+@media (prefers-reduced-motion: reduce) {
+  #synaptik-intro { transition-duration: 120ms; }
+}
+
+.creation-art .vitruve-visual { position: relative; overflow: hidden; border-radius: 22px; }
+#vitruve-effects:not([hidden]) {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+#reel .video-frame {
+  margin-inline: 10px;
+  padding: 0;
+  border: 0;
+  border-radius: 20px;
+  box-shadow: none;
+  background: transparent;
+}
+#reel .vwrap { aspect-ratio: 2.35; }
+#reel .vwrap picture { display: block; width: 100%; height: 100%; }
+/* Keep the existing top crop and trim another 2.5% at the bottom. */
+#reel .vposter { transform: scale(1.062); transform-origin: center 58%; }
+#reel .vwrap { container-type: inline-size; }
+#reel .vwrap iframe {
+  inset: 50% auto auto 50%;
+  width: max(100%, calc(100cqw / 2.35 * var(--reel-track, 1.777778)));
+  height: max(100%, calc(100cqw / var(--reel-track, 1.777778)));
+  transform: translate(-50%, -50%) scale(1.062);
+  transform-origin: center 58%;
+}
+#reel .vwrap iframe:fullscreen { width: 100%; height: 100%; transform: none; }
+
+/* The whole pill is a native, keyboard-accessible link. */
+#main-content a.menu-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-height: 40px;
+  width: fit-content;
+  padding: 8px clamp(8px, 1vw, 16px);
+  border: 1px solid var(--control-edge);
+  border-radius: 24px;
+  background: var(--surface);
+  color: var(--ink);
+  box-shadow: var(--control-shadow);
+  font-size: .875rem;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background .2s, box-shadow .2s;
+}
+#main-content a.menu-link:hover { background: var(--control-surface); }
+#main-content a.menu-link:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+#main-content a.menu-link:active { box-shadow: var(--inset); }
+
