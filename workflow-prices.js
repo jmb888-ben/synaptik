@@ -1,22 +1,3 @@
-// Each segment starts at the bottom of its circle and ends at the next circle.
-const workflowList = document.querySelector('.workflow-steps');
-if (workflowList) {
-  const circles = [...workflowList.querySelectorAll('.workflow-node')];
-  function drawWorkflowLine() {
-    const rects = circles.map(circle => circle.getBoundingClientRect());
-    for (let index = 0; index < circles.length - 1; index++) {
-      const start = rects[index].bottom;
-      const gap = rects[index + 1].top - start;
-      const fraction = gap > 0 ? (innerHeight * .55 - start) / gap : 0;
-      circles[index].parentElement.style.setProperty('--gap-progress', Math.max(0, Math.min(1, fraction)));
-    }
-  }
-  document.addEventListener('scroll', drawWorkflowLine, { passive: true, capture: true });
-  window.addEventListener('resize', drawWorkflowLine);
-  new ResizeObserver(drawWorkflowLine).observe(workflowList);
-  drawWorkflowLine();
-}
-
 const priceFormat = new Intl.NumberFormat('fr-FR');
 for (const price of document.querySelectorAll('.sp-price')) {
   const digits = price.firstChild;

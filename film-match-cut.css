@@ -1,0 +1,10 @@
+@media (prefers-reduced-motion: no-preference) {
+  @view-transition { navigation: auto; }
+}
+::view-transition-group(root) { animation-duration: 0s; }
+::view-transition-old(root) { animation: none; opacity: 0; }
+::view-transition-new(root) { animation: none; }
+::view-transition-group(film-poster) {
+  animation-duration: 280ms;
+  animation-timing-function: cubic-bezier(.23, 1, .32, 1);
+}

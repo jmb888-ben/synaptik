@@ -163,49 +163,58 @@ function studyFigure(item) {
   return figure;
 }
 
-function addStudyComparison(article, source, sourceAnchor, figureIndex = 0) {
+// Only pairs visually checked for matching framing and subject placement.
+const alignedStudySources = new Map([
+  ['croquis/avant-l-oubli-enfants-riviere.jpg', 'avant-l-oubli/enfants-riviere.png'],
+  ['croquis/saturnin-groland-canard-barre.jpg', 'saturnin/canard-profil.jpg']
+]);
+
+function addStudyComparison(article, source, sketch, sourceAnchor, figureIndex = 0) {
+  if (alignedStudySources.get(sketch.full) !== source.full) return false;
   const figure = article.querySelectorAll('.synaptik-etudes-figure')[figureIndex];
-  if (!figure) return;
+  if (!figure) return false;
   const frame = figure.querySelector('.synaptik-etudes-image');
-  const sketch = frame.querySelector('img');
-  const sketchHref = frame.href;
-  const sketchLabel = frame.getAttribute('aria-label');
-  const button = studyElement('button', 'study-compare-toggle', 'Voir l’image source');
+  const button = studyElement('button', 'study-compare-toggle', 'Comparer l’image source et le croquis');
   button.type = 'button';
   frame.classList.add('study-compare-frame');
 
-  let sourceImage;
-  let showingSource = false;
   button.addEventListener('click', async () => {
-    if (!sourceImage) {
-      button.disabled = true;
-      button.textContent = 'Chargement de l’image…';
-      sourceImage = studyImage(source);
-      sourceImage.loading = 'eager';
-      sourceImage.className = 'study-compare-source';
-      sourceImage.setAttribute('aria-hidden', 'true');
-      try {
-        await sourceImage.decode();
-      } catch {
-        sourceImage = null;
-        button.disabled = false;
-        button.textContent = 'Voir l’image source';
-        document.getElementById(sourceAnchor)?.scrollIntoView();
-        return;
-      }
-      frame.append(sourceImage);
+    button.disabled = true;
+    const sourceImage = studyImage(source);
+    sourceImage.loading = 'eager';
+    sourceImage.className = 'study-compare-source';
+    sourceImage.setAttribute('aria-hidden', 'true');
+    try {
+      await sourceImage.decode();
+    } catch {
       button.disabled = false;
+      document.getElementById(sourceAnchor)?.scrollIntoView();
+      return;
     }
 
-    showingSource = !showingSource;
-    frame.classList.toggle('is-showing-source', showingSource);
-    sketch.setAttribute('aria-hidden', String(showingSource));
-    sourceImage.setAttribute('aria-hidden', String(!showingSource));
-    frame.href = showingSource ? studiesRoot + source.full : sketchHref;
-    frame.setAttribute('aria-label', showingSource ? 'Agrandir ' + source.title + ' (nouvel onglet)' : sketchLabel);
-    button.textContent = showingSource ? 'Revoir le croquis' : 'Voir l’image source';
+    const divider = studyElement('span', 'study-compare-divider');
+    divider.setAttribute('aria-hidden', 'true');
+    const control = studyElement('label', 'study-compare-control');
+    control.append(studyElement('span', '', 'Image source'));
+    const slider = document.createElement('input');
+    slider.type = 'range';
+    slider.value = '50';
+    slider.setAttribute('aria-label', 'Comparer l’image source au croquis');
+    control.append(slider, studyElement('span', '', 'Croquis'));
+
+    const update = () => {
+      frame.style.setProperty('--study-split', slider.value + '%');
+      slider.setAttribute('aria-valuetext', slider.value + ' % d’image source');
+    };
+    slider.addEventListener('input', update);
+    update();
+    frame.classList.add('has-study-slider');
+    frame.append(sourceImage, divider);
+    button.replaceWith(control);
+    slider.focus({ preventScroll: true });
   });
   figure.append(button);
+  return true;
 }
 
 function studySheet(sheet, items, id) {
@@ -255,9 +264,9 @@ function makeStudyBook(film, videoId, title) {
       const sketchId = references.length ? target + '-croquis' : target;
       const article = studySheet(sheet, drawings, sketchId);
       if (references.length) {
-        if (references.length === 1 && drawings.length === 1) {
-          addStudyComparison(article, references[0], target);
-        } else {
+        const compared = references.length === 1 && drawings.length === 1 &&
+          addStudyComparison(article, references[0], drawings[0], target);
+        if (!compared) {
           const source = studyLink(target, 'Image source · ' + sheet.title);
           source.className = 'synaptik-etudes-source';
           article.append(source);
@@ -275,9 +284,9 @@ function makeStudyBook(film, videoId, title) {
     const sourceAnchor = id + '-planche-' + sheet.reference.sheet;
     const references = film.studies[sheet.reference.sheet - 1]?.items.filter(item => item.kind === 'Image de référence');
     const drawingIndex = sheet.items.findIndex(item => item.kind === 'Étude préliminaire' || item.kind.startsWith('Croquis'));
-    if (references?.length === 1 && drawingIndex >= 0) {
-      addStudyComparison(article, references[0], sourceAnchor, drawingIndex);
-    } else {
+    const compared = references?.length === 1 && drawingIndex >= 0 &&
+      addStudyComparison(article, references[0], sheet.items[drawingIndex], sourceAnchor, drawingIndex);
+    if (!compared) {
       const source = studyLink(sourceAnchor, 'Image source · ' + sheet.reference.title);
       source.className = 'synaptik-etudes-source';
       article.append(source);

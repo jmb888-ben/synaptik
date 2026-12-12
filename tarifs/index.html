@@ -39,7 +39,7 @@
 <script>(()=>{let p='system';try{const s=localStorage.getItem('synaptik-theme');if(s==='light'||s==='dark')p=s}catch{}if(document.documentElement.dataset.previewTone)p='dark';const t=p==='system'?(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'):p;document.documentElement.dataset.themePreference=p;document.documentElement.dataset.theme=t;document.querySelector('meta[name="theme-color"]').content=t==='dark'?'#101417':'#eef0f2'})();</script>
 <style>html{background:#eef0f2;color-scheme:light}html[data-theme="dark"]{background:#101417;color-scheme:dark}</style>
 <link as="font" crossorigin="" href="/assets/inter-latin-variable.woff2" rel="preload" type="font/woff2"/>
-<link href="/style.css?v=151" rel="stylesheet"/><link href="/pages.css?v=154" rel="stylesheet"/><link href="/annex.css?v=153" rel="stylesheet"/>
+<link href="/style.css?v=151" rel="stylesheet"/><link href="/pages.css?v=158" rel="stylesheet"/><link href="/annex.css?v=153" rel="stylesheet"/>
 <link href="/assets/synaptik-logo.svg" rel="icon" type="image/svg+xml"/><script>
 (() => {
   const url = new URL(location.href);
@@ -191,7 +191,7 @@
 </div>
 </main>
 <footer class="sp-site-footer"><span>© 2026 Synaptik · Paris · France / International</span><div class="sp-site-footer-links"><a href="/studio-ia-generative/">Le studio</a><a href="/jim-ben-soussan/">Jim Ben Soussan</a><a href="/contact/">Contact</a></div></footer>
-<script src="/annex.js?v=125" type="module"></script>  <section id="synaptik-intro" tabindex="-1" aria-label="Introduction Synaptik" aria-modal="true" role="dialog">
+<script src="/annex.js?v=158" type="module"></script>  <section id="synaptik-intro" tabindex="-1" aria-label="Introduction Synaptik" aria-modal="true" role="dialog">
     <label class="intro-control intro-theme-control" for="intro-theme">
       <svg class="theme-icon" viewBox="0 0 20 20" width="18" height="18" fill="none" aria-hidden="true"><defs><g id="intro-mode-symbol"><circle cx="10" cy="10" r="6.75" stroke="currentColor" stroke-width="1.3"/><path d="M10 3.25a6.75 6.75 0 0 1 0 13.5Z" fill="currentColor"/></g></defs><use href="#intro-mode-symbol"/></svg>
       <span class="intro-control-label" id="intro-mode-label" aria-hidden="true">MODE AUTO</span>

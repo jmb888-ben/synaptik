@@ -1,7 +1,8 @@
 import './menu-press.js';
 import { prepareFilmReveal } from './film-reveal.js?v=104';
-import './workflow-prices.js?v=124';
+import './workflow-prices.js?v=125';
 import './theme.js?v=61';
+import { reflowFilmCards } from './editorial-motion.js?v=2';
 
 const menu = document.querySelector('.menu-toggle');
 const nav = document.querySelector('#navigation');
@@ -32,7 +33,10 @@ for (const toolbar of document.querySelectorAll('[data-filter-target]')) {
   }
   toolbar.addEventListener('click', event => {
     const button = event.target.closest('[data-filter]');
-    if (button) filter(button.dataset.filter);
+    if (!button || button.getAttribute('aria-pressed') === 'true') return;
+    const apply = () => filter(button.dataset.filter);
+    if (toolbar.dataset.filterTarget.startsWith('#catalogue-films')) reflowFilmCards(cards, apply);
+    else apply();
   });
   filter('all');
 }
