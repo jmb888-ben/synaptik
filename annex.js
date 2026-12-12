@@ -21,6 +21,8 @@ document.addEventListener('keydown', event => {
 
 for (const toolbar of document.querySelectorAll('[data-filter-target]')) {
   const cards = [...document.querySelectorAll(toolbar.dataset.filterTarget)];
+  const isCatalogue = toolbar.dataset.filterTarget.startsWith('#catalogue-films');
+  const categories = new Set([...toolbar.querySelectorAll('[data-filter]')].map(button => button.dataset.filter));
   function filter(category) {
     for (const card of cards) card.hidden = category !== 'all' && card.dataset.category !== category;
     for (const button of toolbar.querySelectorAll('.filter')) {
@@ -35,10 +37,16 @@ for (const toolbar of document.querySelectorAll('[data-filter-target]')) {
     const button = event.target.closest('[data-filter]');
     if (!button || button.getAttribute('aria-pressed') === 'true') return;
     const apply = () => filter(button.dataset.filter);
-    if (toolbar.dataset.filterTarget.startsWith('#catalogue-films')) reflowFilmCards(cards, apply);
-    else apply();
+    if (isCatalogue) {
+      reflowFilmCards(cards, apply);
+      const url = new URL(location.href);
+      if (button.dataset.filter === 'all') url.searchParams.delete('categorie');
+      else url.searchParams.set('categorie', button.dataset.filter);
+      history.replaceState(history.state, '', url);
+    } else apply();
   });
-  filter('all');
+  const requested = isCatalogue ? new URLSearchParams(location.search).get('categorie') : null;
+  filter(categories.has(requested) ? requested : 'all');
 }
 
 for (const player of document.querySelectorAll('.film-player')) {
