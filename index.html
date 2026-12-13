@@ -1,12 +1,13 @@
-<!doctype html>
+<!DOCTYPE html>
+
 <html lang="fr">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#eef0f2">
-  <meta name="color-scheme" content="light dark">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="#eef0f2" name="theme-color"/>
+<meta content="light dark" name="color-scheme"/>
 <script>const previewTone = new URLSearchParams(location.search).get('noir');if (['cinema', 'encre', 'encre-gris', 'encre-mixte', 'logo-encre', 'logo-cinema'].includes(previewTone)) document.documentElement.dataset.previewTone = previewTone;</script>
-  <script>
+<script>
     (() => {
       const root = document.documentElement;
       const url = new URL(location.href);
@@ -32,296 +33,338 @@
       document.querySelector('meta[name="theme-color"]').content = root.dataset.theme === 'dark' ? '#101417' : '#eef0f2';
     })();
   </script>
-  <style>html{background:#eef0f2;color-scheme:light}html[data-theme="dark"]{background:#101417;color-scheme:dark}html.syn-intro-pending body>:not(#synaptik-intro){visibility:hidden}</style>
-  <meta name="description" content="Synaptik, le studio de réalisation de Jim Ben Soussan. Films publicitaires, fiction et brand content. La direction reste artistique.">
-  <title>Synaptik — La direction reste artistique.</title>
-  <link rel="icon" type="image/svg+xml" href="assets/synaptik-logo.svg">
-  <link rel="preload" href="assets/inter-latin-variable.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="assets/synaptik-logo.svg" as="image" type="image/svg+xml">
-  <link rel="stylesheet" href="style.css?v=151">
-  <link rel="stylesheet" href="pages.css?v=158">
-  <link rel="stylesheet" href="home.css?v=152">
-  <link rel="stylesheet" href="header-desktop.css?v=132" media="(min-width: 1061px)">
-  <script type="module" src="main.js?v=139"></script>
-  <script type="module" src="header-layout.js?v=134"></script>
-  <script type="module" src="assets/vitruve/animation.js?v=136"></script>
-<meta name="robots" content="index, follow"/>
-<meta name="author" content="Jim Ben Soussan — Synaptik Studio"/>
-<link rel="canonical" href="https://synaptikstudio.fr/"/>
-<link rel="alternate" hreflang="fr" href="https://synaptikstudio.fr/"/>
-<link rel="alternate" hreflang="x-default" href="https://synaptikstudio.fr/"/>
-<meta property="og:type" content="website"/>
-<meta property="og:site_name" content="Synaptik Studio"/>
-<meta property="og:title" content="Synaptik — Studio IA générative | Jim Ben Soussan"/>
-<meta property="og:description" content="Studio de réalisation et direction artistique en IA générative pour publicité, brand content, fiction et productions hybrides."/>
-<meta property="og:url" content="https://synaptikstudio.fr/"/>
-<meta property="og:image" content="https://synaptikstudio.fr/logo.png"/>
-<meta property="og:image:secure_url" content="https://synaptikstudio.fr/logo.png"/>
-<meta property="og:image:type" content="image/png"/>
-<meta property="og:image:alt" content="Logo de Synaptik Studio"/>
-<meta property="og:locale" content="fr_FR"/>
-<meta name="twitter:card" content="summary_large_image"/>
-<meta name="twitter:title" content="Synaptik — Studio IA générative | Jim Ben Soussan"/>
-<meta name="twitter:description" content="Réalisation, direction artistique et IA générative pour publicité, brand content, fiction et productions hybrides."/>
-<meta name="twitter:image" content="https://synaptikstudio.fr/logo.png"/>
-<script type="application/ld+json">
-{
-  "@context":"https://schema.org",
-  "@graph":[
+<style>html{background:#eef0f2;color-scheme:light}html[data-theme="dark"]{background:#101417;color-scheme:dark}html.syn-intro-pending body>:not(#synaptik-intro){visibility:hidden}</style>
+<meta content="Synaptik, le studio de réalisation de Jim Ben Soussan. Films publicitaires, fiction et brand content. La direction reste artistique." name="description"/>
+<title>Synaptik — La direction reste artistique.</title>
+<link href="assets/synaptik-logo.svg" rel="icon" type="image/svg+xml"/>
+<link as="font" crossorigin="" href="assets/inter-latin-variable.woff2" rel="preload" type="font/woff2"/>
+<link as="image" href="assets/synaptik-logo.svg" rel="preload" type="image/svg+xml"/>
+<link href="style.css?v=151" rel="stylesheet"/>
+<link href="pages.css?v=165" rel="stylesheet"/>
+<link href="home.css?v=152" rel="stylesheet"/>
+<link href="header-desktop.css?v=132" media="(min-width: 1061px)" rel="stylesheet"/>
+<script src="main.js?v=164" type="module"></script>
+<script src="header-layout.js?v=164" type="module"></script>
+<script src="assets/vitruve/animation.js?v=136" type="module"></script>
+<meta content="index, follow" name="robots"/>
+<meta content="Jim Ben Soussan — Synaptik Studio" name="author"/>
+
+
+
+<meta content="website" property="og:type"/>
+<meta content="Synaptik Studio" property="og:site_name"/>
+<meta content="Synaptik — La direction reste artistique." property="og:title"/>
+<meta content="Synaptik, le studio de réalisation de Jim Ben Soussan. Films publicitaires, fiction et brand content. La direction reste artistique." property="og:description"/>
+<meta content="https://synaptikstudio.fr/" property="og:url"/>
+<meta content="https://synaptikstudio.fr/assets/posters/reel-2236231834.jpg" property="og:image"/>
+<meta content="https://synaptikstudio.fr/logo.png" property="og:image:secure_url"/>
+<meta content="image/png" property="og:image:type"/>
+<meta content="Logo de Synaptik Studio" property="og:image:alt"/>
+<meta content="fr_FR" property="og:locale"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="Synaptik — La direction reste artistique." name="twitter:title"/>
+<meta content="Synaptik, le studio de réalisation de Jim Ben Soussan. Films publicitaires, fiction et brand content. La direction reste artistique." name="twitter:description"/>
+<meta content="https://synaptikstudio.fr/assets/posters/reel-2236231834.jpg" name="twitter:image"/>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@type":"WebSite",
-      "@id":"https://synaptikstudio.fr/#website",
-      "url":"https://synaptikstudio.fr/",
-      "name":"Synaptik",
-      "alternateName":"Synaptik Studio",
-      "publisher":{"@id":"https://synaptikstudio.fr/#synaptik"},
-      "inLanguage":"fr-FR"
+      "@type": "WebSite",
+      "@id": "https://synaptikstudio.fr/#website",
+      "url": "https://synaptikstudio.fr/",
+      "name": "Synaptik",
+      "alternateName": "Synaptik Studio",
+      "publisher": {
+        "@id": "https://synaptikstudio.fr/#synaptik"
+      },
+      "inLanguage": "fr-FR"
     },
     {
-      "@type":["Organization","ProfessionalService"],
-      "@id":"https://synaptikstudio.fr/#synaptik",
-      "name":"Synaptik",
-      "alternateName":"Synaptik Studio",
-      "url":"https://synaptikstudio.fr/",
-      "logo":"https://synaptikstudio.fr/logo.png",
-      "image":"https://synaptikstudio.fr/logo.png",
-      "description":"Studio de création et réalisation en IA générative fondé par le réalisateur Jim Ben Soussan.",
-      "email":"jim@synaptikstudio.fr",
-      "address":{"@type":"PostalAddress","addressLocality":"Paris","addressRegion":"Île-de-France","addressCountry":"FR"},
-      "areaServed":[{"@type":"Country","name":"France"},{"@type":"AdministrativeArea","name":"Europe"},{"@type":"Place","name":"International"}],
-      "founder":{"@id":"https://synaptikstudio.fr/#jim-ben-soussan"},
-      "knowsAbout":["IA générative","Réalisation audiovisuelle","Direction artistique","Film publicitaire","Brand content","Production audiovisuelle","Production hybride"],
-      "sameAs":["https://www.instagram.com/synaptikstudio/"]
+      "@type": [
+        "Organization",
+        "ProfessionalService"
+      ],
+      "@id": "https://synaptikstudio.fr/#synaptik",
+      "name": "Synaptik",
+      "alternateName": "Synaptik Studio",
+      "url": "https://synaptikstudio.fr/",
+      "logo": "https://synaptikstudio.fr/assets/synaptik-logo.svg",
+      "image": "https://synaptikstudio.fr/assets/synaptik-logo.svg",
+      "description": "Studio de création et réalisation en IA générative fondé par le réalisateur Jim Ben Soussan.",
+      "email": "jim@synaptikstudio.fr",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Paris",
+        "addressRegion": "Île-de-France",
+        "addressCountry": "FR"
+      },
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "France"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Europe"
+        },
+        {
+          "@type": "Place",
+          "name": "International"
+        }
+      ],
+      "founder": {
+        "@id": "https://synaptikstudio.fr/#jim-ben-soussan"
+      },
+      "knowsAbout": [
+        "IA générative",
+        "Réalisation audiovisuelle",
+        "Direction artistique",
+        "Film publicitaire",
+        "Brand content",
+        "Production audiovisuelle",
+        "Production hybride"
+      ],
+      "sameAs": [
+        "https://www.instagram.com/synaptikstudio/"
+      ]
     },
     {
-      "@type":"Person",
-      "@id":"https://synaptikstudio.fr/#jim-ben-soussan",
-      "name":"Jim Ben Soussan",
-      "alternateName":"Jean-Michel Ben Soussan",
-      "url":"https://synaptikstudio.fr/jim-ben-soussan/",
-      "jobTitle":"Réalisateur",
-      "description":"Réalisateur français et fondateur de Synaptik.",
-      "worksFor":{"@id":"https://synaptikstudio.fr/#synaptik"},
-      "sameAs":["https://fr.linkedin.com/in/jim-ben-soussan-086a9417"]
+      "@type": "Person",
+      "@id": "https://synaptikstudio.fr/#jim-ben-soussan",
+      "name": "Jim Ben Soussan",
+      "alternateName": "Jean-Michel Ben Soussan",
+      "url": "https://synaptikstudio.fr/jim-ben-soussan/",
+      "jobTitle": "Réalisateur",
+      "description": "Réalisateur français et fondateur de Synaptik.",
+      "worksFor": {
+        "@id": "https://synaptikstudio.fr/#synaptik"
+      },
+      "sameAs": [
+        "https://fr.linkedin.com/in/jim-ben-soussan-086a9417"
+      ]
     },
     {
-      "@type":"Service",
-      "@id":"https://synaptikstudio.fr/studio-ia-generative/#service",
-      "name":"Studio IA générative — création et réalisation vidéo",
-      "provider":{"@id":"https://synaptikstudio.fr/#synaptik"},
-      "url":"https://synaptikstudio.fr/studio-ia-generative/",
-      "serviceType":["Studio IA générative","Production vidéo IA","Film publicitaire IA","Brand content IA","Production hybride"]
+      "@type": "Service",
+      "@id": "https://synaptikstudio.fr/studio-ia-generative/#service",
+      "name": "Studio IA générative — création et réalisation vidéo",
+      "provider": {
+        "@id": "https://synaptikstudio.fr/#synaptik"
+      },
+      "url": "https://synaptikstudio.fr/studio-ia-generative/",
+      "serviceType": [
+        "Studio IA générative",
+        "Production vidéo IA",
+        "Film publicitaire IA",
+        "Brand content IA",
+        "Production hybride"
+      ]
     }
   ]
-}
-</script>
-<script type="module" src="/workflow-progress.js?v=2"></script>
-<link rel="stylesheet" href="/film-match-cut.css">
-<script src="/film-match-cut.js"></script>
-</head>
+}</script>
+<script src="/workflow-progress.js?v=2" type="module"></script>
+<link href="/film-match-cut.css" rel="stylesheet"/>
+<script src="/film-match-cut.js?v=164"></script>
+<link href="https://synaptikstudio.fr/" rel="canonical"/><link href="https://synaptikstudio.fr/" hreflang="fr" rel="alternate"/><link href="https://synaptikstudio.fr/en/" hreflang="en" rel="alternate"/><link href="https://synaptikstudio.fr/" hreflang="x-default" rel="alternate"/></head>
 <body id="top">
-  <a href="#main-content" class="skip-link">Aller au contenu</a>
-  <header class="site-header shell">
-    <a class="brand" href="#top" aria-label="Synaptik, accueil"><span class="brand-relief" aria-hidden="true"></span></a><section class="landing-boot" aria-labelledby="boot-title">
-    <div class="landing-boot-title" id="boot-title"><span class="landing-boot-square"></span><span>SYNAPTIK / SYSTEM BOOT</span></div>
-    <div class="landing-boot-row bl"><span>SYN://<wbr>INIT</span><span>OK</span></div>
-    <div class="landing-boot-row bl"><span>SYN://<wbr>LOAD_<wbr>MODULES</span><span>OK</span></div>
-    <div class="landing-boot-row bl"><span>SYN://<wbr>GEN_<wbr>AI_<wbr>CORE v4.1.0</span><span>OK</span></div>
-    <div class="landing-boot-row bl"><span>SYN://<wbr>NEURAL_<wbr>RENDERER</span><span>OK</span></div>
-    <div class="landing-boot-row bl"><span>SYN://<wbr>VISION_<wbr>PIPELINE</span><span>OK</span></div>
-    <div class="landing-boot-row bl"><span>SYN://<wbr>CREATIVE_<wbr>ENGINE</span><span class="landing-running">RUNNING</span></div><div class="landing-boot-progress" aria-hidden="true"><span></span></div>
-  </section>
-    <nav id="navigation" class="filters" aria-label="Navigation principale">
-      <a class="filter" href="#videos">Films</a><a class="filter" href="#about">Le Studio</a><a class="filter" href="#approche">Approche</a><a class="filter" href="#tarifs">Tarifs</a><a class="filter" href="#contact">Contact</a>
-    </nav>
-    <label class="theme-control" for="site-theme">
-      <svg class="theme-icon" viewBox="0 0 20 20" width="18" height="18" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="6.75" stroke="currentColor" stroke-width="1.3"/><path d="M10 3.25a6.75 6.75 0 0 1 0 13.5Z" fill="currentColor"/></svg>
-      <span class="sr-only">Thème du site</span>
-      <span class="mobile-mode-label" aria-hidden="true"></span><select id="site-theme" aria-label="Thème du site"><option value="system">MODE AUTO</option><option value="light">CLAIR</option><option value="dark">FONCÉ</option></select>
-    </label>
-    <button class="menu-toggle button button-soft" aria-expanded="false" aria-controls="navigation">Menu</button>
-  </header>
-
+<a class="skip-link" href="#main-content">Aller au contenu</a>
+<header class="site-header shell">
+<a aria-label="Synaptik, accueil" class="brand" href="#top"><span aria-hidden="true" class="brand-relief"></span></a><section aria-labelledby="boot-title" class="landing-boot">
+<div class="landing-boot-title" id="boot-title"><span class="landing-boot-square"></span><span>SYNAPTIK / SYSTEM BOOT</span></div>
+<div class="landing-boot-row bl"><span>SYN://<wbr/>INIT</span><span>OK</span></div>
+<div class="landing-boot-row bl"><span>SYN://<wbr/>LOAD_<wbr/>MODULES</span><span>OK</span></div>
+<div class="landing-boot-row bl"><span>SYN://<wbr/>GEN_<wbr/>AI_<wbr/>CORE v4.1.0</span><span>OK</span></div>
+<div class="landing-boot-row bl"><span>SYN://<wbr/>NEURAL_<wbr/>RENDERER</span><span>OK</span></div>
+<div class="landing-boot-row bl"><span>SYN://<wbr/>VISION_<wbr/>PIPELINE</span><span>OK</span></div>
+<div class="landing-boot-row bl"><span>SYN://<wbr/>CREATIVE_<wbr/>ENGINE</span><span class="landing-running">RUNNING</span></div><div aria-hidden="true" class="landing-boot-progress"><span></span></div>
+</section>
+<nav aria-label="Navigation principale" class="filters" id="navigation">
+<a class="filter" href="#videos">Films</a><a class="filter" href="#about">Le Studio</a><a class="filter" href="#approche">Approche</a><a class="filter" href="#tarifs">Tarifs</a><a class="filter" href="#contact">Contact</a>
+</nav>
+<div aria-label="Langue" class="language-switch" role="group"><span aria-current="true" aria-label="Français" lang="fr">FR</span><span aria-hidden="true">·</span><a aria-label="English" href="/en/" hreflang="en" lang="en">EN</a></div><label class="theme-control" for="site-theme">
+<svg aria-hidden="true" class="theme-icon" fill="none" height="18" viewbox="0 0 20 20" width="18"><circle cx="10" cy="10" r="6.75" stroke="currentColor" stroke-width="1.3"></circle><path d="M10 3.25a6.75 6.75 0 0 1 0 13.5Z" fill="currentColor"></path></svg>
+<span class="sr-only">Thème du site</span>
+<span aria-hidden="true" class="mobile-mode-label"></span><select aria-label="Thème du site" id="site-theme"><option value="system">MODE AUTO</option><option value="light">CLAIR</option><option value="dark">FONCÉ</option></select>
+</label>
+<button aria-controls="navigation" aria-expanded="false" class="menu-toggle button button-soft">Menu</button>
+</header>
 <main id="main-content" tabindex="-1">
 <header class="home-hero hero-proto hero-proto--bande syn-static-hero">
-  <div class="hero-wave"><div class="water-stage"><canvas data-water="hero" aria-hidden="true"></canvas></div>
-        <button class="ripple-trigger" id="ripple-trigger" aria-label="Créer une onde sur la surface"><span class="ripple-icon" aria-hidden="true"></span><span>Faire une onde</span></button></div>
-  <div class="proto-composition">
-    <div class="proto-heading"><h1><span class="hero-title-slot"><span class="hero-title-part">LA DA</span></span> <span class="hero-title-slot"><span class="hero-title-part">DE L’IA</span></span></h1>
-      <div class="landing-role"><span>Films publicitaires</span> <span>·</span> <span>Brand content</span> <span>·</span> <span>Fiction</span></div>
-      <div class="proto-bande-slogan">
-        <div class="landing-tagline"><span class="landing-tagline-line">Les moyens de <span class="editorial-accent">production</span> évoluent.</span> <span class="landing-tagline-line">La direction reste <span class="editorial-accent landing-tagline-emphasis">artistique</span>.</span></div>
-      </div>
-    </div>
-    <div class="proto-art">
-        <div class="hero-visual">
-        <a class="reel-preview" href="#reel" aria-label="Voir le reel">
-          <div class="reel-preview-image"><img src="assets/1223586438.jpg" alt="Une voiture bondit au-dessus de la ville dans le reel Synaptik." width="960" height="351" fetchpriority="high"><span class="round-play" aria-hidden="true"></span></div>
-          <div><span class="reel-preview-title">Synaptik Reel</span><span class="meta">Showreel · 60 secondes</span></div>
-        </a>
-      </div>
-</div><div class="landing-actions">          <a href="#reel" class="landing-btn landing-btn-primary" aria-label="Voir le reel"><span class="landing-play">▶</span><span>Voir le reel</span><span>→</span></a>          <a href="#contact" class="landing-btn landing-btn-secondary"><span>Parler d’un projet</span><span>→</span></a>          <a href="#tarifs" class="landing-btn landing-btn-secondary"><span>Voir les tarifs</span><span>→</span></a>        </div>
-  </div>
-
-  </header>
-<section id="reel" aria-label="Reel principal Synaptik"><div class="snum">02</div><div class="shdr"><span class="stag">Reel</span><div class="sl"></div><span class="sidx">SECTION_02</span></div><div class="reel-intro"><span class="reel-kicker">Reel principal</span><span class="reel-note">Réalisation · Direction artistique · IA générative</span></div><div id="reel-feed"><div class="vitem" data-film="1223586438"><div class="vitem-num">01</div><div class="vitem-meta"><span class="vitem-idx">FILE_01.MP4</span><h2><a class="vitem-title" href="/films/synaptik-reel/">Synaptik Reel</a></h2><span class="vitem-tag">VIMEO</span></div><div class="video-frame"><span class="video-ruler video-ruler--top" aria-hidden="true"></span><span class="video-ruler video-ruler--right" aria-hidden="true"></span><span class="video-ruler video-ruler--bottom" aria-hidden="true"></span><span class="video-ruler video-ruler--left" aria-hidden="true"></span><div class="vwrap" data-id="1223586438"><picture><img class="vposter" src="/assets/posters/reel-2236231834.jpg" alt="Affiche du showreel Synaptik" width="960" height="540" loading="eager" decoding="async" fetchpriority="high"></picture><a class="voverlay" href="https://vimeo.com/1223586438" aria-label="Lire Synaptik Reel" data-play="1223586438"><div class="vscan"></div><div class="pring"><svg width="24" height="24" viewbox="0 0 24 24" fill="none"><path d="M7 4l14 8-14 8V4z" fill="white"></path></svg></div><span class="watch-cue">Voir le film · avec le son →</span></a></div></div><div class="vitem-desc syn-film-description"><div class="vitem-desc-text"><strong class="syn-film-category">Showreel</strong><span class="syn-film-summary">60 secondes de <strong>Synaptik</strong> avec des images, des histoires et des idées.</span></div></div></div></div><a class="mid-cta wave-cta" id="projet-a-realiser" href="#contact"><span class="cta-water" hidden aria-hidden="true"><canvas data-water="projet"></canvas></span><span class="mid-cta-copy">Un projet à réaliser ?</span><span class="mid-cta-link">Parlons-en →</span></a></section>
-<section id="creations" class="paper-section" aria-label="Créations">
-  <div class="creation-layout"><div class="creation-copy"><div class="snum">01</div>
-  <div class="shdr"><span class="stag">Créations</span><div class="sl"></div><span class="sidx">SECTION_01</span></div>
-  <p class="portfolio-studio-description">Studio de réalisation et de production vidéo en IA générative à Paris.</p>
-  <h2 class="vtitle">Des <span class="editorial-accent">films</span>, pas des démos.</h2>
-  <div class="abody portfolio-intro"><p>Publicité, fiction, brand content ou expérimentation : chaque projet part d’une intention de mise en scène.</p><p><strong>L’<span class="editorial-accent">IA</span> est au service du film, pas l’inverse.</strong></p></div>
+<div class="hero-wave"><div class="water-stage"><canvas aria-hidden="true" data-water="hero"></canvas></div>
+<button aria-label="Créer une onde sur la surface" class="ripple-trigger" id="ripple-trigger"><span aria-hidden="true" class="ripple-icon"></span><span>Faire une onde</span></button></div>
+<div class="proto-composition">
+<div class="proto-heading"><h1><span class="hero-title-slot"><span class="hero-title-part">LA DA</span></span> <span class="hero-title-slot"><span class="hero-title-part">DE L’IA</span></span></h1>
+<div class="landing-role"><span>Films publicitaires</span> <span>·</span> <span>Brand content</span> <span>·</span> <span>Fiction</span></div>
+<div class="proto-bande-slogan">
+<div class="landing-tagline"><span class="landing-tagline-line">Les moyens de <span class="editorial-accent">production</span> évoluent.</span> <span class="landing-tagline-line">La direction reste <span class="editorial-accent landing-tagline-emphasis">artistique</span>.</span></div>
+</div>
+</div>
+<div class="proto-art">
+<div class="hero-visual">
+<a aria-label="Voir le reel" class="reel-preview" href="#reel">
+<div class="reel-preview-image"><img alt="Une voiture bondit au-dessus de la ville dans le reel Synaptik." fetchpriority="high" height="351" src="assets/1223586438.jpg" width="960"/><span aria-hidden="true" class="round-play"></span></div>
+<div><span class="reel-preview-title">Synaptik Reel</span><span class="meta">Showreel · 60 secondes</span></div>
+</a>
+</div>
+</div><div class="landing-actions"> <a aria-label="Voir le reel" class="landing-btn landing-btn-primary" href="#reel"><span class="landing-play">▶</span><span>Voir le reel</span><span>→</span></a> <a class="landing-btn landing-btn-secondary" href="#contact"><span>Parler d’un projet</span><span>→</span></a> <a class="landing-btn landing-btn-secondary" href="#tarifs"><span>Voir les tarifs</span><span>→</span></a> </div>
+</div>
+</header>
+<section aria-label="Reel principal Synaptik" id="reel"><div class="snum">02</div><div class="shdr"><span class="stag">Reel</span><div class="sl"></div><span class="sidx">SECTION_02</span></div><div class="reel-intro"><span class="reel-kicker">Reel principal</span><span class="reel-note">Réalisation · Direction artistique · IA générative</span></div><div id="reel-feed"><div class="vitem" data-film="1223586438"><div class="vitem-num">01</div><div class="vitem-meta"><span class="vitem-idx">FILE_01.MP4</span><h2><a class="vitem-title" href="/films/synaptik-reel/">Synaptik Reel</a></h2><span class="vitem-tag">VIMEO</span></div><div class="video-frame"><span aria-hidden="true" class="video-ruler video-ruler--top"></span><span aria-hidden="true" class="video-ruler video-ruler--right"></span><span aria-hidden="true" class="video-ruler video-ruler--bottom"></span><span aria-hidden="true" class="video-ruler video-ruler--left"></span><div class="vwrap" data-id="1223586438"><picture><img alt="Affiche du showreel Synaptik" class="vposter" decoding="async" fetchpriority="high" height="540" loading="eager" src="/assets/posters/reel-2236231834.jpg" width="960"/></picture><a aria-label="Lire Synaptik Reel" class="voverlay" data-play="1223586438" href="https://vimeo.com/1223586438"><div class="vscan"></div><div class="pring"><svg fill="none" height="24" viewbox="0 0 24 24" width="24"><path d="M7 4l14 8-14 8V4z" fill="white"></path></svg></div><span class="watch-cue">Voir le film · avec le son →</span></a></div></div><div class="vitem-desc syn-film-description"><div class="vitem-desc-text"><strong class="syn-film-category">Showreel</strong><span class="syn-film-summary">60 secondes de <strong>Synaptik</strong> avec des images, des histoires et des idées.</span></div></div></div></div><a class="mid-cta wave-cta" href="#contact" id="projet-a-realiser"><span aria-hidden="true" class="cta-water" hidden=""><canvas data-water="projet"></canvas></span><span class="mid-cta-copy">Un projet à réaliser ?</span><span class="mid-cta-link">Parlons-en →</span></a></section>
+<section aria-label="Créations" class="paper-section" id="creations">
+<div class="creation-layout"><div class="creation-copy"><div class="snum">01</div>
+<div class="shdr"><span class="stag">Créations</span><div class="sl"></div><span class="sidx">SECTION_01</span></div>
+<p class="portfolio-studio-description">Studio de réalisation et de production vidéo en IA générative à Paris.</p>
+<h2 class="vtitle">Des <span class="editorial-accent">films</span>, pas des démos.</h2>
+<div class="abody portfolio-intro"><p>Publicité, fiction, brand content ou expérimentation : chaque projet part d’une intention de mise en scène.</p><p><strong>L’<span class="editorial-accent">IA</span> est au service du film, pas l’inverse.</strong></p></div>
 </div><div class="creation-art">
-      <div class="landing-visual vitruve-visual" aria-label="Schéma filaire de l’Homme de Vitruve">
-        <picture>
-          <img src="/assets/hud/vitruve-1440.webp" alt="Homme de Vitruve en filaire cyan, entouré de vues techniques et d’un X-wing" width="3840" height="2160" decoding="async" draggable="false" srcset="/assets/hud/vitruve-768.webp 768w, /assets/hud/vitruve-1440.webp 1440w" sizes="(max-width: 820px) 94vw, 600px" loading="lazy">
-        </picture>
-        <canvas id="vitruve-effects" hidden aria-hidden="true"></canvas>
-        </div>
-    </div>
-    </div></section>
-<section id="dernier-film" class="paper-section" aria-labelledby="dernier-film-title">
-  <h2 id="dernier-film-title" class="final-section-title">Notre dernier film</h2>
-  <article class="vitem" aria-labelledby="clip-2zinc-title">
-    <div class="vitem-meta">
-      <h3 id="clip-2zinc-title" class="vitem-title">2Zinc</h3>
-    </div>
-    <div class="video-frame">
-      <span class="video-ruler video-ruler--top" aria-hidden="true"></span>
-      <span class="video-ruler video-ruler--right" aria-hidden="true"></span>
-      <span class="video-ruler video-ruler--bottom" aria-hidden="true"></span>
-      <span class="video-ruler video-ruler--left" aria-hidden="true"></span>
-      <div class="vwrap">
-        <img class="vposter" src="/assets/posters/1252666312.jpg" alt="Une silhouette encapuchonnée se tient seule devant un immeuble aux façades incurvées." width="960" height="540" loading="lazy" decoding="async">
-        <a class="voverlay" href="https://vimeo.com/1252666312" aria-label="Voir le clip de 2Zinc" data-play="1252666312">
-          <div class="vscan"></div>
-          <div class="pring" aria-hidden="true"><svg width="24" height="24" viewbox="0 0 24 24" fill="none"><path d="M7 4l14 8-14 8V4z" fill="white"></path></svg></div>
-          <span class="watch-cue">Voir le film · avec le son →</span>
-        </a>
-      </div>
-    </div>
-    <div class="vitem-desc syn-film-description">
-      <div class="vitem-desc-text"><strong class="syn-film-category">IA générative</strong><span class="syn-film-summary">Clip de rap pour le groupe 2zinc</span></div>
-      <a class="mobile-project-link vitem-ext syn-film-more menu-link" href="/films/2zinc/">Découvrir le projet <span class="diagonal-link-arrow" aria-hidden="true">↗</span></a>
-      
-    </div>
-  </article>
+<div aria-label="Schéma filaire de l’Homme de Vitruve" class="landing-visual vitruve-visual">
+<picture>
+<img alt="Homme de Vitruve en filaire cyan, entouré de vues techniques et d’un X-wing" decoding="async" draggable="false" height="2160" loading="lazy" sizes="(max-width: 820px) 94vw, 600px" src="/assets/hud/vitruve-1440.webp" srcset="/assets/hud/vitruve-768.webp 768w, /assets/hud/vitruve-1440.webp 1440w" width="3840"/>
+</picture>
+<canvas aria-hidden="true" hidden="" id="vitruve-effects"></canvas>
+</div>
+</div>
+</div></section>
+<section aria-labelledby="dernier-film-title" class="paper-section" id="dernier-film">
+<h2 class="final-section-title" id="dernier-film-title">Notre dernier film</h2>
+<article aria-labelledby="clip-2zinc-title" class="vitem">
+<div class="vitem-meta">
+<h3 class="vitem-title" id="clip-2zinc-title">2Zinc</h3>
+</div>
+<div class="video-frame">
+<span aria-hidden="true" class="video-ruler video-ruler--top"></span>
+<span aria-hidden="true" class="video-ruler video-ruler--right"></span>
+<span aria-hidden="true" class="video-ruler video-ruler--bottom"></span>
+<span aria-hidden="true" class="video-ruler video-ruler--left"></span>
+<div class="vwrap">
+<img alt="Une silhouette encapuchonnée se tient seule devant un immeuble aux façades incurvées." class="vposter" decoding="async" height="540" loading="lazy" src="/assets/posters/1252666312.jpg" width="960"/>
+<a aria-label="Voir le clip de 2Zinc" class="voverlay" data-play="1252666312" href="https://vimeo.com/1252666312">
+<div class="vscan"></div>
+<div aria-hidden="true" class="pring"><svg fill="none" height="24" viewbox="0 0 24 24" width="24"><path d="M7 4l14 8-14 8V4z" fill="white"></path></svg></div>
+<span class="watch-cue">Voir le film · avec le son →</span>
+</a>
+</div>
+</div>
+<div class="vitem-desc syn-film-description">
+<div class="vitem-desc-text"><strong class="syn-film-category">IA générative</strong><span class="syn-film-summary">Clip de rap pour le groupe 2zinc</span></div>
+<a class="mobile-project-link vitem-ext syn-film-more menu-link" href="/films/2zinc/">Découvrir le projet <span aria-hidden="true" class="diagonal-link-arrow">↗</span></a>
+</div>
+</article>
 </section>
-<section id="videos" aria-labelledby="selected-films-title">
-  <h2 id="selected-films-title" class="final-section-title"><span>Sélection de films</span></h2>
-  <div class="film-toolbar"><div class="filters" role="group" aria-label="Filtrer les films"><button class="filter" type="button" aria-pressed="true" data-filter="all">Tous</button><a class="filter" href="/films/?categorie=publicite">Publicité</a><a class="filter" href="/films/?categorie=fiction">Fiction</a><a class="filter" href="/films/?categorie=clips">Clips</a><button class="filter" type="button" aria-pressed="false" data-filter="tv">TV</button></div><span class="film-count meta" aria-live="polite"></span></div><ol class="film-index" aria-label="Accès direct aux six films">
-    <li><a href="#film-duel"><span class="film-index-number" aria-hidden="true">01</span><span>Duel</span></a></li>
-    <li><a href="#film-tag-heuer-ai"><span class="film-index-number" aria-hidden="true">02</span><span>TAG Heuer AI</span></a></li>
-    <li><a href="#film-jil"><span class="film-index-number" aria-hidden="true">03</span><span>JIL</span></a></li>
-    <li><a href="#film-truc-de-fou-rover"><span class="film-index-number" aria-hidden="true">04</span><span>Truc de Fou — Rover</span></a></li>
-    <li><a href="#film-fuck-ia"><span class="film-index-number" aria-hidden="true">05</span><span>Fuck IA</span></a></li>
-    <li><a href="#film-le-proces-de-saturnin"><span class="film-index-number" aria-hidden="true">06</span><span>Le procès de Saturnin</span></a></li>
-  </ol>
-  <div id="vfeed">
-<div id="film-duel" class="vitem" tabindex="-1" data-film="1232085603" data-category="fiction"><div class="vitem-meta"><span class="vitem-num" aria-hidden="true">01</span><a class="vitem-title" href="/films/duel/" aria-label="Voir la fiche Duel">Duel</a><span class="vitem-tag">VIMEO</span></div><div class="video-frame"><span class="video-ruler video-ruler--top" aria-hidden="true"></span><span class="video-ruler video-ruler--right" aria-hidden="true"></span><span class="video-ruler video-ruler--bottom" aria-hidden="true"></span><span class="video-ruler video-ruler--left" aria-hidden="true"></span><div class="vwrap" data-id="1232085603"><img class="vposter" src="/assets/posters/1232085603.jpg" alt="Très gros plan sur un œil sous un sourcil froncé, en lumière rasante." width="960" height="540" loading="lazy" decoding="async" fetchpriority="low"><a class="voverlay" href="https://vimeo.com/1232085603" aria-label="Lire Duel" data-play="1232085603"><div class="vscan"></div><div class="pring"><svg width="24" height="24" viewbox="0 0 24 24" fill="none"><path d="M7 4l14 8-14 8V4z" fill="white"></path></svg></div><span class="watch-cue">Voir le film · avec le son →</span></a></div></div><div class="vitem-desc syn-film-description"><div class="vitem-desc-text"><strong class="syn-film-category">Fiction · IA générative</strong><span class="syn-film-summary">Un face-à-face dans un décor de western, où les regards, la tension et les mouvements du combat construisent la scène.</span></div><a class="vitem-ext syn-film-more menu-link" href="/films/duel/">Découvrir le projet <span class="diagonal-link-arrow" aria-hidden="true">↗</span></a></div></div>
-<div id="film-tag-heuer-ai" class="vitem" tabindex="-1" data-film="1159611153" data-category="publicite"><div class="vitem-meta"><span class="vitem-num" aria-hidden="true">02</span><a class="vitem-title" href="/films/tag-heuer-ai/" aria-label="Voir la fiche TAG Heuer AI">TAG Heuer AI</a><span class="vitem-tag">VIMEO</span></div><div class="video-frame"><span class="video-ruler video-ruler--top" aria-hidden="true"></span><span class="video-ruler video-ruler--right" aria-hidden="true"></span><span class="video-ruler video-ruler--bottom" aria-hidden="true"></span><span class="video-ruler video-ruler--left" aria-hidden="true"></span><div class="vwrap" data-id="1159611153"><img class="vposter" src="/assets/posters/1159611153.jpg" alt="Un chronographe Heuer à cadran clair et bracelet en cuir noir, éclairé par un rai de lumière." width="960" height="540" loading="lazy" decoding="async" fetchpriority="low"><a class="voverlay" href="https://vimeo.com/1159611153" aria-label="Lire TAG Heuer AI" data-play="1159611153"><div class="vscan"></div><div class="pring"><svg width="24" height="24" viewbox="0 0 24 24" fill="none"><path d="M7 4l14 8-14 8V4z" fill="white"></path></svg></div><span class="watch-cue">Voir le film · avec le son →</span></a></div></div><div class="vitem-desc syn-film-description"><div class="vitem-desc-text"><strong class="syn-film-category">Spec film · Publicité · IA générative</strong><span class="syn-film-summary">Un film publicitaire indépendant autour de l’horlogerie, qui met en valeur la montre, ses matières et sa lumière.</span></div><a class="vitem-ext syn-film-more menu-link" href="/films/tag-heuer-ai/">Découvrir le projet <span class="diagonal-link-arrow" aria-hidden="true">↗</span></a></div></div>
-<div id="film-jil" class="vitem" tabindex="-1" data-film="1208485503" data-category="fiction"><div class="vitem-meta"><span class="vitem-num" aria-hidden="true">03</span><a class="vitem-title" href="/films/jil/" aria-label="Voir la fiche JIL">JIL</a><span class="vitem-tag">VIMEO</span></div><div class="video-frame"><span class="video-ruler video-ruler--top" aria-hidden="true"></span><span class="video-ruler video-ruler--right" aria-hidden="true"></span><span class="video-ruler video-ruler--bottom" aria-hidden="true"></span><span class="video-ruler video-ruler--left" aria-hidden="true"></span><div class="vwrap" data-id="1208485503"><img class="vposter" src="/assets/posters/1208485503.jpg" alt="Une voiture noire saute d’un toit au-dessus de la ville, poursuivie par des voitures de police." width="960" height="540" loading="lazy" decoding="async" fetchpriority="low"><a class="voverlay" href="https://vimeo.com/1208485503" aria-label="Lire JIL" data-play="1208485503"><div class="vscan"></div><div class="pring"><svg width="24" height="24" viewbox="0 0 24 24" fill="none"><path d="M7 4l14 8-14 8V4z" fill="white"></path></svg></div><span class="watch-cue">Voir le film · avec le son →</span></a></div></div><div class="vitem-desc syn-film-description"><div class="vitem-desc-text"><strong class="syn-film-category">Fiction · IA générative</strong><span class="syn-film-summary">Une séquence d’action urbaine, avec une voiture propulsée au-dessus de la ville. Un travail sur le mouvement, l’espace et le cadrage.</span></div><a class="vitem-ext syn-film-more menu-link" href="/films/jil/">Découvrir le projet <span class="diagonal-link-arrow" aria-hidden="true">↗</span></a></div></div>
-<div id="film-truc-de-fou-rover" class="vitem" tabindex="-1" data-film="1195592669" data-category="publicite"><div class="vitem-meta"><span class="vitem-num" aria-hidden="true">04</span><a class="vitem-title" href="/films/truc-de-fou/" aria-label="Voir la fiche Truc de Fou — Rover">Truc de Fou — Rover</a><span class="vitem-tag">VIMEO</span></div><div class="video-frame"><span class="video-ruler video-ruler--top" aria-hidden="true"></span><span class="video-ruler video-ruler--right" aria-hidden="true"></span><span class="video-ruler video-ruler--bottom" aria-hidden="true"></span><span class="video-ruler video-ruler--left" aria-hidden="true"></span><div class="vwrap" data-id="1195592669"><img class="vposter" src="/assets/posters/1195592669.jpg" alt="Un rover soulève deux traînées de poussière sur la Lune, avec la Terre à l’horizon." width="960" height="540" loading="lazy" decoding="async" fetchpriority="low"><a class="voverlay" href="https://vimeo.com/1195592669" aria-label="Lire Truc de Fou — Rover" data-play="1195592669"><div class="vscan"></div><div class="pring"><svg width="24" height="24" viewbox="0 0 24 24" fill="none"><path d="M7 4l14 8-14 8V4z" fill="white"></path></svg></div><span class="watch-cue">Voir le film · avec le son →</span></a></div></div><div class="vitem-desc syn-film-description"><div class="vitem-desc-text"><strong class="syn-film-category">Film publicitaire · Boisson · IA générative</strong><span class="syn-film-summary">Une boisson transposée dans un univers lunaire : un rover, un astronaute et une canette au cœur de la mise en scène.</span></div><a class="vitem-ext syn-film-more menu-link" href="/films/truc-de-fou/">Découvrir le projet <span class="diagonal-link-arrow" aria-hidden="true">↗</span></a></div></div>
-<div id="film-fuck-ia" class="vitem" tabindex="-1" data-film="1184018270" data-category="clips"><div class="vitem-meta"><span class="vitem-num" aria-hidden="true">05</span><a class="vitem-title" href="/films/fuck-ia/" aria-label="Voir la fiche Fuck IA">Fuck IA</a><span class="vitem-tag">VIMEO</span></div><div class="video-frame"><span class="video-ruler video-ruler--top" aria-hidden="true"></span><span class="video-ruler video-ruler--right" aria-hidden="true"></span><span class="video-ruler video-ruler--bottom" aria-hidden="true"></span><span class="video-ruler video-ruler--left" aria-hidden="true"></span><div class="vwrap" data-id="1184018270"><img class="vposter" src="/assets/posters/1184018270.jpg" alt="Un chanteur en smoking chante les yeux fermés devant un micro, dans une salle sombre." width="960" height="540" loading="lazy" decoding="async" fetchpriority="low"><a class="voverlay" href="https://vimeo.com/1184018270" aria-label="Lire Fuck IA" data-play="1184018270"><div class="vscan"></div><div class="pring"><svg width="24" height="24" viewbox="0 0 24 24" fill="none"><path d="M7 4l14 8-14 8V4z" fill="white"></path></svg></div><span class="watch-cue">Voir le film · avec le son →</span></a></div></div><div class="vitem-desc syn-film-description"><div class="vitem-desc-text"><strong class="syn-film-category">Clip · Création personnelle</strong><span class="syn-film-summary">Un film musical qui interroge, avec ironie, le rapport entre intelligence artificielle, authenticité et émotion humaine.</span></div><a class="vitem-ext syn-film-more menu-link" href="/films/fuck-ia/">Découvrir le projet <span class="diagonal-link-arrow" aria-hidden="true">↗</span></a></div></div>
-<div id="film-le-proces-de-saturnin" class="vitem" tabindex="-1" data-film="1244693830" data-category="tv"><div class="vitem-meta"><span class="vitem-num" aria-hidden="true">06</span><a class="vitem-title" href="/films/saturnin-groland/" aria-label="Voir la fiche Le procès de Saturnin">Le procès de Saturnin</a><span class="vitem-tag">VIMEO</span></div><div class="video-frame"><span class="video-ruler video-ruler--top" aria-hidden="true"></span><span class="video-ruler video-ruler--right" aria-hidden="true"></span><span class="video-ruler video-ruler--bottom" aria-hidden="true"></span><span class="video-ruler video-ruler--left" aria-hidden="true"></span><div class="vwrap" data-id="1244693830"><img class="vposter" src="/assets/posters/1244693830.jpg" alt="Un caneton jaune se tient debout sur un lit, à côté d’une lampe rouge." width="960" height="540" loading="lazy" decoding="async" fetchpriority="low"><a class="voverlay" href="https://vimeo.com/1244693830" aria-label="Lire Le procès de Saturnin" data-play="1244693830"><div class="vscan"></div><div class="pring"><svg width="24" height="24" viewbox="0 0 24 24" fill="none"><path d="M7 4l14 8-14 8V4z" fill="white"></path></svg></div><span class="watch-cue">Voir le film · avec le son →</span></a></div></div><div class="vitem-desc syn-film-description"><div class="vitem-desc-text"><strong class="syn-film-category">Sketch · Groland · Canal+ · Full IA</strong><span class="syn-film-summary">Un sketch d’environ trois minutes entièrement réalisé en IA générative pour Groland, autour d’un procès et de ses personnages.</span></div><a class="vitem-ext syn-film-more menu-link" href="/films/saturnin-groland/">Découvrir le projet <span class="diagonal-link-arrow" aria-hidden="true">↗</span></a></div></div>
-  </div>
-  <a id="voir-tous-les-films" class="final-section-link wave-cta" href="/films/"><span class="cta-water" hidden aria-hidden="true"><canvas data-water="films"></canvas></span><span>Voir tous les films</span> <span aria-hidden="true">→</span></a>
+<section aria-labelledby="selected-films-title" id="videos">
+<h2 class="final-section-title" id="selected-films-title"><span>Sélection de films</span></h2>
+<div class="film-toolbar"><div aria-label="Filtrer les films" class="filters" role="group"><button aria-pressed="true" class="filter" data-filter="all" type="button">Tous</button><a class="filter" href="/films/?categorie=publicite">Publicité</a><a class="filter" href="/films/?categorie=fiction">Fiction</a><a class="filter" href="/films/?categorie=clips">Clips</a><button aria-pressed="false" class="filter" data-filter="tv" type="button">TV</button></div><span aria-live="polite" class="film-count meta"></span></div><ol aria-label="Accès direct aux six films" class="film-index">
+<li><a href="#film-duel"><span aria-hidden="true" class="film-index-number">01</span><span>Duel</span></a></li>
+<li><a href="#film-tag-heuer-ai"><span aria-hidden="true" class="film-index-number">02</span><span>TAG Heuer AI</span></a></li>
+<li><a href="#film-jil"><span aria-hidden="true" class="film-index-number">03</span><span>JIL</span></a></li>
+<li><a href="#film-truc-de-fou-rover"><span aria-hidden="true" class="film-index-number">04</span><span>Truc de Fou — Rover</span></a></li>
+<li><a href="#film-fuck-ia"><span aria-hidden="true" class="film-index-number">05</span><span>Fuck IA</span></a></li>
+<li><a href="#film-le-proces-de-saturnin"><span aria-hidden="true" class="film-index-number">06</span><span>Le procès de Saturnin</span></a></li>
+</ol>
+<div id="vfeed">
+<div class="vitem" data-category="fiction" data-film="1232085603" id="film-duel" tabindex="-1"><div class="vitem-meta"><span aria-hidden="true" class="vitem-num">01</span><a aria-label="Voir la fiche Duel" class="vitem-title" href="/films/duel/">Duel</a><span class="vitem-tag">VIMEO</span></div><div class="video-frame"><span aria-hidden="true" class="video-ruler video-ruler--top"></span><span aria-hidden="true" class="video-ruler video-ruler--right"></span><span aria-hidden="true" class="video-ruler video-ruler--bottom"></span><span aria-hidden="true" class="video-ruler video-ruler--left"></span><div class="vwrap" data-id="1232085603"><img alt="Très gros plan sur un œil sous un sourcil froncé, en lumière rasante." class="vposter" decoding="async" fetchpriority="low" height="540" loading="lazy" src="/assets/posters/1232085603.jpg" width="960"/><a aria-label="Lire Duel" class="voverlay" data-play="1232085603" href="https://vimeo.com/1232085603"><div class="vscan"></div><div class="pring"><svg fill="none" height="24" viewbox="0 0 24 24" width="24"><path d="M7 4l14 8-14 8V4z" fill="white"></path></svg></div><span class="watch-cue">Voir le film · avec le son →</span></a></div></div><div class="vitem-desc syn-film-description"><div class="vitem-desc-text"><strong class="syn-film-category">Fiction · IA générative</strong><span class="syn-film-summary">Un face-à-face dans un décor de western, où les regards, la tension et les mouvements du combat construisent la scène.</span></div><a class="vitem-ext syn-film-more menu-link" href="/films/duel/">Découvrir le projet <span aria-hidden="true" class="diagonal-link-arrow">↗</span></a></div></div>
+<div class="vitem" data-category="publicite" data-film="1159611153" id="film-tag-heuer-ai" tabindex="-1"><div class="vitem-meta"><span aria-hidden="true" class="vitem-num">02</span><a aria-label="Voir la fiche TAG Heuer AI" class="vitem-title" href="/films/tag-heuer-ai/">TAG Heuer AI</a><span class="vitem-tag">VIMEO</span></div><div class="video-frame"><span aria-hidden="true" class="video-ruler video-ruler--top"></span><span aria-hidden="true" class="video-ruler video-ruler--right"></span><span aria-hidden="true" class="video-ruler video-ruler--bottom"></span><span aria-hidden="true" class="video-ruler video-ruler--left"></span><div class="vwrap" data-id="1159611153"><img alt="Un chronographe Heuer à cadran clair et bracelet en cuir noir, éclairé par un rai de lumière." class="vposter" decoding="async" fetchpriority="low" height="540" loading="lazy" src="/assets/posters/1159611153.jpg" width="960"/><a aria-label="Lire TAG Heuer AI" class="voverlay" data-play="1159611153" href="https://vimeo.com/1159611153"><div class="vscan"></div><div class="pring"><svg fill="none" height="24" viewbox="0 0 24 24" width="24"><path d="M7 4l14 8-14 8V4z" fill="white"></path></svg></div><span class="watch-cue">Voir le film · avec le son →</span></a></div></div><div class="vitem-desc syn-film-description"><div class="vitem-desc-text"><strong class="syn-film-category">Spec film · Publicité · IA générative</strong><span class="syn-film-summary">Un film publicitaire indépendant autour de l’horlogerie, qui met en valeur la montre, ses matières et sa lumière.</span></div><a class="vitem-ext syn-film-more menu-link" href="/films/tag-heuer-ai/">Découvrir le projet <span aria-hidden="true" class="diagonal-link-arrow">↗</span></a></div></div>
+<div class="vitem" data-category="fiction" data-film="1208485503" id="film-jil" tabindex="-1"><div class="vitem-meta"><span aria-hidden="true" class="vitem-num">03</span><a aria-label="Voir la fiche JIL" class="vitem-title" href="/films/jil/">JIL</a><span class="vitem-tag">VIMEO</span></div><div class="video-frame"><span aria-hidden="true" class="video-ruler video-ruler--top"></span><span aria-hidden="true" class="video-ruler video-ruler--right"></span><span aria-hidden="true" class="video-ruler video-ruler--bottom"></span><span aria-hidden="true" class="video-ruler video-ruler--left"></span><div class="vwrap" data-id="1208485503"><img alt="Une voiture noire saute d’un toit au-dessus de la ville, poursuivie par des voitures de police." class="vposter" decoding="async" fetchpriority="low" height="540" loading="lazy" src="/assets/posters/1208485503.jpg" width="960"/><a aria-label="Lire JIL" class="voverlay" data-play="1208485503" href="https://vimeo.com/1208485503"><div class="vscan"></div><div class="pring"><svg fill="none" height="24" viewbox="0 0 24 24" width="24"><path d="M7 4l14 8-14 8V4z" fill="white"></path></svg></div><span class="watch-cue">Voir le film · avec le son →</span></a></div></div><div class="vitem-desc syn-film-description"><div class="vitem-desc-text"><strong class="syn-film-category">Fiction · IA générative</strong><span class="syn-film-summary">Une séquence d’action urbaine, avec une voiture propulsée au-dessus de la ville. Un travail sur le mouvement, l’espace et le cadrage.</span></div><a class="vitem-ext syn-film-more menu-link" href="/films/jil/">Découvrir le projet <span aria-hidden="true" class="diagonal-link-arrow">↗</span></a></div></div>
+<div class="vitem" data-category="publicite" data-film="1195592669" id="film-truc-de-fou-rover" tabindex="-1"><div class="vitem-meta"><span aria-hidden="true" class="vitem-num">04</span><a aria-label="Voir la fiche Truc de Fou — Rover" class="vitem-title" href="/films/truc-de-fou/">Truc de Fou — Rover</a><span class="vitem-tag">VIMEO</span></div><div class="video-frame"><span aria-hidden="true" class="video-ruler video-ruler--top"></span><span aria-hidden="true" class="video-ruler video-ruler--right"></span><span aria-hidden="true" class="video-ruler video-ruler--bottom"></span><span aria-hidden="true" class="video-ruler video-ruler--left"></span><div class="vwrap" data-id="1195592669"><img alt="Un rover soulève deux traînées de poussière sur la Lune, avec la Terre à l’horizon." class="vposter" decoding="async" fetchpriority="low" height="540" loading="lazy" src="/assets/posters/1195592669.jpg" width="960"/><a aria-label="Lire Truc de Fou — Rover" class="voverlay" data-play="1195592669" href="https://vimeo.com/1195592669"><div class="vscan"></div><div class="pring"><svg fill="none" height="24" viewbox="0 0 24 24" width="24"><path d="M7 4l14 8-14 8V4z" fill="white"></path></svg></div><span class="watch-cue">Voir le film · avec le son →</span></a></div></div><div class="vitem-desc syn-film-description"><div class="vitem-desc-text"><strong class="syn-film-category">Film publicitaire · Boisson · IA générative</strong><span class="syn-film-summary">Une boisson transposée dans un univers lunaire : un rover, un astronaute et une canette au cœur de la mise en scène.</span></div><a class="vitem-ext syn-film-more menu-link" href="/films/truc-de-fou/">Découvrir le projet <span aria-hidden="true" class="diagonal-link-arrow">↗</span></a></div></div>
+<div class="vitem" data-category="clips" data-film="1184018270" id="film-fuck-ia" tabindex="-1"><div class="vitem-meta"><span aria-hidden="true" class="vitem-num">05</span><a aria-label="Voir la fiche Fuck IA" class="vitem-title" href="/films/fuck-ia/">Fuck IA</a><span class="vitem-tag">VIMEO</span></div><div class="video-frame"><span aria-hidden="true" class="video-ruler video-ruler--top"></span><span aria-hidden="true" class="video-ruler video-ruler--right"></span><span aria-hidden="true" class="video-ruler video-ruler--bottom"></span><span aria-hidden="true" class="video-ruler video-ruler--left"></span><div class="vwrap" data-id="1184018270"><img alt="Un chanteur en smoking chante les yeux fermés devant un micro, dans une salle sombre." class="vposter" decoding="async" fetchpriority="low" height="540" loading="lazy" src="/assets/posters/1184018270.jpg" width="960"/><a aria-label="Lire Fuck IA" class="voverlay" data-play="1184018270" href="https://vimeo.com/1184018270"><div class="vscan"></div><div class="pring"><svg fill="none" height="24" viewbox="0 0 24 24" width="24"><path d="M7 4l14 8-14 8V4z" fill="white"></path></svg></div><span class="watch-cue">Voir le film · avec le son →</span></a></div></div><div class="vitem-desc syn-film-description"><div class="vitem-desc-text"><strong class="syn-film-category">Clip · Création personnelle</strong><span class="syn-film-summary">Un film musical qui interroge, avec ironie, le rapport entre intelligence artificielle, authenticité et émotion humaine.</span></div><a class="vitem-ext syn-film-more menu-link" href="/films/fuck-ia/">Découvrir le projet <span aria-hidden="true" class="diagonal-link-arrow">↗</span></a></div></div>
+<div class="vitem" data-category="tv" data-film="1244693830" id="film-le-proces-de-saturnin" tabindex="-1"><div class="vitem-meta"><span aria-hidden="true" class="vitem-num">06</span><a aria-label="Voir la fiche Le procès de Saturnin" class="vitem-title" href="/films/saturnin-groland/">Le procès de Saturnin</a><span class="vitem-tag">VIMEO</span></div><div class="video-frame"><span aria-hidden="true" class="video-ruler video-ruler--top"></span><span aria-hidden="true" class="video-ruler video-ruler--right"></span><span aria-hidden="true" class="video-ruler video-ruler--bottom"></span><span aria-hidden="true" class="video-ruler video-ruler--left"></span><div class="vwrap" data-id="1244693830"><img alt="Un caneton jaune se tient debout sur un lit, à côté d’une lampe rouge." class="vposter" decoding="async" fetchpriority="low" height="540" loading="lazy" src="/assets/posters/1244693830.jpg" width="960"/><a aria-label="Lire Le procès de Saturnin" class="voverlay" data-play="1244693830" href="https://vimeo.com/1244693830"><div class="vscan"></div><div class="pring"><svg fill="none" height="24" viewbox="0 0 24 24" width="24"><path d="M7 4l14 8-14 8V4z" fill="white"></path></svg></div><span class="watch-cue">Voir le film · avec le son →</span></a></div></div><div class="vitem-desc syn-film-description"><div class="vitem-desc-text"><strong class="syn-film-category">Sketch · Groland · Canal+ · Full IA</strong><span class="syn-film-summary">Un sketch d’environ trois minutes entièrement réalisé en IA générative pour Groland, autour d’un procès et de ses personnages.</span></div><a class="vitem-ext syn-film-more menu-link" href="/films/saturnin-groland/">Découvrir le projet <span aria-hidden="true" class="diagonal-link-arrow">↗</span></a></div></div>
+</div>
+<a class="final-section-link wave-cta" href="/films/" id="voir-tous-les-films"><span aria-hidden="true" class="cta-water" hidden=""><canvas data-water="films"></canvas></span><span>Voir tous les films</span> <span aria-hidden="true">→</span></a>
 </section>
-<section id="about" class="paper-section syn-motion-dark" aria-labelledby="studio-title">
+<section aria-labelledby="studio-title" class="paper-section syn-motion-dark" id="about">
 <div class="syn-motion-studio">
 <header class="studio-intro">
-  <h2 id="studio-title">Le Studio</h2>
-  <p>Synaptik est un studio de réalisation et de production en IA générative fondé par <a class="studio-founder" href="/jim-ben-soussan/">Jim Ben Soussan</a>, réalisateur depuis plus de 25 ans dans le cinéma, la fiction et la publicité. Son parcours en comédie à Canal+ et sur <em>Les Carnets de Monsieur Manatane</em>, <em>Soda</em> et <em>Groland</em> nourrit la réalisation de <strong>films humoristiques</strong>, du jeu des acteurs au rythme du montage. Synaptik développe aussi ses propres outils de conception en IA, dont <strong>Synaptik Studio</strong>.</p>
-  <a class="studio-intro-link wave-cta" href="/studio-ia-generative/"><span class="cta-water" hidden aria-hidden="true"><canvas data-water="studio"></canvas></span><span>Découvrir le Studio</span> <span aria-hidden="true">→</span></a>
+<h2 id="studio-title">Le Studio</h2>
+<p>Synaptik est un studio de réalisation et de production en IA générative fondé par <a class="studio-founder" href="/jim-ben-soussan/">Jim Ben Soussan</a>, réalisateur depuis plus de 25 ans dans le cinéma, la fiction et la publicité. Son parcours en comédie à Canal+ et sur <em>Les Carnets de Monsieur Manatane</em>, <em>Soda</em> et <em>Groland</em> nourrit la réalisation de <strong>films humoristiques</strong>, du jeu des acteurs au rythme du montage. Synaptik développe aussi ses propres outils de conception en IA, dont <strong>Synaptik Studio</strong>.</p>
+<a class="studio-intro-link wave-cta" href="/studio-ia-generative/"><span aria-hidden="true" class="cta-water" hidden=""><canvas data-water="studio"></canvas></span><span>Découvrir le Studio</span> <span aria-hidden="true">→</span></a>
 </header>
-  </div>
-<div id="studio-production" class="studio-production">
-  <div id="services" class="studio-offerings">
-    <h3 id="offerings-title">Ce qu’on <span>produit</span></h3>
-    <ul class="offerings-list" role="list">
-      <li class="offering-row">
-        <h4>Films publicitaires</h4>
-        <p>Films de marque, teasers et formats sociaux, de l’écriture à la réalisation.</p>
-      </li>
-      <li class="offering-row">
-        <h4>Fiction et formats originaux</h4>
-        <p>Des personnages, des univers et des récits pour des séries et des films courts.</p>
-      </li>
-      <li class="offering-row">
-        <h4>Production hybride</h4>
-        <p>Tournage, séquences générées et postproduction, selon les besoins du film.</p>
-      </li>
-    </ul>
-    <p class="studio-support">Synaptik peut aussi intervenir en renfort sur la direction artistique, le développement visuel ou la réalisation d’une séquence en IA générative.</p>
-  </div>
-  <p class="studio-offer-link"><a class="wave-cta" href="#tarifs"><span class="cta-water" hidden aria-hidden="true"><canvas data-water="tarifs"></canvas></span><span>Voir les tarifs</span> <span aria-hidden="true">↓</span></a></p>
-  <div class="workflow-process" data-workflow aria-labelledby="workflow-title" id="du-brief-a-la-livraison">
-    <h3 id="workflow-title">Du brief à la livraison</h3>
-    <div class="workflow-timeline">
-      <div class="workflow-track" aria-hidden="true" hidden>
-        <span class="workflow-track-base"></span>
-        <span class="workflow-track-fill"></span>
-        <span class="workflow-marker"></span>
-      </div>
-      <ol class="workflow-steps" role="list">
-        <li class="workflow-step" data-workflow-step>
-          <span class="workflow-node" aria-hidden="true">01</span>
-          <div class="workflow-copy">
-            <h4>Brief et intention</h4>
-            <p>On définit ensemble l’intention du film, son public, son format, son périmètre et son budget.</p>
-          </div>
-        </li>
-        <li class="workflow-step" data-workflow-step>
-          <span class="workflow-node" aria-hidden="true">02</span>
-          <div class="workflow-copy">
-            <h4>Concept et écriture</h4>
-            <p>On développe le concept, le scénario et le découpage du film.</p>
-          </div>
-        </li>
-        <li class="workflow-step" data-workflow-step>
-          <span class="workflow-node" aria-hidden="true">03</span>
-          <div class="workflow-copy">
-            <h4>Casting et bible visuelle</h4>
-            <p>On définit les personnages, les voix, les décors, les costumes et la lumière.</p>
-          </div>
-        </li>
-        <li class="workflow-step" data-workflow-step>
-          <span class="workflow-node" aria-hidden="true">04</span>
-          <div class="workflow-copy">
-            <h4>Prévisualisation et validation</h4>
-            <p>On valide le cadre, le ton et la mise en scène sur des images clés et des plans tests.</p>
-          </div>
-        </li>
-        <li class="workflow-step" data-workflow-step>
-          <span class="workflow-node" aria-hidden="true">05</span>
-          <div class="workflow-copy">
-            <h4>Production et direction</h4>
-            <p>On dirige le jeu, les mouvements et les raccords des plans générés ou tournés.</p>
-          </div>
-        </li>
-        <li class="workflow-step" data-workflow-step>
-          <span class="workflow-node" aria-hidden="true">06</span>
-          <div class="workflow-copy">
-            <h4>Montage et postproduction</h4>
-            <p>Montage, compositing, étalonnage et mixage donnent au film sa forme finale.</p>
-          </div>
-        </li>
-        <li class="workflow-step" data-workflow-step>
-          <span class="workflow-node" aria-hidden="true">07</span>
-          <div class="workflow-copy">
-            <h4>Master et livraison</h4>
-            <p>On livre le master et les déclinaisons convenues, prêts à diffuser.</p>
-          </div>
-        </li>
-      </ol>
-    </div>
-  </div>
-  <p class="studio-budget-note">Le budget se précise à partir du découpage, des moyens de production et des livrables.</p>
+</div>
+<div class="studio-production" id="studio-production">
+<div class="studio-offerings" id="services">
+<h3 id="offerings-title">Ce qu’on <span>produit</span></h3>
+<ul class="offerings-list" role="list">
+<li class="offering-row">
+<h4>Films publicitaires</h4>
+<p>Films de marque, teasers et formats sociaux, de l’écriture à la réalisation.</p>
+</li>
+<li class="offering-row">
+<h4>Fiction et formats originaux</h4>
+<p>Des personnages, des univers et des récits pour des séries et des films courts.</p>
+</li>
+<li class="offering-row">
+<h4>Production hybride</h4>
+<p>Tournage, séquences générées et postproduction, selon les besoins du film.</p>
+</li>
+</ul>
+<p class="studio-support">Synaptik peut aussi intervenir en renfort sur la direction artistique, le développement visuel ou la réalisation d’une séquence en IA générative.</p>
+</div>
+<p class="studio-offer-link"><a class="wave-cta" href="#tarifs"><span aria-hidden="true" class="cta-water" hidden=""><canvas data-water="tarifs"></canvas></span><span>Voir les tarifs</span> <span aria-hidden="true">↓</span></a></p>
+<div aria-labelledby="workflow-title" class="workflow-process" data-workflow="" id="du-brief-a-la-livraison">
+<h3 id="workflow-title">Du brief à la livraison</h3>
+<div class="workflow-timeline">
+<div aria-hidden="true" class="workflow-track" hidden="">
+<span class="workflow-track-base"></span>
+<span class="workflow-track-fill"></span>
+<span class="workflow-marker"></span>
+</div>
+<ol class="workflow-steps" role="list">
+<li class="workflow-step" data-workflow-step="">
+<span aria-hidden="true" class="workflow-node">01</span>
+<div class="workflow-copy">
+<h4>Brief et intention</h4>
+<p>On définit ensemble l’intention du film, son public, son format, son périmètre et son budget.</p>
+</div>
+</li>
+<li class="workflow-step" data-workflow-step="">
+<span aria-hidden="true" class="workflow-node">02</span>
+<div class="workflow-copy">
+<h4>Concept et écriture</h4>
+<p>On développe le concept, le scénario et le découpage du film.</p>
+</div>
+</li>
+<li class="workflow-step" data-workflow-step="">
+<span aria-hidden="true" class="workflow-node">03</span>
+<div class="workflow-copy">
+<h4>Casting et bible visuelle</h4>
+<p>On définit les personnages, les voix, les décors, les costumes et la lumière.</p>
+</div>
+</li>
+<li class="workflow-step" data-workflow-step="">
+<span aria-hidden="true" class="workflow-node">04</span>
+<div class="workflow-copy">
+<h4>Prévisualisation et validation</h4>
+<p>On valide le cadre, le ton et la mise en scène sur des images clés et des plans tests.</p>
+</div>
+</li>
+<li class="workflow-step" data-workflow-step="">
+<span aria-hidden="true" class="workflow-node">05</span>
+<div class="workflow-copy">
+<h4>Production et direction</h4>
+<p>On dirige le jeu, les mouvements et les raccords des plans générés ou tournés.</p>
+</div>
+</li>
+<li class="workflow-step" data-workflow-step="">
+<span aria-hidden="true" class="workflow-node">06</span>
+<div class="workflow-copy">
+<h4>Montage et postproduction</h4>
+<p>Montage, compositing, étalonnage et mixage donnent au film sa forme finale.</p>
+</div>
+</li>
+<li class="workflow-step" data-workflow-step="">
+<span aria-hidden="true" class="workflow-node">07</span>
+<div class="workflow-copy">
+<h4>Master et livraison</h4>
+<p>On livre le master et les déclinaisons convenues, prêts à diffuser.</p>
+</div>
+</li>
+</ol>
+</div>
+</div>
+<p class="studio-budget-note">Le budget se précise à partir du découpage, des moyens de production et des livrables.</p>
 </div>
 </section>
 <section aria-labelledby="approach-title" class="section approach-section shell" id="approche">
 <div class="section-topline"><p class="eyebrow">Notre approche</p><p class="meta">De l’écriture au master</p></div>
-<div class="section-intro"><h2 id="approach-title">Une Intention<br><span>Du premier au dernier plan</span></h2><p>Une direction artistique continue,<br>à chaque étape de fabrication.</p></div>
+<div class="section-intro"><h2 id="approach-title">Une Intention<br/><span>Du premier au dernier plan</span></h2><p>Une direction artistique continue,<br/>à chaque étape de fabrication.</p></div>
 <div class="approach-grid">
 <article class="soft-card concept-card">
 <div aria-hidden="true" class="relief-orbit"><i></i><i></i><i></i><b></b></div>
@@ -337,100 +380,97 @@
 </article>
 </div>
 <div class="hybrid-note"><p>Un film entièrement généré, une production hybride ou une séquence dans votre projet.</p><span>Synaptik prend en charge le film ou rejoint votre équipe.</span></div>
-</section><section id="tarifs" class="syn-pricing home-pricing-summary" aria-labelledby="sp-heading">
-  <div class="sp-container">
-    <h2 id="sp-heading" class="final-section-title">Tarifs</h2>
-    <div role="region" class="sp-projects" aria-label="Nos offres au projet">
-      <div class="sp-grid">
-        <article class="sp-card" aria-labelledby="sp-capsule-title">
-          <div class="sp-card-top"><span class="sp-mono">01 / FORMAT COURT</span><span class="sp-mark" aria-hidden="true">+</span></div>
-          <h3 id="sp-capsule-title">Capsule <br>produit</h3>
-          <p class="sp-card-description">Mettre votre produit en lumière, <br>dans un format essentiel.</p>
-          <div class="sp-price-block"><span class="sp-price-label">À partir de</span><div class="sp-price">2 500 <span>€</span><small>HT</small></div></div>
-          <div class="sp-specs"><span>10–15 secondes</span><span>2–3 plans simples</span></div>
-          <a class="sp-button sp-button-outline" href="/tarifs/capsule-produit/">Parlons de votre produit <span class="diagonal-link-arrow" aria-hidden="true">↗</span></a>
-        </article>
-
-        <article class="sp-card sp-card-featured" aria-labelledby="sp-publicite-title">
-          <div class="sp-featured-label sp-mono">CONCEPTION + RÉALISATION</div>
-          <div class="sp-card-top"><span class="sp-mono">02 / PUBLICITÉ</span><span class="sp-mark" aria-hidden="true">+</span></div>
-          <h3 id="sp-publicite-title">Film <br>publicitaire</h3>
-          <p class="sp-card-description">Une idée, une mise en scène. <br>Un film qui porte votre message.</p>
-          <div class="sp-price-block"><span class="sp-price-label">À partir de</span><div class="sp-price">7 500 <span>€</span><small>HT</small></div></div>
-          <div class="sp-specs"><span>20–30 secondes</span><span>4–6 plans simples</span></div>
-          <a class="sp-button sp-button-solid" href="/tarifs/film-publicitaire/">Imaginons votre film <span class="diagonal-link-arrow" aria-hidden="true">↗</span></a>
-        </article>
-
-        <article class="sp-card" aria-labelledby="sp-marque-title">
-          <div class="sp-card-top"><span class="sp-mono">03 / SUR MESURE</span><span class="sp-mark" aria-hidden="true">+</span></div>
-          <h3 id="sp-marque-title">Film <br>de marque</h3>
-          <p class="sp-card-description">Développer un univers. <br>Donner une forme à votre histoire.</p>
-          <div class="sp-price-block"><span class="sp-price-label">À partir de</span><div class="sp-price">15 000 <span>€</span><small>HT</small></div></div>
-          <div class="sp-specs"><span>30–60 secondes</span><span>Découpage sur mesure</span></div>
-          <a class="sp-button sp-button-outline" href="/tarifs/film-de-marque/">Parlons de votre projet <span class="diagonal-link-arrow" aria-hidden="true">↗</span></a>
-        </article>
-      </div>
-      <div class="sp-price-footnote">
-        <span class="sp-footnote-symbol" aria-hidden="true">+</span>
-        <p>Chaque projet fait l’objet d’un devis. Les campagnes et les productions hybrides sont sur devis.</p>
-      </div>
-    </div>
-
-    <div role="region" class="sp-monthly" id="sp-mensuel" aria-labelledby="sp-monthly-title">
-      <div class="sp-monthly-copy">
-        <p class="sp-eyebrow"><span id="abonnement" class="sp-monthly-subscription">ABONNEMENT</span> <span class="sp-monthly-label">CRÉATION MENSUELLE</span></p>
-        <h3 id="sp-monthly-title">Un film. <br><span>Quatre versions.</span></h3>
-        <p>Faire vivre un univers déjà établi, <br>avec de nouvelles prises de parole chaque mois.</p>
-        <span class="sp-monthly-rule" aria-hidden="true"></span>
-        <p class="sp-monthly-detail">Un film de 20 à 30 secondes, 4–6 plans simples, <br>puis trois variantes à partir de ses images.</p>
-      </div>
-      <div class="sp-monthly-output">
-        <p class="sp-mono sp-output-label">CHAQUE MOIS</p>
-        <div class="sp-version-grid" aria-label="Un original et trois variantes de montage">
-          <div class="sp-version sp-version-main"><span class="sp-version-symbol" aria-hidden="true">01</span><span>Film original</span></div>
-          <div class="sp-version"><span class="sp-version-symbol" aria-hidden="true">02</span><span>Accroche</span></div>
-          <div class="sp-version"><span class="sp-version-symbol" aria-hidden="true">03</span><span>Montage</span></div>
-          <div class="sp-version"><span class="sp-version-symbol" aria-hidden="true">04</span><span>Version courte</span></div>
-        </div>
-        <div class="sp-output-equation"><span>4 versions <span aria-hidden="true">×</span> 2 formats</span><strong>8 fichiers livrés</strong></div>
-      </div>
-      <div class="sp-monthly-price">
-        <span class="sp-price-label">À partir de</span>
-        <div class="sp-price">6 000 <span>€</span></div>
-        <p class="sp-monthly-period">HT / mois</p>
-        <a class="sp-button sp-button-outline" href="/tarifs/creation-mensuelle/">Construisons la suite <span class="diagonal-link-arrow" aria-hidden="true">↗</span></a>
-      </div>
-    </div>
-    <a class="final-section-link" href="/tarifs/">Voir les tarifs détaillés <span aria-hidden="true">→</span></a>
-  </div>
+</section><section aria-labelledby="sp-heading" class="syn-pricing home-pricing-summary" id="tarifs">
+<div class="sp-container">
+<h2 class="final-section-title" id="sp-heading">Tarifs</h2>
+<div aria-label="Nos offres au projet" class="sp-projects" role="region">
+<div class="sp-grid">
+<article aria-labelledby="sp-capsule-title" class="sp-card">
+<div class="sp-card-top"><span class="sp-mono">01 / FORMAT COURT</span><span aria-hidden="true" class="sp-mark">+</span></div>
+<h3 id="sp-capsule-title">Capsule <br/>produit</h3>
+<p class="sp-card-description">Mettre votre produit en lumière, <br/>dans un format essentiel.</p>
+<div class="sp-price-block"><span class="sp-price-label">À partir de</span><div class="sp-price">2 500 <span>€</span><small>HT</small></div></div>
+<div class="sp-specs"><span>10–15 secondes</span><span>2–3 plans simples</span></div>
+<a class="sp-button sp-button-outline" href="/tarifs/capsule-produit/">Parlons de votre produit <span aria-hidden="true" class="diagonal-link-arrow">↗</span></a>
+</article>
+<article aria-labelledby="sp-publicite-title" class="sp-card sp-card-featured">
+<div class="sp-featured-label sp-mono">CONCEPTION + RÉALISATION</div>
+<div class="sp-card-top"><span class="sp-mono">02 / PUBLICITÉ</span><span aria-hidden="true" class="sp-mark">+</span></div>
+<h3 id="sp-publicite-title">Film <br/>publicitaire</h3>
+<p class="sp-card-description">Une idée, une mise en scène. <br/>Un film qui porte votre message.</p>
+<div class="sp-price-block"><span class="sp-price-label">À partir de</span><div class="sp-price">7 500 <span>€</span><small>HT</small></div></div>
+<div class="sp-specs"><span>20–30 secondes</span><span>4–6 plans simples</span></div>
+<a class="sp-button sp-button-solid" href="/tarifs/film-publicitaire/">Imaginons votre film <span aria-hidden="true" class="diagonal-link-arrow">↗</span></a>
+</article>
+<article aria-labelledby="sp-marque-title" class="sp-card">
+<div class="sp-card-top"><span class="sp-mono">03 / SUR MESURE</span><span aria-hidden="true" class="sp-mark">+</span></div>
+<h3 id="sp-marque-title">Film <br/>de marque</h3>
+<p class="sp-card-description">Développer un univers. <br/>Donner une forme à votre histoire.</p>
+<div class="sp-price-block"><span class="sp-price-label">À partir de</span><div class="sp-price">15 000 <span>€</span><small>HT</small></div></div>
+<div class="sp-specs"><span>30–60 secondes</span><span>Découpage sur mesure</span></div>
+<a class="sp-button sp-button-outline" href="/tarifs/film-de-marque/">Parlons de votre projet <span aria-hidden="true" class="diagonal-link-arrow">↗</span></a>
+</article>
+</div>
+<div class="sp-price-footnote">
+<span aria-hidden="true" class="sp-footnote-symbol">+</span>
+<p>Chaque projet fait l’objet d’un devis. Les campagnes et les productions hybrides sont sur devis.</p>
+</div>
+</div>
+<div aria-labelledby="sp-monthly-title" class="sp-monthly" id="sp-mensuel" role="region">
+<div class="sp-monthly-copy">
+<p class="sp-eyebrow"><span class="sp-monthly-subscription" id="abonnement">ABONNEMENT</span> <span class="sp-monthly-label">CRÉATION MENSUELLE</span></p>
+<h3 id="sp-monthly-title">Un film. <br/><span>Quatre versions.</span></h3>
+<p>Faire vivre un univers déjà établi, <br/>avec de nouvelles prises de parole chaque mois.</p>
+<span aria-hidden="true" class="sp-monthly-rule"></span>
+<p class="sp-monthly-detail">Un film de 20 à 30 secondes, 4–6 plans simples, <br/>puis trois variantes à partir de ses images.</p>
+</div>
+<div class="sp-monthly-output">
+<p class="sp-mono sp-output-label">CHAQUE MOIS</p>
+<div aria-label="Un original et trois variantes de montage" class="sp-version-grid">
+<div class="sp-version sp-version-main"><span aria-hidden="true" class="sp-version-symbol">01</span><span>Film original</span></div>
+<div class="sp-version"><span aria-hidden="true" class="sp-version-symbol">02</span><span>Accroche</span></div>
+<div class="sp-version"><span aria-hidden="true" class="sp-version-symbol">03</span><span>Montage</span></div>
+<div class="sp-version"><span aria-hidden="true" class="sp-version-symbol">04</span><span>Version courte</span></div>
+</div>
+<div class="sp-output-equation"><span>4 versions <span aria-hidden="true">×</span> 2 formats</span><strong>8 fichiers livrés</strong></div>
+</div>
+<div class="sp-monthly-price">
+<span class="sp-price-label">À partir de</span>
+<div class="sp-price">6 000 <span>€</span></div>
+<p class="sp-monthly-period">HT / mois</p>
+<a class="sp-button sp-button-outline" href="/tarifs/creation-mensuelle/">Construisons la suite <span aria-hidden="true" class="diagonal-link-arrow">↗</span></a>
+</div>
+</div>
+<a class="final-section-link" href="/tarifs/">Voir les tarifs détaillés <span aria-hidden="true">→</span></a>
+</div>
 </section>
-<section id="contact" class="paper-section syn-motion-dark syn-motion-contact">
-  <div class="syn-motion-contact-layout">
-    <div class="syn-contact-page-art video-frame"><iframe class="syn-motion-frame" src="/assets/motion/scenes/earth.html?speed=2&amp;light=2&amp;halo=0.18&amp;routes=100&amp;sky=true&amp;quality=auto&amp;transparent=false&amp;v=141" title="Earth, la Terre nocturne" loading="eager"></iframe></div>
-    <div class="syn-motion-contact-copy">
-      <h2 style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap">Contact Synaptik Studio — Réalisation et direction artistique</h2><div class="cpre">Un projet ?</div><div class="cbig">Parlons-en.</div><div class="abody" style="max-width:1050px;margin:0 0 2.5rem"><p>Un film à réaliser, une production à repenser ou besoin d’intégrer l’IA à une étape précise ?</p><p>Synaptik peut prendre en charge l’ensemble du projet ou rejoindre une équipe de production existante.</p><p class="contact-signature"><strong>Jim Ben Soussan</strong><br>Réalisateur · Fondateur de Synaptik<br><span class="contact-location">Paris · France / International</span></p></div><p class="sp-contact-entry"><a href="/contact/">Décrire votre projet <span class="diagonal-link-arrow" aria-hidden="true">↗</span></a></p><a href="mailto:jim@synaptikstudio.fr?subject=Projet%20Synaptik" class="cemailw" aria-label="Écrire à Synaptik"><span class="cemail">jim@synaptikstudio.fr</span><span class="carr">→</span></a>
-    </div>
-    </div>
+<section class="paper-section syn-motion-dark syn-motion-contact" id="contact">
+<div class="syn-motion-contact-layout">
+<div class="syn-contact-page-art video-frame"><iframe class="syn-motion-frame" loading="eager" src="/assets/motion/scenes/earth.html?speed=2&amp;light=2&amp;halo=0.18&amp;routes=100&amp;sky=true&amp;quality=auto&amp;transparent=false&amp;v=141" title="Earth, la Terre nocturne"></iframe></div>
+<div class="syn-motion-contact-copy">
+<h2 style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap">Contact Synaptik Studio — Réalisation et direction artistique</h2><div class="cpre">Un projet ?</div><div class="cbig">Parlons-en.</div><div class="abody" style="max-width:1050px;margin:0 0 2.5rem"><p>Un film à réaliser, une production à repenser ou besoin d’intégrer l’IA à une étape précise ?</p><p>Synaptik peut prendre en charge l’ensemble du projet ou rejoindre une équipe de production existante.</p><p class="contact-signature"><strong>Jim Ben Soussan</strong><br/>Réalisateur · Fondateur de Synaptik<br/><span class="contact-location">Paris · France / International</span></p></div><p class="sp-contact-entry"><a href="/contact/">Décrire votre projet <span aria-hidden="true" class="diagonal-link-arrow">↗</span></a></p><a aria-label="Écrire à Synaptik" class="cemailw" href="mailto:jim@synaptikstudio.fr?subject=Projet%20Synaptik"><span class="cemail">jim@synaptikstudio.fr</span><span class="carr">→</span></a>
+</div>
+</div>
 </section>
 </main>
-<a href="#top" class="back-top" aria-label="Revenir en haut de la page">Haut ↑</a>
-<footer><span class="fm">© <span id="yr">2026</span> SYNAPTIK — PARIS, FR</span><ul class="flinks"><li><a href="#creations">Créations</a></li><li><a href="#reel">Reel</a></li><li><a href="/studio-ia-generative/">Studio IA</a></li><li><a href="/jim-ben-soussan/">Jim Ben Soussan</a></li><li><a href="/tarifs/">Tarifs</a></li><li><a href="https://www.instagram.com/synaptikstudio/" target="_blank" rel="noopener noreferrer" aria-label="Instagram Synaptik Studio — ouvre un nouvel onglet">Instagram</a></li><li><a href="#contact" aria-label="Aller au contact">Contact</a></li><li><a href="/confidentialite-prospection/">Confidentialité</a></li></ul><span class="fm">SYNAPTIKSTUDIO.FR</span></footer>
-  <section id="synaptik-intro" tabindex="-1" aria-label="Introduction Synaptik" aria-modal="true" role="dialog">
-    <label class="intro-control intro-theme-control" for="intro-theme">
-      <svg class="theme-icon" viewBox="0 0 20 20" width="18" height="18" fill="none" aria-hidden="true"><defs><g id="intro-mode-symbol"><circle cx="10" cy="10" r="6.75" stroke="currentColor" stroke-width="1.3"/><path d="M10 3.25a6.75 6.75 0 0 1 0 13.5Z" fill="currentColor"/></g></defs><use href="#intro-mode-symbol"/></svg>
-      <span class="intro-control-label" id="intro-mode-label" aria-hidden="true">MODE AUTO</span>
-      <select id="intro-theme" aria-label="Choisir le thème du site"><option value="system">MODE AUTO</option><option value="light">CLAIR</option><option value="dark">FONCÉ</option></select>
-    </label>
-    <div class="intro-water" aria-hidden="true"></div>
-    <div class="intro-center" aria-hidden="true">
-      <div class="intro-logo" role="img" aria-label="Logo Synaptik"></div>
-      <span class="intro-progress"></span>
-    </div>
-    <button id="skip-intro" class="intro-control intro-skip" type="button">
-      <svg class="theme-icon" viewBox="0 0 20 20" width="18" height="18" fill="none" aria-hidden="true"><use href="#intro-mode-symbol"/></svg>
-      <span class="intro-control-label">Passer</span>
-    </button>
-  </section>
-  <script type="module" src="intro.js?v=139"></script>
+<a aria-label="Revenir en haut de la page" class="back-top" href="#top">Haut ↑</a>
+<footer><span class="fm">© <span id="yr">2026</span> SYNAPTIK — PARIS, FR</span><ul class="flinks"><li><a href="#creations">Créations</a></li><li><a href="#reel">Reel</a></li><li><a href="/studio-ia-generative/">Studio IA</a></li><li><a href="/jim-ben-soussan/">Jim Ben Soussan</a></li><li><a href="/tarifs/">Tarifs</a></li><li><a aria-label="Instagram Synaptik Studio — ouvre un nouvel onglet" href="https://www.instagram.com/synaptikstudio/" rel="noopener noreferrer" target="_blank">Instagram</a></li><li><a aria-label="Aller au contact" href="#contact">Contact</a></li><li><a href="/confidentialite-prospection/">Confidentialité</a></li></ul><span class="fm">SYNAPTIKSTUDIO.FR</span></footer>
+<section aria-label="Introduction Synaptik" aria-modal="true" id="synaptik-intro" role="dialog" tabindex="-1">
+<label class="intro-control intro-theme-control" for="intro-theme">
+<svg aria-hidden="true" class="theme-icon" fill="none" height="18" viewbox="0 0 20 20" width="18"><defs><g id="intro-mode-symbol"><circle cx="10" cy="10" r="6.75" stroke="currentColor" stroke-width="1.3"></circle><path d="M10 3.25a6.75 6.75 0 0 1 0 13.5Z" fill="currentColor"></path></g></defs><use href="#intro-mode-symbol"></use></svg>
+<span aria-hidden="true" class="intro-control-label" id="intro-mode-label">MODE AUTO</span>
+<select aria-label="Choisir le thème du site" id="intro-theme"><option value="system">MODE AUTO</option><option value="light">CLAIR</option><option value="dark">FONCÉ</option></select>
+</label>
+<div aria-hidden="true" class="intro-water"></div>
+<div aria-hidden="true" class="intro-center">
+<div aria-label="Logo Synaptik" class="intro-logo" role="img"></div>
+<span class="intro-progress"></span>
+</div>
+<button class="intro-control intro-skip" id="skip-intro" type="button">
+<svg aria-hidden="true" class="theme-icon" fill="none" height="18" viewbox="0 0 20 20" width="18"><use href="#intro-mode-symbol"></use></svg>
+<span class="intro-control-label">Passer</span>
+</button>
+</section>
+<script src="intro.js?v=139" type="module"></script>
 </body>
 </html>

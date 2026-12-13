@@ -1,0 +1,2527 @@
+{
+  "1184018270": {
+    "studies": [
+      {
+        "title": "The singer",
+        "items": [
+          {
+            "src": "miniatures/fuck-ia/chanteur.jpg",
+            "full": "fuck-ia/chanteur.jpg",
+            "alt": "A singer in a tuxedo leans towards a vintage microphone in front of the orchestra.",
+            "title": "The singer",
+            "width": 1186,
+            "height": 662,
+            "kind": "Reference image",
+            "caption": "Face and light"
+          },
+          {
+            "src": "miniatures/croquis/fuck-ia-voix.jpg",
+            "full": "croquis/fuck-ia-voix.jpg",
+            "alt": "The singer in a tuxedo leans closer to the microphone, eyes closed.",
+            "title": "The voice at the microphone",
+            "width": 475,
+            "height": 480,
+            "kind": "Sketch",
+            "caption": "Face and expression, graphite study generated from the singer’s portrait."
+          }
+        ]
+      },
+      {
+        "title": "The singer in the hall",
+        "items": [
+          {
+            "src": "miniatures/croquis/fuck-ia-scene.jpg",
+            "full": "croquis/fuck-ia-scene.jpg",
+            "alt": "Wide shot of the same singer in a beam of side light.",
+            "title": "The singer in the hall",
+            "width": 475,
+            "height": 480,
+            "kind": "Sketch",
+            "caption": "Shot size and lighting, graphite study generated from the film."
+          }
+        ]
+      },
+      {
+        "title": "Behind the mask",
+        "items": [
+          {
+            "src": "miniatures/fuck-ia/masque-cuir.jpg",
+            "full": "fuck-ia/masque-cuir.jpg",
+            "alt": "Close-up of a seated man in a leather rabbit mask.",
+            "title": "Behind the mask",
+            "width": 1186,
+            "height": 662,
+            "kind": "Reference image",
+            "caption": "Character"
+          },
+          {
+            "src": "miniatures/croquis/fuck-ia-masque.jpg",
+            "full": "croquis/fuck-ia-masque.jpg",
+            "alt": "The masked figure rests a hand against his cheek, stitching around the eyes.",
+            "title": "Under the leather mask",
+            "width": 614,
+            "height": 614,
+            "kind": "Sketch",
+            "caption": "Eyes and seams, graphite study generated from the mask reference."
+          }
+        ]
+      },
+      {
+        "title": "The black headdress",
+        "items": [
+          {
+            "src": "miniatures/fuck-ia/portrait-coiffe.jpg",
+            "full": "fuck-ia/portrait-coiffe.jpg",
+            "alt": "A sharply defined portrait of a woman in a sculptural black headdress.",
+            "title": "The black headdress",
+            "width": 1186,
+            "height": 662,
+            "kind": "Reference image",
+            "caption": "Costume"
+          },
+          {
+            "src": "miniatures/croquis/fuck-ia-coiffe.jpg",
+            "full": "croquis/fuck-ia-coiffe.jpg",
+            "alt": "The woman in the dark headdress, framed by geometric folds of fabric.",
+            "title": "A sculptural headdress",
+            "width": 614,
+            "height": 614,
+            "kind": "Sketch",
+            "caption": "Face and costume, graphite study generated from the supplied portrait."
+          }
+        ]
+      },
+      {
+        "title": "Looking straight ahead",
+        "items": [
+          {
+            "src": "miniatures/fuck-ia/portrait-frontal.jpg",
+            "full": "fuck-ia/portrait-frontal.jpg",
+            "alt": "A man with tied-back hair looks into the lens behind a blade in the foreground.",
+            "title": "Looking straight ahead",
+            "width": 1186,
+            "height": 662,
+            "kind": "Reference image",
+            "caption": "Character"
+          },
+          {
+            "src": "miniatures/croquis/fuck-ia-ligne-frontale.jpg",
+            "full": "croquis/fuck-ia-ligne-frontale.jpg",
+            "alt": "Frontal portrait of the man with tied-back hair, crossed by a pale foreground line.",
+            "title": "Looking into the lens",
+            "width": 614,
+            "height": 614,
+            "kind": "Sketch",
+            "caption": "Symmetry and presence, graphite study generated from the supplied portrait."
+          }
+        ]
+      },
+      {
+        "title": "The reporter in the street",
+        "items": [
+          {
+            "src": "miniatures/fuck-ia/reporter-rue.jpg",
+            "full": "fuck-ia/reporter-rue.jpg",
+            "alt": "A dust-covered photojournalist with cropped hair stands in a ruined street.",
+            "title": "The reporter in the street",
+            "width": 1186,
+            "height": 662,
+            "kind": "Reference image",
+            "caption": "Frame"
+          }
+        ]
+      },
+      {
+        "title": "The world upside down",
+        "items": [
+          {
+            "src": "miniatures/fuck-ia/reporter-renverse.jpg",
+            "full": "fuck-ia/reporter-renverse.jpg",
+            "alt": "The reporter crosses the frame against an upside-down street.",
+            "title": "The world upside down",
+            "width": 1186,
+            "height": 662,
+            "kind": "Reference image",
+            "caption": "Frame"
+          },
+          {
+            "src": "miniatures/croquis/fuck-ia-reporter.jpg",
+            "full": "croquis/fuck-ia-reporter.jpg",
+            "alt": "The short-haired man wears a jacket with patches and cameras slung across his chest.",
+            "title": "The photojournalist and his cameras",
+            "width": 614,
+            "height": 614,
+            "kind": "Sketch",
+            "caption": "Posture and accessories, graphite study generated from the inverted view."
+          }
+        ]
+      },
+      {
+        "title": "A spiral of smoke",
+        "items": [
+          {
+            "src": "miniatures/fuck-ia/voiture-spirale.jpg",
+            "full": "fuck-ia/voiture-spirale.jpg",
+            "alt": "Overhead view of a light blue car inside a ring of smoke.",
+            "title": "A spiral of smoke",
+            "width": 1186,
+            "height": 662,
+            "kind": "Reference image",
+            "caption": "High angle"
+          },
+          {
+            "src": "miniatures/croquis/fuck-ia-spirale.jpg",
+            "full": "croquis/fuck-ia-spirale.jpg",
+            "alt": "Aerial view of a racing car at the edge of a ring of smoke.",
+            "title": "The spinning car",
+            "width": 614,
+            "height": 614,
+            "kind": "Sketch",
+            "caption": "High angle and movement, graphite study generated from the supplied photograph."
+          }
+        ]
+      },
+      {
+        "title": "The rooftop and the city",
+        "items": [
+          {
+            "src": "miniatures/fuck-ia/terrasse.jpg",
+            "full": "fuck-ia/terrasse.jpg",
+            "alt": "A short-haired woman faces the camera above a city neighbourhood.",
+            "title": "The rooftop and the city",
+            "width": 1186,
+            "height": 662,
+            "kind": "Reference image",
+            "caption": "Character"
+          },
+          {
+            "src": "miniatures/croquis/fuck-ia-rooftop.jpg",
+            "full": "croquis/fuck-ia-rooftop.jpg",
+            "alt": "Frontal portrait of the woman with a black fringe and earrings.",
+            "title": "A face above the city",
+            "width": 614,
+            "height": 614,
+            "kind": "Sketch",
+            "caption": "Gaze and hairstyle, graphite study generated from the rooftop shot."
+          }
+        ]
+      }
+    ],
+    "variations": [
+      {
+        "title": "Giving the voice a body",
+        "notes": [
+          "Treat the microphone grille and stand as part of the silhouette.",
+          "Compare a solo spotlight with a wider lighting setup that keeps the brass section visible."
+        ],
+        "items": [
+          {
+            "src": "miniatures/recherches/fuck-ia.jpg",
+            "full": "recherches/fuck-ia.jpg",
+            "alt": "Graphite sketch. Giving the voice a body.",
+            "title": "Giving the voice a body",
+            "width": 1536,
+            "height": 1024,
+            "kind": "Variation on the theme"
+          },
+          {
+            "src": "miniatures/croquis/fuck-ia-masque.jpg",
+            "full": "croquis/fuck-ia-masque.jpg",
+            "alt": "The masked figure rests a hand against his cheek, stitching around the eyes.",
+            "title": "Under the leather mask",
+            "width": 614,
+            "height": 614,
+            "kind": "Preliminary study"
+          }
+        ],
+        "reference": {
+          "sheet": 3,
+          "title": "Behind the mask"
+        }
+      }
+    ]
+  },
+  "1159611153": {
+    "studies": [
+      {
+        "title": "Sprint",
+        "items": [
+          {
+            "src": "miniatures/tag-heuer-ai/sprinteuse.jpg",
+            "full": "tag-heuer-ai/sprinteuse.jpg",
+            "alt": "Profile of the sprinter under the stadium lights.",
+            "title": "The sprinter",
+            "width": 1600,
+            "height": 900,
+            "kind": "Reference image",
+            "caption": "Still at 00:03"
+          },
+          {
+            "src": "miniatures/croquis/tag-heuer-ai-sprinteuse.jpg",
+            "full": "croquis/tag-heuer-ai-sprinteuse.jpg",
+            "alt": "The sprinter in profile, her face tense and shoulder lit.",
+            "title": "The strain of the sprint",
+            "width": 494,
+            "height": 494,
+            "kind": "Sketch",
+            "caption": "Facial tension, graphite study generated from the shot at 00:03."
+          }
+        ]
+      },
+      {
+        "title": "Guitar",
+        "items": [
+          {
+            "src": "miniatures/tag-heuer-ai/guitariste.jpg",
+            "full": "tag-heuer-ai/guitariste.jpg",
+            "alt": "A monochrome portrait of the guitarist looking down at the neck of his guitar.",
+            "title": "The guitarist",
+            "width": 1600,
+            "height": 900,
+            "kind": "Reference image",
+            "caption": "Still at 00:13"
+          },
+          {
+            "src": "miniatures/croquis/tag-heuer-ai-guitariste.jpg",
+            "full": "croquis/tag-heuer-ai-guitariste.jpg",
+            "alt": "Close-up of the guitarist leaning over the neck of his instrument.",
+            "title": "The guitarist’s hand",
+            "width": 494,
+            "height": 494,
+            "kind": "Sketch",
+            "caption": "Gesture and expression, graphite study generated from the shot at 00:13."
+          }
+        ]
+      },
+      {
+        "title": "Race",
+        "items": [
+          {
+            "src": "miniatures/tag-heuer-ai/course.jpg",
+            "full": "tag-heuer-ai/course.jpg",
+            "alt": "A white racing car on a rain-soaked track.",
+            "title": "Racing in the rain",
+            "width": 1600,
+            "height": 900,
+            "kind": "Reference image",
+            "caption": "Still at 00:15"
+          },
+          {
+            "src": "miniatures/croquis/tag-heuer-ai-course.jpg",
+            "full": "croquis/tag-heuer-ai-course.jpg",
+            "alt": "Three-quarter view of the white racing car with other cars behind it.",
+            "title": "Racing line on a wet track",
+            "width": 494,
+            "height": 494,
+            "kind": "Sketch",
+            "caption": "Racing line and spray, graphite study generated from the shot at 00:15."
+          }
+        ]
+      },
+      {
+        "title": "Sailboat",
+        "items": [
+          {
+            "src": "miniatures/tag-heuer-ai/voilier.jpg",
+            "full": "tag-heuer-ai/voilier.jpg",
+            "alt": "The racing yacht crosses the bay in front of a bridge and towers.",
+            "title": "Leaning into the wind",
+            "width": 1600,
+            "height": 900,
+            "kind": "Reference image",
+            "caption": "Still at 00:23"
+          },
+          {
+            "src": "miniatures/croquis/tag-heuer-ai-voilier.jpg",
+            "full": "croquis/tag-heuer-ai-voilier.jpg",
+            "alt": "Side view of the yacht raised on its foils against the bridge and towers.",
+            "title": "The boat on its foils",
+            "width": 494,
+            "height": 494,
+            "kind": "Sketch",
+            "caption": "Silhouette and speed, graphite study generated from the shot at 00:23."
+          }
+        ]
+      },
+      {
+        "title": "Watch dial",
+        "items": [
+          {
+            "src": "miniatures/tag-heuer-ai/cadran.jpg",
+            "full": "tag-heuer-ai/cadran.jpg",
+            "alt": "A watch with a light dial and two subdials against black.",
+            "title": "Light on the dial",
+            "width": 1600,
+            "height": 900,
+            "kind": "Reference image",
+            "caption": "Still at 00:29"
+          },
+          {
+            "src": "miniatures/croquis/tag-heuer-ai-reflets.jpg",
+            "full": "croquis/tag-heuer-ai-reflets.jpg",
+            "alt": "Study of the watch face, subdials and strap.",
+            "title": "Reflections on the dial",
+            "width": 494,
+            "height": 494,
+            "kind": "Sketch",
+            "caption": "Surface and reflections, graphite study generated from the shot at 00:29."
+          }
+        ]
+      },
+      {
+        "title": "Crown",
+        "items": [
+          {
+            "src": "miniatures/croquis/tag-heuer-ai-cadran.jpg",
+            "full": "croquis/tag-heuer-ai-cadran.jpg",
+            "alt": "Graphite drawing of the dial, crown and strap.",
+            "title": "The dial",
+            "width": 476,
+            "height": 474,
+            "kind": "Sketch",
+            "caption": "Volume and reflections, graphite study generated from the product in the film."
+          },
+          {
+            "src": "miniatures/croquis/tag-heuer-ai-couronne.jpg",
+            "full": "croquis/tag-heuer-ai-couronne.jpg",
+            "alt": "Close-up drawing of the side of the watch and its controls.",
+            "title": "The crown in profile",
+            "width": 474,
+            "height": 474,
+            "kind": "Sketch",
+            "caption": "Detail in graphite, generated from the product in the film."
+          }
+        ]
+      }
+    ],
+    "variations": [
+      {
+        "title": "Time, texture and gesture",
+        "notes": [
+          "Compare the sweep of the watch hand with the effort of the sprinter."
+        ],
+        "items": [
+          {
+            "src": "miniatures/recherches/tag-variation.jpg",
+            "full": "recherches/tag-variation.jpg",
+            "alt": "Graphite sketch. Time, texture and gesture.",
+            "title": "Time, texture and gesture",
+            "width": 1350,
+            "height": 900,
+            "kind": "Variation on the theme"
+          },
+          {
+            "src": "miniatures/croquis/tag-heuer-ai-sprinteuse.jpg",
+            "full": "croquis/tag-heuer-ai-sprinteuse.jpg",
+            "alt": "The sprinter in profile, her face tense and shoulder lit.",
+            "title": "The strain of the sprint",
+            "width": 494,
+            "height": 494,
+            "kind": "Preliminary study",
+            "caption": "Facial tension, graphite study generated from the shot at 00:03."
+          }
+        ],
+        "reference": {
+          "sheet": 1,
+          "title": "The sprinter"
+        }
+      }
+    ]
+  },
+  "1232085603": {
+    "studies": [
+      {
+        "title": "The man in a suit",
+        "items": [
+          {
+            "src": "miniatures/duel/l-homme-en-costume.jpg",
+            "full": "duel/l-homme-en-costume.jpg",
+            "alt": "A grey-haired man in a dark jacket and striped tie faces the camera.",
+            "title": "The man in a suit",
+            "width": 1182,
+            "height": 665,
+            "kind": "Reference image",
+            "caption": "Face and costume"
+          },
+          {
+            "src": "miniatures/croquis/duel-visage.jpg",
+            "full": "croquis/duel-visage.jpg",
+            "alt": "Graphite portrait of the angular-faced older man with grey hair and a striped tie.",
+            "title": "The duellist’s face",
+            "width": 480,
+            "height": 482,
+            "kind": "Sketch",
+            "caption": "Face and costume, graphite study generated from the supplied portrait."
+          }
+        ]
+      },
+      {
+        "title": "The gaze",
+        "items": [
+          {
+            "src": "miniatures/duel/le-regard.jpg",
+            "full": "duel/le-regard.jpg",
+            "alt": "Both eyes and grey eyebrows of the man in the suit.",
+            "title": "The gaze",
+            "width": 1182,
+            "height": 665,
+            "kind": "Reference image",
+            "caption": "Extreme close-up"
+          },
+          {
+            "src": "miniatures/croquis/duel-regard.jpg",
+            "full": "croquis/duel-regard.jpg",
+            "alt": "Extreme close-up in graphite of the duellist’s eye and wrinkles.",
+            "title": "The eye before the move",
+            "width": 476,
+            "height": 474,
+            "kind": "Sketch",
+            "caption": "Graphite variation generated for the art book."
+          }
+        ]
+      },
+      {
+        "title": "The moustached duellist",
+        "items": [
+          {
+            "src": "miniatures/duel/duelliste-moustachu.jpg",
+            "full": "duel/duelliste-moustachu.jpg",
+            "alt": "The other duellist wears a moustache and a dark jacket with crossed bandoliers.",
+            "title": "The moustached duellist",
+            "width": 1182,
+            "height": 665,
+            "kind": "Reference image",
+            "caption": "Face and costume"
+          },
+          {
+            "src": "miniatures/croquis/duel-distance.jpg",
+            "full": "croquis/duel-distance.jpg",
+            "alt": "Two figures face each other at opposite ends of the street.",
+            "title": "Staging the distance",
+            "width": 474,
+            "height": 474,
+            "kind": "Sketch",
+            "caption": "Graphite variation generated for the art book."
+          }
+        ]
+      },
+      {
+        "title": "Backlit portrait",
+        "items": [
+          {
+            "src": "miniatures/duel/contre-plongee-silhouette.jpg",
+            "full": "duel/contre-plongee-silhouette.jpg",
+            "alt": "The man in the suit stands out against the evening sky.",
+            "title": "Backlit portrait",
+            "width": 1182,
+            "height": 665,
+            "kind": "Reference image",
+            "caption": "Low angle"
+          }
+        ]
+      },
+      {
+        "title": "The distance between them",
+        "items": [
+          {
+            "src": "miniatures/duel/face-a-face-plongee.jpg",
+            "full": "duel/face-a-face-plongee.jpg",
+            "alt": "Overhead view of the two duellists and their shadows in the street.",
+            "title": "The distance between them",
+            "width": 1182,
+            "height": 665,
+            "kind": "Reference image",
+            "caption": "Overhead shot"
+          },
+          {
+            "src": "miniatures/croquis/duel-plongee.jpg",
+            "full": "croquis/duel-plongee.jpg",
+            "alt": "High-angle sketch of the two figures and their shadows in the street.",
+            "title": "Shadows from above",
+            "width": 480,
+            "height": 482,
+            "kind": "Sketch",
+            "caption": "Camera angle, graphite study generated from the supplied view."
+          }
+        ]
+      },
+      {
+        "title": "Boots in the mud",
+        "items": [
+          {
+            "src": "miniatures/duel/bottes-boue.jpg",
+            "full": "duel/bottes-boue.jpg",
+            "alt": "Ground-level view of boots with metal buttons in a muddy street.",
+            "title": "Boots in the mud",
+            "width": 1182,
+            "height": 665,
+            "kind": "Reference image",
+            "caption": "Costume detail"
+          },
+          {
+            "src": "miniatures/croquis/duel-bottes-boue.jpg",
+            "full": "croquis/duel-bottes-boue.jpg",
+            "alt": "Graphite sketch of two boots in the mud with a row of buttons on the nearer boot.",
+            "title": "Boot study",
+            "width": 1672,
+            "height": 941,
+            "kind": "Sketch",
+            "caption": "Ground-level costume study in graphite, generated from the supplied image."
+          }
+        ]
+      },
+      {
+        "title": "The ground in the foreground",
+        "items": [
+          {
+            "src": "miniatures/duel/contrechamp-sol.jpg",
+            "full": "duel/contrechamp-sol.jpg",
+            "alt": "A second composition frames the figure on the ground from the feet up.",
+            "title": "The ground in the foreground",
+            "width": 1182,
+            "height": 665,
+            "kind": "Reference image",
+            "caption": "Framing"
+          },
+          {
+            "src": "miniatures/croquis/duel-sol-premier-plan.jpg",
+            "full": "croquis/duel-sol-premier-plan.jpg",
+            "alt": "Graphite sketch of an older man standing in the street facing a prone figure whose feet fill the foreground.",
+            "title": "Ground-level reverse shot",
+            "width": 1672,
+            "height": 941,
+            "kind": "Sketch",
+            "caption": "Ground-level framing in graphite, generated from the supplied image."
+          }
+        ]
+      },
+      {
+        "title": "After the showdown",
+        "items": [
+          {
+            "src": "miniatures/duel/plan-apres-combat.jpg",
+            "full": "duel/plan-apres-combat.jpg",
+            "alt": "The suited man stands over the other figure lying on the ground.",
+            "title": "After the showdown",
+            "width": 1182,
+            "height": 666,
+            "kind": "Reference image",
+            "caption": "Wide shot"
+          }
+        ]
+      }
+    ],
+    "variations": [
+      {
+        "title": "The space between the two men",
+        "notes": [
+          "Test an overhead shot where empty space shows the distance between the characters.",
+          "Compare the receding façades from ground level and from above."
+        ],
+        "items": [
+          {
+            "src": "miniatures/recherches/duel-espace.jpg",
+            "full": "recherches/duel-espace.jpg",
+            "alt": "Graphite sketch. The space between the two men.",
+            "title": "The space between the two men",
+            "width": 1536,
+            "height": 1024,
+            "kind": "Variation on the theme"
+          },
+          {
+            "src": "miniatures/croquis/duel-plongee.jpg",
+            "full": "croquis/duel-plongee.jpg",
+            "alt": "High-angle sketch of the two figures and their shadows in the street.",
+            "title": "Shadows from above",
+            "width": 480,
+            "height": 482,
+            "kind": "Preliminary study"
+          }
+        ],
+        "reference": {
+          "sheet": 5,
+          "title": "The distance between them"
+        }
+      },
+      {
+        "title": "Leather, soles and mud",
+        "notes": [
+          "Break down the boot to isolate the details that show up in close-up.",
+          "Compare the texture of dry leather with mud packed around the seams."
+        ],
+        "items": [
+          {
+            "src": "miniatures/recherches/duel-costume.jpg",
+            "full": "recherches/duel-costume.jpg",
+            "alt": "Graphite sketch. Leather, soles and mud.",
+            "title": "Leather, soles and mud",
+            "width": 1536,
+            "height": 1024,
+            "kind": "Variation on the theme"
+          }
+        ],
+        "reference": {
+          "sheet": 6,
+          "title": "Boots in the mud"
+        }
+      }
+    ]
+  },
+  "1231054783": {
+    "studies": [
+      {
+        "title": "The white corridor",
+        "items": [
+          {
+            "src": "miniatures/fuck-it/astronaute.jpg",
+            "full": "fuck-it/astronaute.jpg",
+            "alt": "An astronaut in red at the centre of an octagonal corridor.",
+            "title": "The white corridor",
+            "width": 1182,
+            "height": 665,
+            "kind": "Reference image",
+            "caption": "Costume and set"
+          },
+          {
+            "src": "miniatures/croquis/fuck-it-casque.jpg",
+            "full": "croquis/fuck-it-casque.jpg",
+            "alt": "Drawing of the astronaut behind the helmet and chest unit.",
+            "title": "Under the visor",
+            "width": 480,
+            "height": 482,
+            "kind": "Sketch",
+            "caption": "Face and costume, graphite study generated from the astronaut reference."
+          }
+        ]
+      },
+      {
+        "title": "The valley",
+        "items": [
+          {
+            "src": "miniatures/fuck-it/combattant-vallee.jpg",
+            "full": "fuck-it/combattant-vallee.jpg",
+            "alt": "A barefoot tattooed man stands in a muddy valley beneath storm clouds.",
+            "title": "The valley",
+            "width": 1182,
+            "height": 665,
+            "kind": "Reference image",
+            "caption": "Silhouette"
+          },
+          {
+            "src": "miniatures/croquis/fuck-it-visage-vallee.jpg",
+            "full": "croquis/fuck-it-visage-vallee.jpg",
+            "alt": "Graphite close-up of the bearded, tattooed man with the valley behind him.",
+            "title": "The face of the man in the valley",
+            "width": 1254,
+            "height": 1254,
+            "kind": "Sketch",
+            "caption": "Close-up portrait in graphite, generated from the supplied image."
+          }
+        ]
+      },
+      {
+        "title": "Outside the chapel",
+        "items": [
+          {
+            "src": "miniatures/fuck-it/western.jpg",
+            "full": "fuck-it/western.jpg",
+            "alt": "A moustached man with crossed bandoliers stands outside a chapel at dusk.",
+            "title": "Outside the chapel",
+            "width": 1182,
+            "height": 665,
+            "kind": "Reference image",
+            "caption": "Costume and set"
+          },
+          {
+            "src": "miniatures/croquis/fuck-it-visage-mexicain.jpg",
+            "full": "croquis/fuck-it-visage-mexicain.jpg",
+            "alt": "Graphite close-up of the moustached man in a dark jacket outside the chapel.",
+            "title": "The Mexican man’s face",
+            "width": 1254,
+            "height": 1254,
+            "kind": "Sketch",
+            "caption": "Close-up portrait in graphite, generated from the supplied image."
+          }
+        ]
+      },
+      {
+        "title": "Leaving the metro",
+        "items": [
+          {
+            "src": "miniatures/fuck-it/homme-new-york.jpg",
+            "full": "fuck-it/homme-new-york.jpg",
+            "alt": "Black-and-white image of a man in a raincoat and hat on a New York street.",
+            "title": "Leaving the metro",
+            "width": 1086,
+            "height": 724,
+            "kind": "Reference image",
+            "caption": "Story image"
+          },
+          {
+            "src": "miniatures/fuck-it/femme-paris.jpg",
+            "full": "fuck-it/femme-paris.jpg",
+            "alt": "A woman in a floral dress on the pavement between a café terrace and a newsstand.",
+            "title": "At a Paris café",
+            "width": 1182,
+            "height": 665,
+            "kind": "Reference image",
+            "caption": "Costume and set"
+          }
+        ]
+      },
+      {
+        "title": "The walk",
+        "items": [
+          {
+            "src": "miniatures/croquis/fuck-it-marche.jpg",
+            "full": "croquis/fuck-it-marche.jpg",
+            "alt": "Side view of the man in a dark suit walking along a muddy road.",
+            "title": "The walk",
+            "width": 478,
+            "height": 477,
+            "kind": "Sketch",
+            "caption": "Movement, graphite study generated from the film."
+          },
+          {
+            "src": "miniatures/croquis/fuck-it-rue.jpg",
+            "full": "croquis/fuck-it-rue.jpg",
+            "alt": "The suited figure in a Western street.",
+            "title": "The man in the middle of the street",
+            "width": 477,
+            "height": 477,
+            "kind": "Sketch",
+            "caption": "Graphite variation generated for the art book."
+          }
+        ]
+      }
+    ],
+    "variations": [
+      {
+        "title": "One gesture, several silhouettes",
+        "notes": [
+          "Keep the weight shift on the same beat across costume changes.",
+          "Try a match cut on the hand, then on the line of the shoulders."
+        ],
+        "items": [
+          {
+            "src": "miniatures/recherches/fuck-it.jpg",
+            "full": "recherches/fuck-it.jpg",
+            "alt": "Graphite sketch. One gesture, several silhouettes.",
+            "title": "One gesture, several silhouettes",
+            "width": 1536,
+            "height": 1024,
+            "kind": "Variation on the theme"
+          },
+          {
+            "src": "miniatures/croquis/fuck-it-visage-vallee.jpg",
+            "full": "croquis/fuck-it-visage-vallee.jpg",
+            "alt": "Graphite close-up of the bearded, tattooed man with the valley behind him.",
+            "title": "The face of the man in the valley",
+            "width": 1254,
+            "height": 1254,
+            "kind": "Preliminary study"
+          }
+        ],
+        "reference": {
+          "sheet": 2,
+          "title": "The valley"
+        }
+      }
+    ]
+  },
+  "1227995438": {
+    "studies": [
+      {
+        "title": "Dancing by the water",
+        "items": [
+          {
+            "src": "miniatures/avant-l-oubli/famille-riviere.jpg",
+            "full": "avant-l-oubli/famille-riviere.png",
+            "alt": "Two adults dance by the river, surrounded by three children.",
+            "title": "Dancing by the water",
+            "width": 1915,
+            "height": 821,
+            "kind": "Reference image",
+            "caption": "Story image"
+          },
+          {
+            "src": "miniatures/croquis/avant-l-oubli-visage.jpg",
+            "full": "croquis/avant-l-oubli-visage.jpg",
+            "alt": "Graphite portrait of a woman with short curls in a floral dress.",
+            "title": "The face and the floral dress",
+            "width": 475,
+            "height": 480,
+            "kind": "Sketch",
+            "caption": "Graphite variation generated for the art book."
+          }
+        ]
+      },
+      {
+        "title": "The departing coach",
+        "items": [
+          {
+            "src": "miniatures/avant-l-oubli/car-village.jpg",
+            "full": "avant-l-oubli/car-village.jpg",
+            "alt": "A woman waits in the village as a man boards a coach.",
+            "title": "The departing coach",
+            "width": 1024,
+            "height": 768,
+            "kind": "Reference image",
+            "caption": "Story image"
+          },
+          {
+            "src": "miniatures/croquis/avant-l-oubli-car.jpg",
+            "full": "croquis/avant-l-oubli-car.jpg",
+            "alt": "The short-haired woman in a floral dress stands beside the coach.",
+            "title": "Waiting by the coach",
+            "width": 480,
+            "height": 482,
+            "kind": "Sketch",
+            "caption": "Face and costume, graphite study generated from the village image."
+          }
+        ]
+      },
+      {
+        "title": "The floral box",
+        "items": [
+          {
+            "src": "miniatures/avant-l-oubli/decouverte-coffret.jpg",
+            "full": "avant-l-oubli/decouverte-coffret.jpg",
+            "alt": "A woman blows dust off the box into a beam of light.",
+            "title": "The floral box",
+            "width": 1182,
+            "height": 665,
+            "kind": "Reference image",
+            "caption": "Gesture and light"
+          },
+          {
+            "src": "miniatures/croquis/avant-l-oubli-grenier.jpg",
+            "full": "croquis/avant-l-oubli-grenier.jpg",
+            "alt": "A long-haired woman blows dust off the box.",
+            "title": "Blowing the dust off the box",
+            "width": 480,
+            "height": 482,
+            "kind": "Sketch",
+            "caption": "Gesture and light, graphite study generated from the attic image."
+          }
+        ]
+      },
+      {
+        "title": "Children by the river",
+        "items": [
+          {
+            "src": "miniatures/avant-l-oubli/enfants-riviere.jpg",
+            "full": "avant-l-oubli/enfants-riviere.png",
+            "alt": "Three children play in the water and on the bank in front of the bridge.",
+            "title": "Children by the river",
+            "width": 1915,
+            "height": 821,
+            "kind": "Reference image",
+            "caption": "Story image"
+          },
+          {
+            "src": "miniatures/croquis/avant-l-oubli-enfants-riviere.jpg",
+            "full": "croquis/avant-l-oubli-enfants-riviere.jpg",
+            "alt": "Sketch of three children playing by the river, a stone bridge in the background.",
+            "title": "Playing by the river",
+            "width": 1916,
+            "height": 821,
+            "kind": "Sketch",
+            "caption": "Gestures and reflections, graphite study generated from the supplied image."
+          }
+        ]
+      },
+      {
+        "title": "The room with the shutters closed",
+        "items": [
+          {
+            "src": "miniatures/avant-l-oubli/chambre-fermee.jpg",
+            "full": "avant-l-oubli/chambre-fermee.jpg",
+            "alt": "Cold light filters through shutters onto a covered bed and furniture.",
+            "title": "The room with the shutters closed",
+            "width": 1182,
+            "height": 665,
+            "kind": "Reference image",
+            "caption": "Set"
+          },
+          {
+            "src": "miniatures/croquis/avant-l-oubli-attitude.jpg",
+            "full": "croquis/avant-l-oubli-attitude.jpg",
+            "alt": "The woman in a floral dress rests her arms on a table near the window.",
+            "title": "Waiting at the window",
+            "width": 475,
+            "height": 480,
+            "kind": "Sketch",
+            "caption": "Graphite variation generated for the art book."
+          }
+        ]
+      },
+      {
+        "title": "The reflection in the mirror",
+        "items": [
+          {
+            "src": "miniatures/avant-l-oubli/reflet-miroir.jpg",
+            "full": "avant-l-oubli/reflet-miroir.jpg",
+            "alt": "The woman’s reflection appears in the mirror to the right of the window.",
+            "title": "The reflection in the mirror",
+            "width": 632,
+            "height": 268,
+            "kind": "Reference image",
+            "caption": "Framing"
+          },
+          {
+            "src": "miniatures/avant-l-oubli/lumiere-poussiere.jpg",
+            "full": "avant-l-oubli/lumiere-poussiere.jpg",
+            "alt": "A beam of light crosses the attic above a table and photographs.",
+            "title": "Dust in the air",
+            "width": 1352,
+            "height": 581,
+            "kind": "Reference image",
+            "caption": "Lighting"
+          }
+        ]
+      },
+      {
+        "title": "The attic key",
+        "items": [
+          {
+            "src": "miniatures/avant-l-oubli/cle-grenier.jpg",
+            "full": "avant-l-oubli/cle-grenier.jpg",
+            "alt": "An old key beside photographs and a box.",
+            "title": "The attic key",
+            "width": 1352,
+            "height": 581,
+            "kind": "Reference image",
+            "caption": "Prop"
+          },
+          {
+            "src": "miniatures/avant-l-oubli/pendule.jpg",
+            "full": "avant-l-oubli/pendule.jpg",
+            "alt": "A clock covered in dust and cobwebs.",
+            "title": "The clock",
+            "width": 1352,
+            "height": 581,
+            "kind": "Reference image",
+            "caption": "Prop"
+          }
+        ]
+      },
+      {
+        "title": "The rediscovered photograph",
+        "items": [
+          {
+            "src": "miniatures/avant-l-oubli/photo-uniforme.jpg",
+            "full": "avant-l-oubli/photo-uniforme.jpg",
+            "alt": "A hand holds a portrait of a man in uniform in front of the box.",
+            "title": "The rediscovered photograph",
+            "width": 1352,
+            "height": 581,
+            "kind": "Reference image",
+            "caption": "Prop"
+          },
+          {
+            "src": "miniatures/avant-l-oubli/valise-marseille.jpg",
+            "full": "avant-l-oubli/valise-marseille.jpg",
+            "alt": "A woman with a suitcase looks out over Marseille at dawn.",
+            "title": "A suitcase at dawn",
+            "width": 1024,
+            "height": 768,
+            "kind": "Reference image",
+            "caption": "Story image"
+          }
+        ]
+      },
+      {
+        "title": "The alley at night",
+        "items": [
+          {
+            "src": "miniatures/avant-l-oubli/famille-ruelle.jpg",
+            "full": "avant-l-oubli/famille-ruelle.jpg",
+            "alt": "A man, a woman and a girl walk down a lit alley.",
+            "title": "The alley at night",
+            "width": 1024,
+            "height": 768,
+            "kind": "Reference image",
+            "caption": "Story image"
+          },
+          {
+            "src": "miniatures/avant-l-oubli/route-hiver.jpg",
+            "full": "avant-l-oubli/route-hiver.png",
+            "alt": "A car travels between frosty fields towards a village.",
+            "title": "The winter road",
+            "width": 1916,
+            "height": 821,
+            "kind": "Reference image",
+            "caption": "Story image"
+          }
+        ]
+      },
+      {
+        "title": "Third Company",
+        "items": [
+          {
+            "src": "miniatures/avant-l-oubli/groupe-compagnie.jpg",
+            "full": "avant-l-oubli/groupe-compagnie.jpg",
+            "alt": "Black-and-white group photograph of soldiers outside their barracks.",
+            "title": "Third Company",
+            "width": 1182,
+            "height": 665,
+            "kind": "Reference image",
+            "caption": "Archive-style image"
+          },
+          {
+            "src": "miniatures/avant-l-oubli/caserne-algerie.jpg",
+            "full": "avant-l-oubli/caserne-algerie.jpg",
+            "alt": "Five soldiers outdoors, framed by the edge of a film strip.",
+            "title": "The barracks",
+            "width": 1182,
+            "height": 665,
+            "kind": "Reference image",
+            "caption": "Archive-style image"
+          }
+        ]
+      },
+      {
+        "title": "Portrait in a beret",
+        "items": [
+          {
+            "src": "miniatures/avant-l-oubli/portrait-beret.jpg",
+            "full": "avant-l-oubli/portrait-beret.jpg",
+            "alt": "Black-and-white portrait of a man in a beret in front of two soldiers.",
+            "title": "Portrait in a beret",
+            "width": 1182,
+            "height": 665,
+            "kind": "Reference image",
+            "caption": "Archive-style image"
+          },
+          {
+            "src": "miniatures/avant-l-oubli/quai-marseille.jpg",
+            "full": "avant-l-oubli/quai-marseille.jpg",
+            "alt": "Men beside cars and boats below the city.",
+            "title": "Marseille harbour",
+            "width": 1182,
+            "height": 665,
+            "kind": "Reference image",
+            "caption": "Archive-style image"
+          }
+        ]
+      },
+      {
+        "title": "An investigation on the quay",
+        "items": [
+          {
+            "src": "miniatures/avant-l-oubli/enquete-port.jpg",
+            "full": "avant-l-oubli/enquete-port.jpg",
+            "alt": "Police, onlookers and photographers surround a car in Marseille harbour.",
+            "title": "An investigation on the quay",
+            "width": 1182,
+            "height": 665,
+            "kind": "Reference image",
+            "caption": "Archive-style image"
+          },
+          {
+            "src": "miniatures/avant-l-oubli/hotel-medaille.jpg",
+            "full": "avant-l-oubli/hotel-medaille.jpg",
+            "alt": "A woman holds a pendant while sitting on a hotel bed.",
+            "title": "The pendant",
+            "width": 1182,
+            "height": 665,
+            "kind": "Reference image",
+            "caption": "Story image"
+          }
+        ]
+      },
+      {
+        "title": "The label",
+        "items": [
+          {
+            "src": "miniatures/avant-l-oubli/etiquette.jpg",
+            "full": "avant-l-oubli/etiquette.jpg",
+            "alt": "Black-and-white shot of a tag bearing the name Édith Arpin tied to a foot.",
+            "title": "The label",
+            "width": 1182,
+            "height": 665,
+            "kind": "Reference image",
+            "caption": "Story image"
+          },
+          {
+            "src": "miniatures/avant-l-oubli/cimetiere-pluie.jpg",
+            "full": "avant-l-oubli/cimetiere-pluie.jpg",
+            "alt": "A man in a dark coat looks down in the rain.",
+            "title": "The cemetery in the rain",
+            "width": 1182,
+            "height": 665,
+            "kind": "Reference image",
+            "caption": "Story image"
+          }
+        ]
+      }
+    ],
+    "variations": [
+      {
+        "title": "What the box hints at",
+        "notes": [
+          "Try different orders for revealing the lid, letter and photograph.",
+          "Explore subtle wear on the corners and around the hinge."
+        ],
+        "items": [
+          {
+            "src": "miniatures/recherches/oubli-coffret.jpg",
+            "full": "recherches/oubli-coffret.jpg",
+            "alt": "Graphite sketch. What the box hints at.",
+            "title": "What the box hints at",
+            "width": 1536,
+            "height": 1024,
+            "kind": "Variation on the theme"
+          },
+          {
+            "src": "miniatures/croquis/avant-l-oubli-grenier.jpg",
+            "full": "croquis/avant-l-oubli-grenier.jpg",
+            "alt": "A long-haired woman blows dust off the box.",
+            "title": "Blowing the dust off the box",
+            "width": 480,
+            "height": 482,
+            "kind": "Preliminary study"
+          }
+        ],
+        "reference": {
+          "sheet": 3,
+          "title": "The floral box"
+        }
+      },
+      {
+        "title": "A shaft of light in the attic",
+        "notes": [
+          "Compare a shaft of light through half-open shutters with softer, diffuse light.",
+          "Place the table at the edge of the light so dust stands out against the dark background."
+        ],
+        "items": [
+          {
+            "src": "miniatures/recherches/oubli-lumiere.jpg",
+            "full": "recherches/oubli-lumiere.jpg",
+            "alt": "Graphite sketch. A shaft of light in the attic.",
+            "title": "A shaft of light in the attic",
+            "width": 1536,
+            "height": 1024,
+            "kind": "Variation on the theme"
+          },
+          {
+            "src": "miniatures/croquis/avant-l-oubli-enfants-riviere.jpg",
+            "full": "croquis/avant-l-oubli-enfants-riviere.jpg",
+            "alt": "Sketch of three children playing by the river, a stone bridge in the background.",
+            "title": "Playing by the river",
+            "width": 1916,
+            "height": 821,
+            "kind": "Preliminary study"
+          }
+        ],
+        "reference": {
+          "sheet": 4,
+          "title": "Children by the river"
+        }
+      }
+    ]
+  },
+  "1208485503": {
+    "studies": [
+      {
+        "title": "Jil",
+        "items": [
+          {
+            "src": "miniatures/jil/volant.jpg",
+            "full": "jil/volant.jpg",
+            "alt": "Jil watches the road, her hair black and her cheek scratched.",
+            "title": "Jil",
+            "width": 1184,
+            "height": 664,
+            "kind": "Reference image",
+            "caption": "Face"
+          },
+          {
+            "src": "miniatures/croquis/jil-volant.jpg",
+            "full": "croquis/jil-volant.jpg",
+            "alt": "Graphite portrait of Jil with tousled black hair and a scratched cheek.",
+            "title": "Jil’s face",
+            "width": 488,
+            "height": 484,
+            "kind": "Sketch",
+            "caption": "Facial study in graphite, generated from the supplied close-up."
+          }
+        ]
+      },
+      {
+        "title": "A chase in twelve shots",
+        "items": [
+          {
+            "src": "miniatures/jil/decoupage-poursuite.jpg",
+            "full": "jil/decoupage-poursuite.jpg",
+            "alt": "Twelve frames of the chase, from a glance in the mirror to the car’s jump.",
+            "title": "A chase in twelve shots",
+            "width": 1086,
+            "height": 724,
+            "kind": "Reference image",
+            "caption": "Storyboard"
+          },
+          {
+            "src": "miniatures/croquis/jil-geste.jpg",
+            "full": "croquis/jil-geste.jpg",
+            "alt": "Three-quarter view of Jil in a leather jacket with her hands on the wheel.",
+            "title": "Hands on the wheel",
+            "width": 488,
+            "height": 484,
+            "kind": "Sketch",
+            "caption": "Posture, graphite study generated from the chase storyboard."
+          }
+        ]
+      },
+      {
+        "title": "The Trans Am on set",
+        "items": [
+          {
+            "src": "miniatures/jil/equipe-tournage.jpg",
+            "full": "jil/equipe-tournage.jpg",
+            "alt": "Rear view of the car against lights, a crane and the New York skyline.",
+            "title": "The Trans Am on set",
+            "width": 1086,
+            "height": 724,
+            "kind": "Reference image",
+            "caption": "Concept image"
+          },
+          {
+            "src": "miniatures/croquis/jil-saut.jpg",
+            "full": "croquis/jil-saut.jpg",
+            "alt": "The black Trans Am flies above a building site with New York behind it.",
+            "title": "The jump from below",
+            "width": 475,
+            "height": 448,
+            "kind": "Sketch",
+            "caption": "Point of view, graphite study generated from the film."
+          }
+        ]
+      },
+      {
+        "title": "Behind the monitors",
+        "items": [
+          {
+            "src": "miniatures/jil/moniteurs.jpg",
+            "full": "jil/moniteurs.jpg",
+            "alt": "A man with headphones around his neck watches the monitors.",
+            "title": "Behind the monitors",
+            "width": 1086,
+            "height": 724,
+            "kind": "Reference image",
+            "caption": "Concept image"
+          },
+          {
+            "src": "miniatures/croquis/jil-profil.jpg",
+            "full": "croquis/jil-profil.jpg",
+            "alt": "The Trans Am in profile, suspended above city buildings.",
+            "title": "The Trans Am above the rooftops",
+            "width": 475,
+            "height": 448,
+            "kind": "Sketch",
+            "caption": "Graphite variation generated for the art book."
+          }
+        ]
+      }
+    ],
+    "variations": [
+      {
+        "title": "Keeping the car in view",
+        "notes": [
+          "Compare a view from the car with a silhouette against the sky.",
+          "Find the angles that separate the car most clearly from the background."
+        ],
+        "items": [
+          {
+            "src": "miniatures/recherches/jil.jpg",
+            "full": "recherches/jil.jpg",
+            "alt": "Graphite sketch. Keeping the car in view.",
+            "title": "Keeping the car in view",
+            "width": 1536,
+            "height": 1024,
+            "kind": "Variation on the theme"
+          },
+          {
+            "src": "miniatures/recherches/jil-plan.jpg",
+            "full": "recherches/jil-plan.jpg",
+            "alt": "Graphite sketch. The Trans Am at the centre of the set.",
+            "title": "The Trans Am at the centre of the set",
+            "width": 1350,
+            "height": 900,
+            "kind": "Preliminary study"
+          }
+        ],
+        "reference": {
+          "sheet": 3,
+          "title": "The Trans Am on set"
+        }
+      }
+    ]
+  },
+  "1195592669": {
+    "studies": [
+      {
+        "title": "Driving the rover",
+        "items": [
+          {
+            "src": "miniatures/photogrammes/truc-de-fou-rover/pilote-lunaire.jpg",
+            "full": "photogrammes/truc-de-fou-rover/pilote-lunaire.jpg",
+            "alt": "The driver in a white spacesuit beside the rover on the lunar surface.",
+            "title": "Driving the rover",
+            "width": 1440,
+            "height": 810,
+            "kind": "Reference image",
+            "caption": "Film still"
+          },
+          {
+            "src": "miniatures/croquis/truc-de-fou-rover-roues.jpg",
+            "full": "croquis/truc-de-fou-rover-roues.jpg",
+            "alt": "Rear view of the rover trailing clouds of lunar dust.",
+            "title": "Wheels in the dust",
+            "width": 475,
+            "height": 452,
+            "kind": "Sketch",
+            "caption": "Rover movement, graphite study generated from the film."
+          }
+        ]
+      },
+      {
+        "title": "The reflection in the visor",
+        "items": [
+          {
+            "src": "miniatures/photogrammes/truc-de-fou-rover/reflet-visiere.jpg",
+            "full": "photogrammes/truc-de-fou-rover/reflet-visiere.jpg",
+            "alt": "Close-up of the rover reflected in the astronaut’s glossy visor.",
+            "title": "The reflection in the visor",
+            "width": 1440,
+            "height": 810,
+            "kind": "Reference image",
+            "caption": "Film still"
+          },
+          {
+            "src": "miniatures/croquis/truc-de-fou-rover-echelle.jpg",
+            "full": "croquis/truc-de-fou-rover-echelle.jpg",
+            "alt": "The tiny rover in a vast landscape beneath a black sky.",
+            "title": "The rover on the horizon",
+            "width": 475,
+            "height": 452,
+            "kind": "Sketch",
+            "caption": "Scale change, graphite study generated from the film."
+          }
+        ]
+      },
+      {
+        "title": "A can on the Moon",
+        "items": [
+          {
+            "src": "miniatures/photogrammes/truc-de-fou-rover/canette-lune.jpg",
+            "full": "photogrammes/truc-de-fou-rover/canette-lune.jpg",
+            "alt": "The can stands in lunar dust with a shaft of light across the terrain.",
+            "title": "A can on the Moon",
+            "width": 1440,
+            "height": 810,
+            "kind": "Reference image",
+            "caption": "Film still"
+          },
+          {
+            "src": "miniatures/croquis/truc-de-fou-rover-canette.jpg",
+            "full": "croquis/truc-de-fou-rover-canette.jpg",
+            "alt": "Sketch of a Truc de Fou can on the lunar surface, the rover surrounded by dust.",
+            "title": "Lunar product study",
+            "width": 1672,
+            "height": 941,
+            "kind": "Sketch",
+            "caption": "The product and its shadow, graphite study generated from the still."
+          }
+        ]
+      }
+    ],
+    "variations": [
+      {
+        "title": "A can on a lunar scale",
+        "notes": [
+          "Compare two positions for the can against the horizon.",
+          "Test the apparent size of the rover and texture of the ground around the product."
+        ],
+        "items": [
+          {
+            "src": "miniatures/recherches/rover-canette.jpg",
+            "full": "recherches/rover-canette.jpg",
+            "alt": "Graphite sketch. A can on a lunar scale.",
+            "title": "A can on a lunar scale",
+            "width": 1536,
+            "height": 1024,
+            "kind": "Variation on the theme"
+          },
+          {
+            "src": "miniatures/croquis/truc-de-fou-rover-canette.jpg",
+            "full": "croquis/truc-de-fou-rover-canette.jpg",
+            "alt": "Sketch of a Truc de Fou can on the lunar surface, the rover surrounded by dust.",
+            "title": "Lunar product study",
+            "width": 1672,
+            "height": 941,
+            "kind": "Preliminary study"
+          }
+        ],
+        "reference": {
+          "sheet": 3,
+          "title": "A can on the Moon"
+        }
+      }
+    ]
+  },
+  "1212243448": {
+    "studies": [
+      {
+        "title": "The online date",
+        "items": [
+          {
+            "src": "miniatures/photogrammes/rencontres-d-exception/portrait-femme.jpg",
+            "full": "photogrammes/rencontres-d-exception/portrait-femme.jpg",
+            "alt": "A woman speaks from a bright room.",
+            "title": "The online date",
+            "width": 1440,
+            "height": 810,
+            "kind": "Reference image",
+            "caption": "Film still"
+          },
+          {
+            "src": "miniatures/croquis/rencontres-d-exception-gestes.jpg",
+            "full": "croquis/rencontres-d-exception-gestes.jpg",
+            "alt": "A woman with her hair tied back looks down at her phone.",
+            "title": "Eyes on the screen",
+            "width": 475,
+            "height": 480,
+            "kind": "Sketch",
+            "caption": "Gaze, graphite study generated from the character in the film."
+          }
+        ]
+      },
+      {
+        "title": "Portrait at the window",
+        "items": [
+          {
+            "src": "miniatures/photogrammes/rencontres-d-exception/portrait-homme.jpg",
+            "full": "photogrammes/rencontres-d-exception/portrait-homme.jpg",
+            "alt": "A grey-haired man with glasses speaks to the camera.",
+            "title": "Portrait at the window",
+            "width": 1440,
+            "height": 810,
+            "kind": "Reference image",
+            "caption": "Film still"
+          },
+          {
+            "src": "miniatures/croquis/rencontres-d-exception-terrasse.jpg",
+            "full": "croquis/rencontres-d-exception-terrasse.jpg",
+            "alt": "The same woman in a jacket with a phone and cup on a café terrace.",
+            "title": "Alone on the terrace",
+            "width": 475,
+            "height": 480,
+            "kind": "Sketch",
+            "caption": "Character blocking, graphite study generated from the film."
+          }
+        ]
+      },
+      {
+        "title": "The evening they meet",
+        "items": [
+          {
+            "src": "miniatures/photogrammes/rencontres-d-exception/rencontre.jpg",
+            "full": "photogrammes/rencontres-d-exception/rencontre.jpg",
+            "alt": "The couple face each other beneath draped fabric in the evening light.",
+            "title": "The evening they meet",
+            "width": 1440,
+            "height": 810,
+            "kind": "Reference image",
+            "caption": "Film still"
+          },
+          {
+            "src": "miniatures/croquis/rencontres-d-exception-soir.jpg",
+            "full": "croquis/rencontres-d-exception-soir.jpg",
+            "alt": "Sketch of two people meeting on a lantern-lit terrace above Paris.",
+            "title": "The encounter in graphite",
+            "width": 1672,
+            "height": 941,
+            "kind": "Sketch",
+            "caption": "Framing and evening light, graphite study generated from the still."
+          }
+        ]
+      }
+    ],
+    "variations": [
+      {
+        "title": "A gesture before the first word",
+        "notes": [
+          "Vary the distance between hands, cup and eyelines.",
+          "Use a lamp and an empty chair to test the depth of the terrace."
+        ],
+        "items": [
+          {
+            "src": "miniatures/recherches/rencontres-d-exception.jpg",
+            "full": "recherches/rencontres-d-exception.jpg",
+            "alt": "Graphite sketch. A gesture before the first word.",
+            "title": "A gesture before the first word",
+            "width": 1536,
+            "height": 1024,
+            "kind": "Variation on the theme"
+          },
+          {
+            "src": "miniatures/croquis/rencontres-d-exception-soir.jpg",
+            "full": "croquis/rencontres-d-exception-soir.jpg",
+            "alt": "Sketch of two people meeting on a lantern-lit terrace above Paris.",
+            "title": "The encounter in graphite",
+            "width": 1672,
+            "height": 941,
+            "kind": "Preliminary study"
+          }
+        ],
+        "reference": {
+          "sheet": 3,
+          "title": "The evening they meet"
+        }
+      }
+    ]
+  },
+  "1244693830": {
+    "studies": [
+      {
+        "title": "Saturnin and the interpreter",
+        "items": [
+          {
+            "src": "miniatures/saturnin/canard-barre.jpg",
+            "full": "saturnin/canard-barre.jpg",
+            "alt": "The duck grips the stand beside a man taking notes.",
+            "title": "Saturnin and the interpreter",
+            "width": 1182,
+            "height": 665,
+            "kind": "Reference image",
+            "caption": "Frame from the sequence"
+          },
+          {
+            "src": "miniatures/croquis/saturnin-groland-barre.jpg",
+            "full": "croquis/saturnin-groland-barre.jpg",
+            "alt": "The man with the notebook faces the judge beside Saturnin.",
+            "title": "Eyelines at the stand",
+            "width": 477,
+            "height": 483,
+            "kind": "Sketch",
+            "caption": "Character blocking, graphite study generated from the supplied image."
+          }
+        ]
+      },
+      {
+        "title": "Courtroom camera angles",
+        "items": [
+          {
+            "src": "miniatures/saturnin/axes-tribunal.jpg",
+            "full": "saturnin/axes-tribunal.jpg",
+            "alt": "Courtroom layout, wide view and camera positions A to G.",
+            "title": "Courtroom camera angles",
+            "width": 1024,
+            "height": 768,
+            "kind": "Reference image",
+            "caption": "Concept sheet"
+          },
+          {
+            "src": "miniatures/saturnin/tribunal-vide.jpg",
+            "full": "saturnin/tribunal-vide.jpg",
+            "alt": "An empty courtroom with wood panelling and daylight through the windows.",
+            "title": "The empty courtroom",
+            "width": 1182,
+            "height": 665,
+            "kind": "Reference image",
+            "caption": "Set"
+          }
+        ]
+      },
+      {
+        "title": "The court in session",
+        "items": [
+          {
+            "src": "miniatures/saturnin/tribunal-audience.jpg",
+            "full": "saturnin/tribunal-audience.jpg",
+            "alt": "View from the public gallery with the duck on the stand.",
+            "title": "The court in session",
+            "width": 1182,
+            "height": 665,
+            "kind": "Reference image",
+            "caption": "Overall composition"
+          },
+          {
+            "src": "miniatures/saturnin/groland-medaillon.jpg",
+            "full": "saturnin/groland-medaillon.jpg",
+            "alt": "An oval portrait set into the courtroom panelling.",
+            "title": "The medallion",
+            "width": 384,
+            "height": 244,
+            "kind": "Reference image",
+            "caption": "Set detail"
+          }
+        ]
+      },
+      {
+        "title": "The gavel",
+        "items": [
+          {
+            "src": "miniatures/saturnin/president-maillet.jpg",
+            "full": "saturnin/president-maillet.jpg",
+            "alt": "The judge raises the gavel above the bench.",
+            "title": "The gavel",
+            "width": 1182,
+            "height": 665,
+            "kind": "Reference image",
+            "caption": "Gesture"
+          },
+          {
+            "src": "miniatures/croquis/saturnin-groland-maillet.jpg",
+            "full": "croquis/saturnin-groland-maillet.jpg",
+            "alt": "Sketch of the judge behind the bench, gavel raised.",
+            "title": "The judge with the gavel",
+            "width": 1672,
+            "height": 941,
+            "kind": "Sketch",
+            "caption": "The judge’s gesture, graphite study generated from the supplied image."
+          }
+        ]
+      },
+      {
+        "title": "Saturnin as an adult",
+        "items": [
+          {
+            "src": "miniatures/saturnin/saturnin-adulte.jpg",
+            "full": "saturnin/saturnin-adulte.jpg",
+            "alt": "Black-and-white Muscovy duck with studies of feathers, bill and eye.",
+            "title": "Saturnin as an adult",
+            "width": 1182,
+            "height": 665,
+            "kind": "Reference image",
+            "caption": "Character design sheet"
+          },
+          {
+            "src": "miniatures/croquis/saturnin-groland-profil.jpg",
+            "full": "croquis/saturnin-groland-profil.jpg",
+            "alt": "Graphite drawing of a black-and-white Muscovy duck with caruncles and mottled plumage.",
+            "title": "Adult Saturnin in profile",
+            "width": 478,
+            "height": 483,
+            "kind": "Sketch",
+            "caption": "Silhouette and plumage, graphite study generated from the character sheet."
+          }
+        ]
+      },
+      {
+        "title": "Saturnin as a duckling",
+        "items": [
+          {
+            "src": "miniatures/saturnin/saturnin-caneton.jpg",
+            "full": "saturnin/saturnin-caneton.jpg",
+            "alt": "Yellow duckling with close-ups of the down, pink bill and eye.",
+            "title": "Saturnin as a duckling",
+            "width": 1086,
+            "height": 724,
+            "kind": "Reference image",
+            "caption": "Character design sheet"
+          },
+          {
+            "src": "miniatures/croquis/saturnin-groland-duvet.jpg",
+            "full": "croquis/saturnin-groland-duvet.jpg",
+            "alt": "Pencil study of the yellow duckling with one foot lifted.",
+            "title": "The first step",
+            "width": 488,
+            "height": 484,
+            "kind": "Sketch",
+            "caption": "Footing and down, graphite study generated from the duckling sheet."
+          }
+        ]
+      },
+      {
+        "title": "Saturnin on the stand",
+        "items": [
+          {
+            "src": "miniatures/saturnin/canard-profil.jpg",
+            "full": "saturnin/canard-profil.jpg",
+            "alt": "The duck and the man in a suit face the judge, seen from behind.",
+            "title": "Saturnin on the stand",
+            "width": 1182,
+            "height": 665,
+            "kind": "Reference image",
+            "caption": "Frame from the sequence"
+          },
+          {
+            "src": "miniatures/croquis/saturnin-groland-canard-barre.jpg",
+            "full": "croquis/saturnin-groland-canard-barre.jpg",
+            "alt": "Sketch of Saturnin in profile on the stand in front of the judge.",
+            "title": "Study of Saturnin on the stand",
+            "width": 1672,
+            "height": 941,
+            "kind": "Sketch",
+            "caption": "Framing the hearing, graphite study generated from the supplied image."
+          }
+        ]
+      },
+      {
+        "title": "The judge and his neckband",
+        "items": [
+          {
+            "src": "miniatures/croquis/saturnin-groland-president.jpg",
+            "full": "croquis/saturnin-groland-president.jpg",
+            "alt": "Drawing of the bald judge with a moustache, round glasses and a pleated neckband.",
+            "title": "The judge and his neckband",
+            "width": 488,
+            "height": 484,
+            "kind": "Sketch",
+            "caption": "Face and costume, graphite study generated from the character sheet."
+          }
+        ]
+      }
+    ],
+    "variations": [
+      {
+        "title": "A duck-sized witness stand",
+        "notes": [
+          "Compare Saturnin’s height with the interpreter and the judge’s bench.",
+          "Check the eyelines and how clearly the varnished wood shows behind the figures."
+        ],
+        "items": [
+          {
+            "src": "miniatures/recherches/saturnin-groland.jpg",
+            "full": "recherches/saturnin-groland.jpg",
+            "alt": "Graphite sketch. A duck-sized witness stand.",
+            "title": "A duck-sized witness stand",
+            "width": 1536,
+            "height": 1024,
+            "kind": "Variation on the theme"
+          },
+          {
+            "src": "miniatures/croquis/saturnin-groland-maillet.jpg",
+            "full": "croquis/saturnin-groland-maillet.jpg",
+            "alt": "Sketch of the judge behind the bench, gavel raised.",
+            "title": "The judge with the gavel",
+            "width": 1672,
+            "height": 941,
+            "kind": "Preliminary study"
+          }
+        ],
+        "reference": {
+          "sheet": 4,
+          "title": "The gavel"
+        }
+      }
+    ]
+  },
+  "1172962666": {
+    "studies": [
+      {
+        "title": "Reaching for the glasses",
+        "items": [
+          {
+            "src": "miniatures/photogrammes/mamie-c-est-la-fete/geste-lunettes.jpg",
+            "full": "photogrammes/mamie-c-est-la-fete/geste-lunettes.jpg",
+            "alt": "Grandma lifts her glasses outside the café.",
+            "title": "Reaching for the glasses",
+            "width": 1440,
+            "height": 810,
+            "kind": "Reference image",
+            "caption": "Film still"
+          },
+          {
+            "src": "miniatures/croquis/mamie-c-est-la-fete-visage.jpg",
+            "full": "croquis/mamie-c-est-la-fete-visage.jpg",
+            "alt": "Grandma smiling in a beret, glasses and cardigan.",
+            "title": "Grandma and her beret",
+            "width": 478,
+            "height": 484,
+            "kind": "Sketch",
+            "caption": "Face and costume, graphite study generated from the film."
+          }
+        ]
+      },
+      {
+        "title": "Grandma faces the camera",
+        "items": [
+          {
+            "src": "miniatures/photogrammes/mamie-c-est-la-fete/mamie-sans-lunettes.jpg",
+            "full": "photogrammes/mamie-c-est-la-fete/mamie-sans-lunettes.jpg",
+            "alt": "Grandma in her green beret outside the village café.",
+            "title": "Grandma faces the camera",
+            "width": 1440,
+            "height": 810,
+            "kind": "Reference image",
+            "caption": "Film still"
+          },
+          {
+            "src": "miniatures/croquis/mamie-c-est-la-fete-silhouette.jpg",
+            "full": "croquis/mamie-c-est-la-fete-silhouette.jpg",
+            "alt": "The same woman seen from the front, hands folded outside the house.",
+            "title": "Grandma outside the house",
+            "width": 477,
+            "height": 484,
+            "kind": "Sketch",
+            "caption": "Posture study, hands folded outside the house."
+          }
+        ]
+      }
+    ],
+    "variations": [
+      {
+        "title": "Three gestures before the party",
+        "notes": [
+          "Study her small hunched frame, the movement of her cap and her toothless smile.",
+          "Echo the folds of the face in the knit of the clothing."
+        ],
+        "items": [
+          {
+            "src": "miniatures/recherches/mamie-variation-v2.jpg",
+            "full": "recherches/mamie-variation-v2.jpg",
+            "alt": "Three studies of Grandma in a knitted cap, hunched on the doorstep, in profile and smiling toothlessly in close-up.",
+            "title": "Three gestures before the party",
+            "width": 1350,
+            "height": 900,
+            "kind": "Variation on the theme"
+          },
+          {
+            "src": "miniatures/recherches/mamie-plan.jpg",
+            "full": "recherches/mamie-plan.jpg",
+            "alt": "Graphite sketch. Grandma in the village.",
+            "title": "Grandma in the village",
+            "width": 1350,
+            "height": 759,
+            "kind": "Preliminary study"
+          }
+        ],
+        "reference": {
+          "sheet": 2,
+          "title": "Grandma faces the camera"
+        }
+      }
+    ]
+  },
+  "1159610980": {
+    "studies": [
+      {
+        "title": "The rider’s gaze",
+        "items": [
+          {
+            "src": "miniatures/photogrammes/ai-akira/vue-frontale.jpg",
+            "full": "photogrammes/ai-akira/vue-frontale.jpg",
+            "alt": "Head-on view of the rider behind the yellow motorbike’s fairing.",
+            "title": "The rider’s gaze",
+            "width": 1440,
+            "height": 810,
+            "kind": "Reference image",
+            "caption": "Film still"
+          },
+          {
+            "src": "miniatures/croquis/ai-akira-regard.jpg",
+            "full": "croquis/ai-akira-regard.jpg",
+            "alt": "The dark-haired rider wears a light collar and rests her hands on the bike.",
+            "title": "The rider’s face",
+            "width": 475,
+            "height": 456,
+            "kind": "Sketch",
+            "caption": "Face and silhouette, graphite study generated from the film."
+          }
+        ]
+      },
+      {
+        "title": "The snow-covered street",
+        "items": [
+          {
+            "src": "miniatures/photogrammes/ai-akira/city-neige.jpg",
+            "full": "photogrammes/ai-akira/city-neige.jpg",
+            "alt": "A yellow motorbike crosses a snowy space in front of tall buildings.",
+            "title": "The snow-covered street",
+            "width": 1440,
+            "height": 810,
+            "kind": "Reference image",
+            "caption": "Film still"
+          },
+          {
+            "src": "miniatures/croquis/ai-akira-moto.jpg",
+            "full": "croquis/ai-akira-moto.jpg",
+            "alt": "The same rider passing the foot of the buildings.",
+            "title": "The bike in the city",
+            "width": 475,
+            "height": 456,
+            "kind": "Sketch",
+            "caption": "Scale and movement, graphite study generated from the film."
+          }
+        ]
+      }
+    ],
+    "variations": [
+      {
+        "title": "Defining the bike against snow",
+        "notes": [
+          "Test the silhouette of the bike with different layers of bodywork.",
+          "Compare fresh snow with the packed tracks left by the tyre."
+        ],
+        "items": [
+          {
+            "src": "miniatures/recherches/ai-akira.jpg",
+            "full": "recherches/ai-akira.jpg",
+            "alt": "Graphite sketch. Defining the bike against snow.",
+            "title": "Defining the bike against snow",
+            "width": 1536,
+            "height": 1024,
+            "kind": "Variation on the theme"
+          },
+          {
+            "src": "miniatures/recherches/akira-plan.jpg",
+            "full": "recherches/akira-plan.jpg",
+            "alt": "Graphite sketch. The bike on the snowy street.",
+            "title": "The bike on the snowy street",
+            "width": 1350,
+            "height": 759,
+            "kind": "Preliminary study"
+          }
+        ],
+        "reference": {
+          "sheet": 2,
+          "title": "The snow-covered street"
+        }
+      }
+    ]
+  },
+  "1195592668": {
+    "studies": [
+      {
+        "title": "The full composition",
+        "items": [
+          {
+            "src": "miniatures/truc-de-fou-drink/tableau-ensemble.jpg",
+            "full": "truc-de-fou-drink/tableau-ensemble.jpg",
+            "alt": "Characters present the can against a mountain landscape.",
+            "title": "The full composition",
+            "width": 723,
+            "height": 1086,
+            "kind": "Reference image",
+            "caption": "Composition"
+          },
+          {
+            "src": "miniatures/croquis/truc-de-fou-drink-masque.jpg",
+            "full": "croquis/truc-de-fou-drink-masque.jpg",
+            "alt": "Graphite drawing of the figure in overalls and a stitched rabbit mask presenting the can.",
+            "title": "The mask and the can",
+            "width": 610,
+            "height": 610,
+            "kind": "Sketch",
+            "caption": "Seams and grip, graphite study generated from the supplied portrait."
+          }
+        ]
+      },
+      {
+        "title": "The knight",
+        "items": [
+          {
+            "src": "miniatures/truc-de-fou-drink/chevalier.jpg",
+            "full": "truc-de-fou-drink/chevalier.jpg",
+            "alt": "A knight kneeling with a can in hand.",
+            "title": "The knight",
+            "width": 665,
+            "height": 1182,
+            "kind": "Reference image",
+            "caption": "Armour"
+          },
+          {
+            "src": "miniatures/truc-de-fou-drink/navigateur.jpg",
+            "full": "truc-de-fou-drink/navigateur.jpg",
+            "alt": "A man holds the can in front of his yacht’s wheel.",
+            "title": "The navigator",
+            "width": 665,
+            "height": 1182,
+            "kind": "Reference image",
+            "caption": "Character"
+          }
+        ]
+      },
+      {
+        "title": "The astronaut",
+        "items": [
+          {
+            "src": "miniatures/truc-de-fou-drink/astronaute-canette.jpg",
+            "full": "truc-de-fou-drink/astronaute-canette.jpg",
+            "alt": "An astronaut in red presents the can in a white corridor.",
+            "title": "The astronaut",
+            "width": 665,
+            "height": 1182,
+            "kind": "Reference image",
+            "caption": "Costume"
+          },
+          {
+            "src": "miniatures/croquis/truc-de-fou-drink-astronaute.jpg",
+            "full": "croquis/truc-de-fou-drink-astronaute.jpg",
+            "alt": "The astronaut holds a can in front of the helmet and chest unit.",
+            "title": "The astronaut’s gesture",
+            "width": 614,
+            "height": 614,
+            "kind": "Sketch",
+            "caption": "Costume and grip, graphite study generated from the supplied image."
+          }
+        ]
+      },
+      {
+        "title": "The rabbit mask",
+        "items": [
+          {
+            "src": "miniatures/truc-de-fou-drink/lapin-canette.jpg",
+            "full": "truc-de-fou-drink/lapin-canette.jpg",
+            "alt": "A figure in overalls and a stitched mask on an abandoned site.",
+            "title": "The rabbit mask",
+            "width": 665,
+            "height": 1182,
+            "kind": "Reference image",
+            "caption": "Costume"
+          },
+          {
+            "src": "miniatures/truc-de-fou-drink/clin-d-oeil.jpg",
+            "full": "truc-de-fou-drink/clin-d-oeil.jpg",
+            "alt": "A face contorted into an exaggerated wink next to the can.",
+            "title": "The wink",
+            "width": 665,
+            "height": 1182,
+            "kind": "Reference image",
+            "caption": "Character"
+          }
+        ]
+      },
+      {
+        "title": "The photojournalist",
+        "items": [
+          {
+            "src": "miniatures/truc-de-fou-drink/reporter.jpg",
+            "full": "truc-de-fou-drink/reporter.jpg",
+            "alt": "A photojournalist crouches with his camera in a ruined street.",
+            "title": "The photojournalist",
+            "width": 665,
+            "height": 1182,
+            "kind": "Reference image",
+            "caption": "Character"
+          },
+          {
+            "src": "miniatures/truc-de-fou-drink/sur-le-toit.jpg",
+            "full": "truc-de-fou-drink/sur-le-toit.jpg",
+            "alt": "Portrait of a woman with short hair against city buildings.",
+            "title": "On the roof",
+            "width": 665,
+            "height": 1182,
+            "kind": "Reference image",
+            "caption": "Character"
+          }
+        ]
+      },
+      {
+        "title": "In the dark workshop",
+        "items": [
+          {
+            "src": "miniatures/truc-de-fou-drink/atelier.jpg",
+            "full": "truc-de-fou-drink/atelier.jpg",
+            "alt": "A man covered in soot raises a can in front of industrial machinery.",
+            "title": "In the dark workshop",
+            "width": 325,
+            "height": 580,
+            "kind": "Reference image",
+            "caption": "Texture"
+          }
+        ]
+      }
+    ],
+    "variations": [
+      {
+        "title": "The canvas mask",
+        "notes": [
+          "Compare the mask in profile, head-on and in three-quarter view.",
+          "Study the canvas layers and ear fastening, then check how they appear in close-up."
+        ],
+        "items": [
+          {
+            "src": "miniatures/recherches/drink.jpg",
+            "full": "recherches/drink.jpg",
+            "alt": "Graphite sketch. The canvas mask.",
+            "title": "The canvas mask",
+            "width": 1536,
+            "height": 1024,
+            "kind": "Variation on the theme"
+          },
+          {
+            "src": "miniatures/croquis/truc-de-fou-drink-astronaute.jpg",
+            "full": "croquis/truc-de-fou-drink-astronaute.jpg",
+            "alt": "The astronaut holds a can in front of the helmet and chest unit.",
+            "title": "The astronaut’s gesture",
+            "width": 614,
+            "height": 614,
+            "kind": "Preliminary study"
+          }
+        ],
+        "reference": {
+          "sheet": 3,
+          "title": "The astronaut"
+        }
+      }
+    ]
+  },
+  "1176114048": {
+    "studies": [
+      {
+        "title": "The sweep of the kimono",
+        "items": [
+          {
+            "src": "miniatures/photogrammes/spring-2026/kimono-mouvement.jpg",
+            "full": "photogrammes/spring-2026/kimono-mouvement.jpg",
+            "alt": "A woman in a blue kimono rides under cherry blossom with one arm raised.",
+            "title": "The sweep of the kimono",
+            "width": 606,
+            "height": 1080,
+            "kind": "Reference image",
+            "caption": "Film still"
+          },
+          {
+            "src": "miniatures/croquis/spring-2026-equilibre.jpg",
+            "full": "croquis/spring-2026-equilibre.jpg",
+            "alt": "The woman in a kimono balances on the board, arm raised beneath flowering branches.",
+            "title": "Balance on the board",
+            "width": 614,
+            "height": 614,
+            "kind": "Sketch",
+            "caption": "Pose and drapery, graphite study generated from the still."
+          }
+        ]
+      },
+      {
+        "title": "The kimono and the board",
+        "items": [
+          {
+            "src": "miniatures/photogrammes/spring-2026/planche-ride.jpg",
+            "full": "photogrammes/spring-2026/planche-ride.jpg",
+            "alt": "The kimono sweeps above the longboard on the path.",
+            "title": "The kimono and the board",
+            "width": 606,
+            "height": 1080,
+            "kind": "Reference image",
+            "caption": "Film still"
+          },
+          {
+            "src": "miniatures/croquis/spring-2026-coiffe.jpg",
+            "full": "croquis/spring-2026-coiffe.jpg",
+            "alt": "Drawn portrait of the woman in a kimono, with intricate web-like headwear and makeup.",
+            "title": "The headdress",
+            "width": 476,
+            "height": 473,
+            "kind": "Sketch",
+            "caption": "Face and accessory, graphite study generated from the character in the film."
+          }
+        ]
+      }
+    ],
+    "variations": [
+      {
+        "title": "Tracing movement in the fabric",
+        "notes": [
+          "Study the movement of the sleeves from three angles.",
+          "Compare the rider’s balance with the movement of the cloth."
+        ],
+        "items": [
+          {
+            "src": "miniatures/recherches/spring-variation.jpg",
+            "full": "recherches/spring-variation.jpg",
+            "alt": "Graphite sketch. Tracing movement in the fabric.",
+            "title": "Tracing movement in the fabric",
+            "width": 1350,
+            "height": 900,
+            "kind": "Variation on the theme"
+          },
+          {
+            "src": "miniatures/recherches/spring-plan.jpg",
+            "full": "recherches/spring-plan.jpg",
+            "alt": "Graphite sketch. The kimono and the board.",
+            "title": "The kimono and the board",
+            "width": 757,
+            "height": 1350,
+            "kind": "Preliminary study"
+          }
+        ],
+        "reference": {
+          "sheet": 2,
+          "title": "The kimono and the board"
+        }
+      }
+    ]
+  },
+  "1176641273": {
+    "studies": [
+      {
+        "title": "The canvas mask",
+        "items": [
+          {
+            "src": "miniatures/puma-rabbits/masque-toile.jpg",
+            "full": "puma-rabbits/masque-toile.jpg",
+            "alt": "A figure in overalls and a canvas mask folds their arms behind the handlebars.",
+            "title": "The canvas mask",
+            "width": 662,
+            "height": 1186,
+            "kind": "Reference image",
+            "caption": "Character exploration"
+          },
+          {
+            "src": "miniatures/croquis/puma-rabbits-coutures.jpg",
+            "full": "croquis/puma-rabbits-coutures.jpg",
+            "alt": "Drawing of a stitched canvas mask with long ears and whiskers.",
+            "title": "Mask stitching",
+            "width": 488,
+            "height": 484,
+            "kind": "Sketch",
+            "caption": "Texture study in graphite, generated from the costume reference."
+          }
+        ]
+      },
+      {
+        "title": "The leather mask",
+        "items": [
+          {
+            "src": "miniatures/puma-rabbits/masque-cuir.jpg",
+            "full": "puma-rabbits/masque-cuir.jpg",
+            "alt": "A blond figure in a brown stitched mask with long ears.",
+            "title": "The leather mask",
+            "width": 662,
+            "height": 1186,
+            "kind": "Reference image",
+            "caption": "Character exploration"
+          },
+          {
+            "src": "miniatures/croquis/puma-rabbits-profil.jpg",
+            "full": "croquis/puma-rabbits-profil.jpg",
+            "alt": "Drawing of a masked figure in overalls behind the handlebars.",
+            "title": "The masked rider",
+            "width": 488,
+            "height": 484,
+            "kind": "Sketch",
+            "caption": "Silhouette in graphite, generated from the character reference."
+          }
+        ]
+      },
+      {
+        "title": "The pale mask",
+        "items": [
+          {
+            "src": "miniatures/puma-rabbits/masque-clair.jpg",
+            "full": "puma-rabbits/masque-clair.jpg",
+            "alt": "Head-on view of the pale-masked cyclist in a derelict lot.",
+            "title": "The pale mask",
+            "width": 662,
+            "height": 1186,
+            "kind": "Reference image",
+            "caption": "Character exploration"
+          }
+        ]
+      }
+    ],
+    "variations": [
+      {
+        "title": "Traces of the setting on the bike",
+        "notes": [
+          "Test the frame in profile and from a low angle.",
+          "Distinguish worn rubber, rusty metal and the patched saddle in close-up."
+        ],
+        "items": [
+          {
+            "src": "miniatures/recherches/puma-rabbits.jpg",
+            "full": "recherches/puma-rabbits.jpg",
+            "alt": "Graphite sketch. Traces of the setting on the bike.",
+            "title": "Traces of the setting on the bike",
+            "width": 1536,
+            "height": 1024,
+            "kind": "Variation on the theme"
+          },
+          {
+            "src": "miniatures/recherches/puma-plan.jpg",
+            "full": "recherches/puma-plan.jpg",
+            "alt": "Graphite sketch. Leather mask portrait.",
+            "title": "Leather mask portrait",
+            "width": 964,
+            "height": 1350,
+            "kind": "Preliminary study"
+          }
+        ],
+        "reference": {
+          "sheet": 2,
+          "title": "The leather mask"
+        }
+      }
+    ]
+  },
+  "1176271004": {
+    "studies": [
+      {
+        "title": "The white sunglasses",
+        "items": [
+          {
+            "src": "miniatures/photogrammes/mamie-cannes/lunettes-blanches.jpg",
+            "full": "photogrammes/mamie-cannes/lunettes-blanches.jpg",
+            "alt": "Grandma in Cannes wearing her beret, white sunglasses and leopard-print coat.",
+            "title": "The white sunglasses",
+            "width": 606,
+            "height": 1080,
+            "kind": "Reference image",
+            "caption": "Film still"
+          },
+          {
+            "src": "miniatures/croquis/mamie-cannes-visage.jpg",
+            "full": "croquis/mamie-cannes-visage.jpg",
+            "alt": "Grandma in white sunglasses, a dark beret and a leopard-print coat.",
+            "title": "Grandma in profile",
+            "width": 614,
+            "height": 614,
+            "kind": "Sketch",
+            "caption": "Face and texture, graphite study generated from the still."
+          }
+        ]
+      },
+      {
+        "title": "On the steps",
+        "items": [
+          {
+            "src": "miniatures/photogrammes/mamie-cannes/marches-de-cannes.jpg",
+            "full": "photogrammes/mamie-cannes/marches-de-cannes.jpg",
+            "alt": "Grandma turns on the red carpet in front of photographers.",
+            "title": "On the steps",
+            "width": 606,
+            "height": 1080,
+            "kind": "Reference image",
+            "caption": "Film still"
+          },
+          {
+            "src": "miniatures/croquis/mamie-cannes-silhouette.jpg",
+            "full": "croquis/mamie-cannes-silhouette.jpg",
+            "alt": "Grandma poses above the photographers on the festival steps.",
+            "title": "A figure on the steps",
+            "width": 614,
+            "height": 614,
+            "kind": "Sketch",
+            "caption": "Silhouette and point of view, graphite study generated from the still."
+          }
+        ]
+      }
+    ],
+    "variations": [
+      {
+        "title": "The pose, the sunglasses and the scarf",
+        "notes": [
+          "Try frame shapes that stand out at a distance.",
+          "Compare the folds in the scarf as she crosses the carpet."
+        ],
+        "items": [
+          {
+            "src": "miniatures/recherches/cannes-variation.jpg",
+            "full": "recherches/cannes-variation.jpg",
+            "alt": "Graphite sketch. The pose, the sunglasses and the scarf.",
+            "title": "The pose, the sunglasses and the scarf",
+            "width": 1350,
+            "height": 900,
+            "kind": "Variation on the theme"
+          },
+          {
+            "src": "miniatures/croquis/mamie-cannes-silhouette.jpg",
+            "full": "croquis/mamie-cannes-silhouette.jpg",
+            "alt": "Grandma poses above the photographers on the festival steps.",
+            "title": "A figure on the steps",
+            "width": 614,
+            "height": 614,
+            "kind": "Preliminary study"
+          }
+        ],
+        "reference": {
+          "sheet": 2,
+          "title": "On the steps"
+        }
+      }
+    ]
+  },
+  "1176114060": {
+    "studies": [
+      {
+        "title": "Two grandfathers underwater",
+        "items": [
+          {
+            "src": "miniatures/photogrammes/papys-brindillette/les-papys.jpg",
+            "full": "photogrammes/papys-brindillette/les-papys.jpg",
+            "alt": "Two men on the seabed sit on either side of a small table.",
+            "title": "Two grandfathers underwater",
+            "width": 606,
+            "height": 1080,
+            "kind": "Reference image",
+            "caption": "Film still"
+          },
+          {
+            "src": "miniatures/croquis/papys-brindillette-table.jpg",
+            "full": "croquis/papys-brindillette-table.jpg",
+            "alt": "Two elderly men in caps sit across a table from one another underwater.",
+            "title": "The men in a shaft of light",
+            "width": 614,
+            "height": 614,
+            "kind": "Sketch",
+            "caption": "Blocking and lighting, graphite study generated from the still."
+          }
+        ]
+      },
+      {
+        "title": "The Brindillette bottle",
+        "items": [
+          {
+            "src": "miniatures/photogrammes/papys-brindillette/bouteille-brindillette.jpg",
+            "full": "photogrammes/papys-brindillette/bouteille-brindillette.jpg",
+            "alt": "A blue glass bottle on a wooden worktop.",
+            "title": "The Brindillette bottle",
+            "width": 606,
+            "height": 1080,
+            "kind": "Reference image",
+            "caption": "Film still"
+          },
+          {
+            "src": "miniatures/croquis/papys-brindillette-verre.jpg",
+            "full": "croquis/papys-brindillette-verre.jpg",
+            "alt": "A square bottle and stopper on a table, both men reflected in the glass.",
+            "title": "Reflections on the bottle",
+            "width": 614,
+            "height": 614,
+            "kind": "Sketch",
+            "caption": "Glass study in graphite, generated from the still."
+          }
+        ]
+      }
+    ],
+    "variations": [
+      {
+        "title": "An underwater card game",
+        "notes": [
+          "Check how clearly the cards read with bubbles in front or behind them.",
+          "Study how rippling reflections travel through the glass and across the tabletop."
+        ],
+        "items": [
+          {
+            "src": "miniatures/recherches/papys-brindillette.jpg",
+            "full": "recherches/papys-brindillette.jpg",
+            "alt": "Graphite sketch. An underwater card game.",
+            "title": "An underwater card game",
+            "width": 1536,
+            "height": 1024,
+            "kind": "Variation on the theme"
+          },
+          {
+            "src": "miniatures/croquis/papys-brindillette-verre.jpg",
+            "full": "croquis/papys-brindillette-verre.jpg",
+            "alt": "A square bottle and stopper on a table, both men reflected in the glass.",
+            "title": "Reflections on the bottle",
+            "width": 614,
+            "height": 614,
+            "kind": "Preliminary study"
+          }
+        ],
+        "reference": {
+          "sheet": 2,
+          "title": "The Brindillette bottle"
+        }
+      }
+    ]
+  }
+}

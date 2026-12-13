@@ -1,8 +1,11 @@
-const priceFormat = new Intl.NumberFormat('fr-FR');
+const priceFormat = new Intl.NumberFormat(document.documentElement.lang);
 for (const price of document.querySelectorAll('.sp-price')) {
-  const digits = price.firstChild;
+  const digits = [...price.childNodes].find(node =>
+    node.nodeType === Node.TEXT_NODE && /[0-9]/.test(node.data)
+  );
+  if (!digits) continue;
   const original = digits.textContent;
-  const amount = Number(original.replace(/\s/g, ''));
+  const amount = Number(original.replace(/[\s,]/g, ''));
   const card = price.closest('.sp-card, .sp-monthly') || price.parentElement;
   let frame;
   function resetPrice() {

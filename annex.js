@@ -1,7 +1,8 @@
 import './menu-press.js';
 import { prepareFilmReveal } from './film-reveal.js?v=104';
-import './workflow-prices.js?v=125';
-import './theme.js?v=61';
+import './workflow-prices.js?v=164';
+import './theme.js?v=164';
+const menuCloseLabel = document.documentElement.lang === 'en' ? 'Close' : 'Fermer';
 import { reflowFilmCards } from './editorial-motion.js?v=2';
 
 const menu = document.querySelector('.menu-toggle');
@@ -9,7 +10,7 @@ const nav = document.querySelector('#navigation');
 function toggleMenu(open) {
   nav.classList.toggle('is-open', open);
   menu.setAttribute('aria-expanded', String(open));
-  menu.textContent = open ? 'Fermer' : 'Menu';
+  menu.textContent = open ? menuCloseLabel : 'Menu';
 }
 menu.addEventListener('click', () => toggleMenu(menu.getAttribute('aria-expanded') !== 'true'));
 document.addEventListener('keydown', event => {
@@ -42,7 +43,8 @@ for (const toolbar of document.querySelectorAll('[data-filter-target]')) {
       const url = new URL(location.href);
       if (button.dataset.filter === 'all') url.searchParams.delete('categorie');
       else url.searchParams.set('categorie', button.dataset.filter);
-      history.replaceState(history.state, '', url);
+      try { history.replaceState(history.state, '', url); } catch { /* Local file preview. */ }
+      window.dispatchEvent(new Event('synaptik-category-change'));
     } else apply();
   });
   const requested = isCatalogue ? new URLSearchParams(location.search).get('categorie') : null;

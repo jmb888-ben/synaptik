@@ -1,6 +1,7 @@
 import './menu-press.js?v=137';
 import { prepareFilmReveal } from './film-reveal.js?v=104';
-import './theme.js?v=77';
+import './theme.js?v=164';
+const menuCloseLabel = document.documentElement.lang === 'en' ? 'Close' : 'Fermer';
 import { triggerWater, setWaterPaused } from './water.js?v=139';
 
 const navigation = document.querySelector('#navigation');
@@ -8,7 +9,7 @@ const menuToggle = document.querySelector('.menu-toggle');
 menuToggle.addEventListener('click', () => {
   const open = menuToggle.getAttribute('aria-expanded') !== 'true';
   menuToggle.setAttribute('aria-expanded', String(open));
-  menuToggle.textContent = open ? 'Fermer' : 'Menu';
+  menuToggle.textContent = open ? menuCloseLabel : 'Menu';
   navigation.classList.toggle('is-open', open);
 });
 navigation.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
@@ -88,8 +89,17 @@ function filterFilms(filter) {
   count.textContent = n + (n === 1 ? ' film' : ' films');
   if (currentPlayer?.frame.closest('[hidden]')) stopPlayer();
 }
-filters.forEach(button => button.addEventListener('click', () => filterFilms(button.dataset.filter)));
-filterFilms('all');
+filters.forEach(button => button.addEventListener('click', () => {
+  const category = button.dataset.filter;
+  filterFilms(category);
+  const target = new URL(location.href);
+  if (category === 'all') target.searchParams.delete('categorie');
+  else target.searchParams.set('categorie', category);
+  try { history.replaceState(history.state, '', target); } catch { /* Local file preview. */ }
+  window.dispatchEvent(new Event('synaptik-category-change'));
+}));
+const requestedFilter = new URLSearchParams(location.search).get('categorie');
+filterFilms(filters.some(button => button.dataset.filter === requestedFilter) ? requestedFilter : 'all');
 
 document.querySelectorAll('[data-play]').forEach(link => {
   link.addEventListener('click', event => {

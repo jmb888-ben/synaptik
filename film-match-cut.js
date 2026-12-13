@@ -1,5 +1,5 @@
 (() => {
-  const filmPage = /^\/films\/[^/]+\/$/;
+  const filmPage = /^\/(?:en\/)?films\/[^/]+\/$/;
   const key = 'synaptik-film-match-cut';
 
   function namePoster(poster, transition) {
@@ -17,7 +17,7 @@
       const destination = new URL(activation.entry.url);
       if (destination.origin !== location.origin ||
           !filmPage.test(destination.pathname) ||
-          !['/', '/films/'].includes(location.pathname) ||
+          !['/', '/films/', '/en/', '/en/films/'].includes(location.pathname) ||
           activation.navigationType !== 'push') {
         return viewTransition.skipTransition();
       }

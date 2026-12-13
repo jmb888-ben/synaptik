@@ -1,4 +1,4 @@
-import './workflow-prices.js?v=124';
+import './workflow-prices.js?v=164';
 // Use the painted outlines in the current font, including its side bearings.
 // A text range supplies the glyph origin after kerning and letter spacing.
 const header = document.querySelector('.site-header');
@@ -27,7 +27,7 @@ function inkAt(element, index, node = element.firstChild) {
 
 function alignType() {
   const desktop = window.matchMedia('(min-width: 1061px)').matches;
-  const bootGuide = inkAt(firstLine, desktop ? 0 : firstLine.textContent.indexOf('D')).left;
+  const bootGuide = inkAt(firstLine, desktop ? 0 : Math.max(0, firstLine.textContent.indexOf('D'))).left;
   const left = inkAt(secondLine, 0).left;
   const right = inkAt(secondLine, secondLine.textContent.length - 1).right;
   const films = roles.firstElementChild;

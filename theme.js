@@ -24,7 +24,7 @@ function applyTheme() {
   root.style.colorScheme = resolved;
   if (browserColor) browserColor.content = resolved === 'dark' ? (previewTone === 'cinema' ? '#08090a' : '#101417') : '#eef0f2';
   themeSelect.value = preference;
-  themeSelect.title = preference === 'system' ? 'Suivre le thème de votre appareil' : `Thème ${preference === 'dark' ? 'sombre' : 'blanc'}`;
+  themeSelect.title = themeSelect.selectedOptions[0].textContent;
   if (resolved !== previous) window.dispatchEvent(new CustomEvent('synaptik-theme-change', { detail: { theme: resolved } }));
 }
 
@@ -61,3 +61,23 @@ if (previewTone) {
     link.href = url.href;
   }
 }
+
+/* Native links also work without scripts. Carry the selected film category,
+   package and deep link when the visitor switches language. */
+const languageLinks = document.querySelectorAll('.language-switch a');
+function syncLanguageLinks() {
+  const params = new URLSearchParams(location.search);
+  for (const link of languageLinks) {
+    const target = new URL(link.href);
+    for (const name of ['categorie', 'offre']) {
+      if (params.has(name)) target.searchParams.set(name, params.get(name));
+      else target.searchParams.delete(name);
+    }
+    target.hash = location.hash;
+    link.href = target.href;
+  }
+}
+window.addEventListener('hashchange', syncLanguageLinks);
+window.addEventListener('pageshow', syncLanguageLinks);
+window.addEventListener('synaptik-category-change', syncLanguageLinks);
+syncLanguageLinks();
