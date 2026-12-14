@@ -176,8 +176,8 @@ html body .syn-watch-video .film-player {
 }
 
 /* Match the 44 CSS pixel target used in the header. */
-.pearl-site :is(.sp-button,.seo-cta) {
-  min-block-size: 44px;
+body.pearl-site :is(a.sp-button,button.sp-button,a.seo-cta,button.seo-cta) {
+  min-height: 44px;
 }
 #main-content .film-toolbar .filter,
 .pearl-site .film-toolbar .filter {
