@@ -360,3 +360,26 @@ html[data-theme='dark'] .creation-art picture { background: transparent; }
     white-space: nowrap;
   }
 }
+
+/* Fit the filter labels to the section, including in English. */
+#videos .film-toolbar .filters {
+  box-sizing: border-box;
+  width: fit-content;
+  max-width: 100%;
+  flex-wrap: wrap;
+  overflow: visible;
+}
+#videos .film-toolbar .filter {
+  flex: 0 0 auto;
+  min-inline-size: 44px;
+}
+#videos a.vitem-ext.syn-film-more {
+  min-block-size: 44px;
+  align-items: center;
+}
+
+html[data-theme='light'] .hero-wave > .ripple-trigger { color: #59636b; }
+@media (max-width: 600px) {
+  /* The button is scaled by .75 here. Keep 44 CSS pixels after scaling. */
+  .hero-wave > .ripple-trigger { min-block-size: calc(44px / .75); }
+}

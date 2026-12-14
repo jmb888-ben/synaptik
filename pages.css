@@ -688,3 +688,27 @@ html:lang(en) .sp-card :is(h2,h3) { overflow-wrap: anywhere; }
 @media (max-width: 1060px) {
   .site-header #navigation.filters a.filter[href="/en/approach/"] { display: none; }
 }
+
+/* Share the badge, headings, copy and prices across the offer columns. */
+@media (min-width: 821px) {
+  @supports (grid-template-rows: subgrid) {
+    .sp-grid { row-gap: 0; }
+    .sp-grid > .sp-card {
+      display: grid;
+      grid-template-rows: subgrid;
+      grid-row: span 9;
+      align-items: start;
+    }
+    .sp-grid > .sp-card > .sp-featured-label { grid-row: 1; }
+    .sp-grid > .sp-card > .sp-card-top { grid-row: 2; }
+    .sp-grid > .sp-card > :is(h2,h3) { grid-row: 3; }
+    .sp-grid > .sp-card > .sp-card-description { grid-row: 4; }
+    .sp-grid > .sp-card > .sp-price-block { grid-row: 5; }
+    .sp-grid > .sp-card > .sp-specs { grid-row: 6; }
+    .sp-grid > .sp-card > .sp-features { grid-row: 7; }
+    .sp-grid > .sp-card > .sp-card-note { grid-row: 8; }
+    .sp-grid > .sp-card > .sp-button { grid-row: 9; }
+  }
+}
+
+#main-content #tarifs .sp-button { min-block-size: 44px; }

@@ -174,3 +174,13 @@ html body .syn-watch-video .film-player {
     margin-inline: auto;
   }
 }
+
+/* Match the 44 CSS pixel target used in the header. */
+.pearl-site :is(.sp-button,.seo-cta) {
+  min-block-size: 44px;
+}
+#main-content .film-toolbar .filter,
+.pearl-site .film-toolbar .filter {
+  min-inline-size: 44px;
+  min-block-size: 44px;
+}

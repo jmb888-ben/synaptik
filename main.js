@@ -26,14 +26,6 @@ document.addEventListener('keydown', event => {
   }
 });
 
-const selectionTitle = document.querySelector('#selected-films-title span');
-const selectionFilters = document.querySelector('#videos .film-toolbar .filters');
-if (selectionTitle && selectionFilters) {
-  new ResizeObserver(() => {
-    selectionFilters.style.width = selectionTitle.getBoundingClientRect().width + 'px';
-  }).observe(selectionTitle);
-}
-
 const cards = [...document.querySelectorAll('#vfeed > .vitem')];
 const filters = [...document.querySelectorAll('.filter[data-filter]')];
 const indexLinks = [...document.querySelectorAll('.film-index a')];
