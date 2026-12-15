@@ -1,3 +1,9 @@
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: bingbot
+Allow: /
+
 User-agent: *
 Allow: /
 Sitemap: https://synaptikstudio.fr/sitemap.xml
