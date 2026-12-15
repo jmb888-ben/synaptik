@@ -1,3 +1,4 @@
+import '/syn-player.js?v=1';
 import './menu-press.js?v=137';
 import { prepareFilmReveal } from './film-reveal.js?v=104';
 import './theme.js?v=164';

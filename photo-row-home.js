@@ -188,9 +188,10 @@
     strip.children[visibleFilms.indexOf(activeFilm)]?.scrollIntoView({block:'nearest',inline:'nearest',behavior:'instant'});
   }
   function playFilm(film, source) {
+    const previousFilm = activeFilm;
     if (opening) {opening.cancel(); opening = null}
-    screen.querySelector('.catalogue-player-flight')?.remove();
-    screen.dataset.previousIndex = String(visibleFilms.indexOf(activeFilm));
+    screen.querySelectorAll('.catalogue-player-flight').forEach(el => el.remove());
+    screen.dataset.previousIndex = String(visibleFilms.indexOf(previousFilm));
     activeFilm = film;
     title.textContent = film.title;
     dialog.setAttribute('aria-label', film.title);
@@ -228,6 +229,8 @@
     caption.textContent = film.title;
     flight.append(caption);
     screen.append(flight);
+    const curve = 'cubic-bezier(.64,0,.12,1)';
+    const duration = 1290;
     let keyframes;
     if (source) {
       const from = source.getBoundingClientRect();
@@ -243,20 +246,39 @@
     } else {
       const oldIndex = Number(screen.dataset.previousIndex);
       const direction = visibleFilms.indexOf(film) >= oldIndex ? 1 : -1;
-      keyframes = [{transform:'translateX('+direction*100+'%)'}, {transform:'translateX(0)'}];
+      keyframes = [{transform:'translateY('+direction*100+'%)'}, {transform:'translateY(0)'}];
       image.animate([
-        {transform:'translateX('+(-direction*20)+'%) scale(1.25)'},
-        {transform:'translateX(0) scale(1.02)'}
-      ], {duration:850,easing:'cubic-bezier(.64,0,.12,1)'});
+        {transform:'translateY('+direction*60+'%) scale(2.2)'},
+        {transform:'translateY(0) scale(1)'}
+      ], {duration, easing:curve, fill:'both'});
+      if (previousFilm) {
+        const outgoing = document.createElement('div');
+        outgoing.className = 'catalogue-player-flight catalogue-flight-out';
+        const oldImage = document.createElement('img');
+        oldImage.src = previousFilm.poster;
+        oldImage.alt = '';
+        outgoing.append(oldImage);
+        screen.insertBefore(outgoing, flight);
+        outgoing.animate([
+          {transform:'translateY(0)'},
+          {transform:'translateY('+(-direction*100)+'%)'}
+        ], {duration, easing:curve, fill:'both'}).finished.then(() => outgoing.remove()).catch(() => outgoing.remove());
+        oldImage.animate([
+          {transform:'translateY(0) scale(1)'},
+          {transform:'translateY('+(-direction*60)+'%) scale(2.2)'}
+        ], {duration, easing:curve, fill:'both'});
+      }
     }
-    opening = flight.animate(keyframes, {duration:850,easing:'cubic-bezier(.64,0,.12,1)',fill:'both'});
+    opening = flight.animate(keyframes, {duration, easing:curve, fill:'both'});
     const animation = opening;
     animation.finished.then(() => {
       flight.remove();
+      screen.querySelectorAll('.catalogue-flight-out').forEach(el => el.remove());
       if (opening === animation) opening = null;
     }).catch(() => flight.remove());
   }
   function openFilm(film, card) {
+    stopHover();
     opener = card;
     dialog.showModal();
     // Request native fullscreen while the thumbnail click still grants activation.
@@ -340,8 +362,55 @@
   }
   const requested = new URLSearchParams(location.search).get('categorie');
   let category = buttons.some(b => b.dataset.filter === requested) ? requested : 'all';
+  let hoverTimer = 0, hoverFrame = null, hoverPlayer = null, hoverCard = null;
+  function stopHover() {
+    clearTimeout(hoverTimer);
+    hoverTimer = 0;
+    const old = hoverPlayer;
+    hoverPlayer = null;
+    hoverFrame?.remove();
+    hoverFrame = null;
+    hoverCard?.classList.remove('has-video-preview');
+    hoverCard = null;
+    if (old) old.destroy().catch(() => {});
+  }
+  function previewOnHover(card, thumb, film) {
+    card.addEventListener('pointerenter', event => {
+      if (event.pointerType !== 'mouse' || reduced.matches || !fine.matches || dialog.open) return;
+      stopHover();
+      hoverCard = card;
+      hoverTimer = setTimeout(() => {
+        if (!card.isConnected || dialog.open || hoverCard !== card) return;
+        const frame = document.createElement('iframe');
+        const ratio = portraitIds.has(film.id) ? 9/16 : 16/9;
+        const width = Math.max(thumb.clientWidth, thumb.clientHeight * ratio);
+        frame.className = 'syn-hover-video';
+        frame.title = '';
+        frame.tabIndex = -1;
+        frame.setAttribute('aria-hidden', 'true');
+        frame.style.width = width + 'px';
+        frame.style.height = width / ratio + 'px';
+        frame.allow = 'autoplay; encrypted-media';
+        frame.src = vimeo + '/video/' + encodeURIComponent(film.id) + '?background=1&autoplay=1&muted=1&loop=1&controls=0&playsinline=1&dnt=1';
+        hoverFrame = frame;
+        thumb.append(frame);
+        loadPlayerSDK().then(sdk => {
+          if (hoverFrame !== frame) return;
+          const preview = new sdk.Player(frame);
+          hoverPlayer = preview;
+          preview.on('playing', () => {if (hoverFrame === frame) card.classList.add('has-video-preview')});
+          preview.on('error', () => {if (hoverFrame === frame) stopHover()});
+        }).catch(() => {if (hoverFrame === frame) stopHover()});
+      }, 300);
+    });
+    card.addEventListener('pointerleave', () => {if (hoverCard === card) stopHover()});
+    card.addEventListener('pointerdown', () => {if (hoverCard === card) stopHover()});
+  }
+  document.addEventListener('visibilitychange', () => {if (document.hidden) stopHover()});
   function minimum() {return innerWidth <= 440 ? 2 : innerWidth < 560 ? 3 : 4}
   function render() {
+    stopHover();
+    photoOffsets.clear();
     const matches = category === 'all' ? films : films.filter(f => f.category === category);
     const extras = category === 'all' ? [] : films.filter(f => f.category !== category).slice(0, Math.max(0, minimum() - matches.length));
     visibleFilms = [...matches, ...extras];
@@ -357,6 +426,7 @@
       image.alt = '';
       image.loading = 'lazy';
       thumb.append(image);
+      previewOnHover(card, thumb, film);
       const name = document.createElement('span');
       name.className = 'syn-project-name';
       name.textContent = film.title;
@@ -404,22 +474,62 @@
   next.onclick = () => step(1);
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
   const fine = matchMedia('(hover: hover) and (pointer: fine)');
-  let followFrame = 0, target = null, wheelTimer, lastFollowTime = 0, parallaxFrame = 0;
-  function paintParallax() {
+  let followFrame = 0, target = null, wheelTimer, lastFollowTime = 0, parallaxFrame = 0, lastParallaxTime = 0, parallaxUntil = 0;
+  let drag = null, coastFrame = 0, suppressClickUntil = 0;
+  function stopCoast() {
+    if (coastFrame) cancelAnimationFrame(coastFrame);
+    coastFrame = 0;
+    rail.classList.remove('is-coasting');
+  }
+  function coast(velocity) {
+    if (reduced.matches || Math.abs(velocity) < .12) return;
+    rail.classList.add('is-coasting');
+    let last = 0;
+    function tick(time) {
+      const dt = last ? Math.min(32, time - last) : 16;
+      last = time;
+      const before = rail.scrollLeft;
+      rail.scrollLeft += velocity * dt;
+      velocity *= Math.pow(.88, dt / 16);
+      queueParallax();
+      if (Math.abs(velocity) < .03 || Math.abs(rail.scrollLeft - before) < .1) {
+        stopCoast();
+        return;
+      }
+      coastFrame = requestAnimationFrame(tick);
+    }
+    coastFrame = requestAnimationFrame(tick);
+  }
+  const photoOffsets = new Map();
+  function paintParallax(time) {
     parallaxFrame = 0;
-    if (reduced.matches) return;
+    if (reduced.matches) {photoOffsets.clear(); lastParallaxTime = 0; return}
+    const elapsed = lastParallaxTime ? Math.min(50, time - lastParallaxTime) : 1000/60;
+    lastParallaxTime = time;
+    // The reference uses 0.083 per frame at 60 Hz, adjusted for refresh rate.
+    const blend = 1 - Math.pow(1 - .083, elapsed / (1000/60));
     const viewport = rail.getBoundingClientRect();
     const center = viewport.left + viewport.width / 2;
     const norm = viewport.width / 2 + (rail.firstElementChild?.clientWidth || 0) / 2;
     if (!norm) return;
+    let moving = false;
     for (const card of rail.children) {
+      const image = card.querySelector('img');
+      if (!image) continue;
       const box = card.getBoundingClientRect();
-      if (box.right < viewport.left || box.left > viewport.right) continue;
       const offset = Math.max(-1, Math.min(1, (box.left + box.width / 2 - center) / norm));
-      card.querySelector('img')?.style.setProperty('--photo-shift', (-offset * box.width * .1).toFixed(2) + 'px');
+      const target = -offset * box.width * .25;
+      const current = photoOffsets.get(card) ?? target;
+      const next = current + (target - current) * blend;
+      photoOffsets.set(card, next);
+      image.style.setProperty('--photo-shift', next.toFixed(2) + 'px');
+      if (Math.abs(target - next) > .15) moving = true;
     }
+    if (moving || time < parallaxUntil) parallaxFrame = requestAnimationFrame(paintParallax);
+    else lastParallaxTime = 0;
   }
   function queueParallax() {
+    parallaxUntil = performance.now() + 500;
     if (!parallaxFrame && !reduced.matches) parallaxFrame = requestAnimationFrame(paintParallax);
   }
   function stopFollow() {
@@ -437,8 +547,11 @@
     queueParallax();
     if (Math.abs(distance) > .5) followFrame = requestAnimationFrame(follow);
   }
+  rail.addEventListener('pointerenter', queueParallax);
+  rail.addEventListener('pointerleave', queueParallax);
   rail.addEventListener('pointermove', event => {
-    if (!fine.matches || reduced.matches || event.pointerType !== 'mouse' || event.buttons) return;
+    queueParallax();
+    if (drag || coastFrame || !fine.matches || reduced.matches || event.pointerType !== 'mouse' || event.buttons) return;
     const rect = rail.getBoundingClientRect();
     const max = rail.scrollWidth - rail.clientWidth;
     if (max <= 1) return;
@@ -452,8 +565,60 @@
     if (!followFrame) followFrame = requestAnimationFrame(follow);
   }, {passive:true});
   rail.addEventListener('pointerleave', stopFollow);
-  rail.addEventListener('pointerdown', stopFollow);
+  rail.addEventListener('dragstart', event => event.preventDefault());
+  rail.addEventListener('pointerdown', event => {
+    stopFollow();
+    stopCoast();
+    suppressClickUntil = 0;
+    if (event.pointerType !== 'mouse' || event.button !== 0 || !fine.matches) return;
+    drag = {id:event.pointerId, x:event.clientX, scroll:rail.scrollLeft,
+      lastX:event.clientX, lastTime:event.timeStamp, velocity:0, moved:false};
+  });
+  window.addEventListener('pointermove', event => {
+    if (!drag || event.pointerId !== drag.id) return;
+    const dx = event.clientX - drag.x;
+    if (!drag.moved && Math.abs(dx) < 6) return;
+    if (!drag.moved) {
+      drag.moved = true;
+      stopHover();
+      rail.classList.add('is-dragging');
+      try {rail.setPointerCapture(event.pointerId)} catch {}
+    }
+    event.preventDefault();
+    const dt = Math.max(8, event.timeStamp - drag.lastTime);
+    const instantaneous = Math.max(-2.5, Math.min(2.5, -(event.clientX - drag.lastX) / dt));
+    drag.velocity = .65 * instantaneous + .35 * drag.velocity;
+    drag.lastX = event.clientX;
+    drag.lastTime = event.timeStamp;
+    rail.scrollLeft = drag.scroll - dx;
+    queueParallax();
+  }, {passive:false});
+  function endDrag(event) {
+    if (!drag || event.pointerId !== drag.id) return;
+    const ended = drag;
+    drag = null;
+    rail.classList.remove('is-dragging');
+    if (!ended.moved) return;
+    suppressClickUntil = performance.now() + 350;
+    try {if (rail.hasPointerCapture(ended.id)) rail.releasePointerCapture(ended.id)} catch {}
+    if (event.type === 'pointerup' && event.timeStamp - ended.lastTime < 80) coast(ended.velocity);
+  }
+  window.addEventListener('pointerup', endDrag);
+  window.addEventListener('pointercancel', endDrag);
+  rail.addEventListener('lostpointercapture', endDrag);
+  rail.addEventListener('click', event => {
+    if (event.detail && performance.now() < suppressClickUntil) {
+      event.preventDefault();
+      event.stopImmediatePropagation();
+      suppressClickUntil = 0;
+    }
+  }, true);
+  window.addEventListener('blur', () => {
+    if (drag) {drag = null; rail.classList.remove('is-dragging')}
+    stopCoast(); stopFollow();
+  });
   rail.addEventListener('wheel', event => {
+    stopCoast();
     stopFollow();
     if (event.ctrlKey || event.metaKey || event.shiftKey || Math.abs(event.deltaX) >= Math.abs(event.deltaY)) return;
     const delta = event.deltaY * (event.deltaMode === 1 ? 16 : event.deltaMode === 2 ? rail.clientWidth : 1);
@@ -527,7 +692,7 @@
   let previousMinimum = minimum();
   window.addEventListener('resize', () => {
     if (minimum() !== previousMinimum) {previousMinimum = minimum(); stopFollow(); render()}
-    else update();
+    else {update(); queueParallax()}
   });
   render();
 })().catch(() => {});
