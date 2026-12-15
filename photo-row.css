@@ -1,0 +1,136 @@
+/* The film catalogue keeps its native links and the site's category toolbar. */
+.photo-stage{position:relative;isolation:isolate;overflow:hidden;width:100%;height:clamp(340px,43vw,720px);margin:24px 0 36px;background:#141617;color:#fff;border-radius:20px}
+.photo-stage [hidden],#catalogue-films.photo-row-rail>[hidden]{display:none!important}
+.photo-backdrop,.photo-backdrop img{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.photo-backdrop{overflow:hidden;z-index:-1}
+.photo-backdrop img{object-fit:cover;opacity:0;transform:scale(1.06);transition:opacity .45s ease,transform .85s cubic-bezier(.23,1,.32,1)}
+.photo-backdrop img.is-current{opacity:1;transform:scale(1)}
+.photo-stage::after{content:'';position:absolute;inset:0;pointer-events:none;z-index:-1;background:linear-gradient(0deg,#0009,transparent 45%,transparent 75%,#0004);opacity:0;transition:opacity .4s}
+.photo-stage.is-expanded::after{opacity:1}
+#catalogue-films.photo-row-rail{position:absolute;top:50%;left:0;right:0;height:50%;transform:translateY(-50%);display:flex;align-items:stretch;gap:clamp(8px,1.3vw,20px);overflow-x:auto;overflow-y:hidden;scrollbar-width:none;overscroll-behavior-x:contain;margin:0;padding:0 12px;scroll-snap-type:x proximity}
+#catalogue-films.photo-row-rail::-webkit-scrollbar{display:none}
+#catalogue-films.photo-row-rail>.syn-project-card{position:relative;flex:0 0 clamp(130px,21%,340px);min-width:0;height:100%;overflow:hidden;border:0;border-radius:0;padding:0;color:white;text-decoration:none;scroll-snap-align:center;background:#242729;box-shadow:none}
+#catalogue-films.photo-row-rail .syn-project-thumb{position:absolute;inset:0;width:100%;height:100%;aspect-ratio:auto;border:0;border-radius:0;box-shadow:none;background:#242729;overflow:hidden}
+#catalogue-films.photo-row-rail .syn-project-thumb img{display:block;width:100%;height:100%;object-fit:cover;transform:translate3d(var(--photo-shift,0px),0,0) scale(1.14);transition:none}
+#catalogue-films.photo-row-rail :is(.syn-project-category,.syn-project-caption,.catalogue-project-link,.ripple-play-icon,.syn-project-name span){display:none}
+#catalogue-films.photo-row-rail .syn-project-name{position:absolute;bottom:0;left:0;right:0;padding:10px;color:white;font-size:.85rem;line-height:1.2;background:linear-gradient(transparent,#000a);opacity:0}
+#catalogue-films.photo-row-rail .syn-project-card:focus-visible .syn-project-name{opacity:1}
+.photo-stage.is-expanded #catalogue-films.photo-row-rail{top:auto;bottom:16px;left:auto;right:18px;transform:none;width:min(64%,720px);height:clamp(44px,7vw,85px);padding:3px;gap:6px;z-index:2}
+.photo-stage.is-expanded #catalogue-films.photo-row-rail>.syn-project-card{flex-basis:clamp(65px,18%,125px);border:1px solid transparent}
+.photo-stage.is-expanded #catalogue-films.photo-row-rail>.is-selected{border-color:white}
+.photo-stage-view{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.photo-stage-title{position:absolute;top:44%;left:5%;right:5%;text-shadow:0 2px 12px #000b;pointer-events:none}
+.photo-stage-title h2{font-size:clamp(2rem,4.5vw,5rem);line-height:1.04;margin:0 0 14px;color:#fff}
+.photo-stage-title a,.photo-stage-back{pointer-events:auto;color:#fff;border:1px solid #ffffff99;border-radius:24px;background:#10141799;padding:9px 16px;font:inherit;text-decoration:none;cursor:pointer;display:inline-flex;align-items:center;min-height:44px}
+.photo-stage-back{position:absolute;top:14px;left:14px}
+.photo-stage :is(button,a):focus-visible{outline:2px solid white;outline-offset:-3px}
+.photo-row-controls{display:flex;justify-content:flex-end;gap:8px;margin:-20px 0 24px}
+.photo-row-controls button{min-width:44px;min-height:44px;border-radius:24px;color:var(--control-ink);background:var(--control-surface);border:1px solid var(--control-edge);box-shadow:var(--control-shadow);cursor:pointer;font:inherit}
+.photo-row-controls button:disabled{opacity:.4;cursor:default}
+.photo-row-controls[hidden]{display:none!important}
+@media(max-width:760px){.photo-stage{height:clamp(320px,75vw,480px);border-radius:14px}#catalogue-films.photo-row-rail>.syn-project-card{flex-basis:40%}.photo-stage.is-expanded #catalogue-films.photo-row-rail{right:8px;bottom:8px;width:75%}.photo-stage-title{top:40%}.photo-stage-back{top:8px;left:8px}}
+@media(prefers-reduced-motion:reduce){.photo-backdrop img,.photo-stage::after{transition:none}#catalogue-films.photo-row-rail .syn-project-thumb img{transform:none}}
+
+/* Home gallery: vertical film panels, four across on desktop. */
+#videos:has(.photo-stage){display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;column-gap:20px}
+#videos:has(.photo-stage)>*{grid-column:1/-1;min-width:0}
+#videos:has(.photo-stage)>.final-section-title{grid-column:1;margin:0}
+#videos:has(.photo-stage)>.film-toolbar{grid-column:2;margin:0}
+#videos .photo-stage{margin:18px 0 24px;aspect-ratio:2.14;height:auto;min-height:260px;max-height:620px;border-radius:0;background:#101e22}
+#videos .photo-stage:not(.is-expanded) #catalogue-films.photo-row-rail{position:absolute;inset:0;width:100%;height:100%;transform:none;gap:4px;padding:0;align-items:stretch}
+#videos .photo-stage:not(.is-expanded) #catalogue-films.photo-row-rail>.syn-project-card{flex:0 0 calc((100% - 12px)/4);height:100%}
+#videos .photo-stage:not(.is-expanded) .syn-project-thumb img{transform:translate3d(var(--photo-shift,0px),0,0) scale(1.06)}
+#videos .photo-stage:not(.is-expanded) .syn-project-name{opacity:1;padding:clamp(8px,1vw,16px);font-size:clamp(.8rem,1.15vw,1.1rem);font-weight:700;background:linear-gradient(transparent,#000b);padding-top:32px}
+#videos .photo-stage:not(.is-expanded) .syn-project-card{animation:home-panel-reveal .65s cubic-bezier(.22,1,.36,1) both}
+#videos .photo-stage:not(.is-expanded) .syn-project-card:nth-child(2){animation-delay:.06s}
+#videos .photo-stage:not(.is-expanded) .syn-project-card:nth-child(3){animation-delay:.12s}
+#videos .photo-stage:not(.is-expanded) .syn-project-card:nth-child(4){animation-delay:.18s}
+@keyframes home-panel-reveal{from{clip-path:inset(100% 0 0 0)}to{clip-path:inset(0)}}
+@media(max-width:760px){
+  #videos:has(.photo-stage){grid-template-columns:1fr}
+  #videos:has(.photo-stage)>.film-toolbar{grid-column:1;justify-self:start;margin-top:8px;max-width:100%}
+  #videos .photo-stage{aspect-ratio:1.55;min-height:250px}
+  #videos .photo-stage:not(.is-expanded) #catalogue-films.photo-row-rail>.syn-project-card{flex-basis:calc((100% - 8px)/3)}
+}
+@media(max-width:440px){
+  #videos .photo-stage:not(.is-expanded) #catalogue-films.photo-row-rail>.syn-project-card{flex-basis:calc((100% - 4px)/2)}
+}
+@media(prefers-reduced-motion:reduce){
+  #videos .photo-stage:not(.is-expanded) #catalogue-films.photo-row-rail>.syn-project-card{animation:none}
+}
+@media(min-width:560px) and (max-width:760px){
+  #videos .photo-stage:not(.is-expanded) #catalogue-films.photo-row-rail>.syn-project-card{flex-basis:calc((100% - 12px)/4)}
+}
+/* Keep the gallery header and its filters together, as in the reference. */
+#videos:has(.photo-stage)>.final-section-title{font-size:clamp(1.15rem,2vw,1.8rem);line-height:1.2;font-weight:650;letter-spacing:normal}
+#videos:has(.photo-stage)>.film-index{display:none}
+#videos:has(.photo-stage) .film-count{display:none}
+#videos:has(.photo-stage) .film-toolbar{width:auto;max-width:100%;margin:0}
+#videos:has(.photo-stage) .film-toolbar .filters{width:auto;max-width:100%;overflow-x:auto;gap:2px;flex-wrap:nowrap}
+#videos:has(.photo-stage) .film-toolbar .filter{min-height:36px;padding:6px clamp(7px,1vw,15px);font-size:clamp(.72rem,1vw,.95rem);white-space:nowrap;flex:0 0 auto}
+html[data-theme] #videos .photo-stage #catalogue-films .syn-project-thumb{border-radius:0;clip-path:none}
+#videos .photo-stage #catalogue-films>.syn-project-card{margin:0;border-radius:0}
+@media(min-width:560px){
+  #videos:has(.photo-stage){grid-template-columns:minmax(0,1fr) auto;column-gap:12px}
+  #videos:has(.photo-stage)>.film-toolbar{grid-column:2;justify-self:end}
+  #videos .photo-stage{aspect-ratio:2.14;min-height:0}
+}
+#videos:has(.photo-stage) .film-toolbar .filters{width:auto!important}
+#videos .photo-stage:not(.is-expanded) .syn-project-thumb img{transform:translate3d(var(--photo-shift,0px),var(--photo-y,0px),0) scale(1.12)}
+@media(prefers-reduced-motion:reduce){
+  #videos .photo-stage:not(.is-expanded) .syn-project-thumb img{transform:none}
+}
+@media(min-width:560px){
+  #videos:has(.photo-stage)>.film-toolbar{width:max-content;max-width:none;flex-wrap:nowrap}
+  #videos:has(.photo-stage) .film-toolbar .filters{width:max-content!important;max-width:none;overflow:visible}
+}
+
+/* Vertical home carousel panels have square corners in every theme. */
+html[data-theme] #videos .photo-stage,
+#videos .photo-stage,
+#videos .photo-stage #catalogue-films .syn-project-card,
+html[data-theme] #videos .photo-stage #catalogue-films .syn-project-thumb,
+#videos .photo-stage #catalogue-films .syn-project-thumb img{
+  border-radius:0!important;
+  clip-path:none!important;
+}
+#videos .photo-stage #catalogue-films .syn-project-card{scroll-snap-align:start}
+#videos #catalogue-films.photo-row-rail.is-wheel-scrolling{scroll-snap-type:none;scroll-behavior:auto}
+
+/* Hover enlarges a vertical panel while the pointer traverses the rail. */
+#videos .photo-stage:not(.is-expanded) #catalogue-films.photo-row-rail{
+  --panel-basis:calc((100% - 12px)/4);
+}
+@media(max-width:559px){
+  #videos .photo-stage:not(.is-expanded) #catalogue-films.photo-row-rail{--panel-basis:calc((100% - 8px)/3)}
+}
+@media(max-width:440px){
+  #videos .photo-stage:not(.is-expanded) #catalogue-films.photo-row-rail{--panel-basis:calc((100% - 4px)/2)}
+}
+#videos .photo-stage:not(.is-expanded) #catalogue-films.photo-row-rail>.syn-project-card{
+  flex:0 0 var(--panel-basis);
+}
+#videos #catalogue-films.photo-row-rail.is-pointer-scrolling{scroll-snap-type:none;scroll-behavior:auto}
+@media(hover:hover) and (pointer:fine){
+  #videos .photo-stage:not(.is-expanded) #catalogue-films.photo-row-rail>.syn-project-card{
+    transition:flex-basis .36s cubic-bezier(.22,1,.36,1);
+  }
+  #videos .photo-stage:not(.is-expanded) #catalogue-films.photo-row-rail>.syn-project-card:hover,
+  #videos .photo-stage:not(.is-expanded) #catalogue-films.photo-row-rail>.syn-project-card:focus-visible{
+    flex-basis:calc(var(--panel-basis) * 1.22);
+  }
+}
+@media(prefers-reduced-motion:reduce){
+  #videos .photo-stage:not(.is-expanded) #catalogue-films.photo-row-rail>.syn-project-card{transition:none}
+}
+@media(hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){
+  #videos .photo-stage:not(.is-expanded) .syn-project-thumb img{
+    transition:transform .36s cubic-bezier(.22,1,.36,1);
+  }
+  #videos .photo-stage:not(.is-expanded) .syn-project-card:hover .syn-project-thumb img{
+    transform:translate3d(var(--photo-shift,0px),var(--photo-y,0px),0) scale(1.22);
+  }
+}
+
+/* The home carousel replaces the duplicate grid of embedded players. */
+#videos:has(.photo-stage) > #vfeed{display:none!important}
