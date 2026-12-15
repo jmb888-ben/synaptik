@@ -41,9 +41,9 @@
 <link as="image" href="assets/synaptik-logo.svg" rel="preload" type="image/svg+xml"/>
 <link href="style.css?v=151" rel="stylesheet"/>
 <link href="pages.css?v=166" rel="stylesheet"/>
-<link href="home.css?v=166" rel="stylesheet"/>
+<link href="home.css?v=167" rel="stylesheet"/>
 <link href="header-desktop.css?v=132" media="(min-width: 1061px)" rel="stylesheet"/>
-<script src="main.js?v=166" type="module"></script>
+<script src="main.js?v=167" type="module"></script>
 <script src="header-layout.js?v=164" type="module"></script>
 <script src="assets/vitruve/animation.js?v=136" type="module"></script>
 <meta content="index, follow" name="robots"/>
@@ -165,7 +165,10 @@
 <link href="/film-match-cut.css" rel="stylesheet"/>
 <script src="/film-match-cut.js?v=164"></script>
 <link href="https://synaptikstudio.fr/" rel="canonical"/><link href="https://synaptikstudio.fr/" hreflang="fr" rel="alternate"/><link href="https://synaptikstudio.fr/en/" hreflang="en" rel="alternate"/><link href="https://synaptikstudio.fr/" hreflang="x-default" rel="alternate"/><meta name="msvalidate.01" content="A9DE19C6D083E66B4EEE5B41DF869842"/>
-<link rel="stylesheet" href="/photo-row.css?v=20261215"><script src="/photo-row-home.js?v=20261215" defer></script></head>
+<link rel="stylesheet" href="/photo-row.css?v=20261215"><script src="/photo-row-home.js?v=20261215" defer></script><link rel="stylesheet" href="/contact-inline.css?v=20261222"/>
+<script defer src="/brief.js?v=20261215"></script>
+<script defer src="/contact-inline.js?v=20261221"></script>
+</head>
 <body id="top">
 <a class="skip-link" href="#main-content">Aller au contenu</a>
 <header class="site-header shell">
@@ -445,11 +448,93 @@
 <a class="final-section-link" href="/tarifs/">Voir les tarifs détaillés <span aria-hidden="true">→</span></a>
 </div>
 </section>
-<section class="paper-section syn-motion-dark syn-motion-contact" id="contact">
-<div class="syn-motion-contact-layout">
-<div class="syn-contact-page-art video-frame"><iframe class="syn-motion-frame" loading="eager" src="/assets/motion/scenes/earth.html?speed=2&amp;light=2&amp;halo=0.18&amp;routes=100&amp;sky=true&amp;quality=auto&amp;transparent=false&amp;v=141" title="Earth, la Terre nocturne"></iframe></div>
-<div class="syn-motion-contact-copy">
-<h2 style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap">Contact Synaptik Studio — Réalisation et direction artistique</h2><div class="cpre">Un projet ?</div><div class="cbig">Parlons-en.</div><div class="abody" style="max-width:1050px;margin:0 0 2.5rem"><p>Un film à réaliser, une production à repenser ou besoin d’intégrer l’IA à une étape précise ?</p><p>Synaptik peut prendre en charge l’ensemble du projet ou rejoindre une équipe de production existante.</p><p class="contact-signature"><strong>Jim Ben Soussan</strong><br/>Réalisateur · Fondateur de Synaptik<br/><span class="contact-location">Paris · France / International</span></p></div><p class="sp-contact-entry"><a href="/contact/">Décrire votre projet <span aria-hidden="true" class="diagonal-link-arrow">↗</span></a></p><a aria-label="Écrire à Synaptik" class="cemailw" href="mailto:jim@synaptikstudio.fr?subject=Projet%20Synaptik"><span class="cemail">jim@synaptikstudio.fr</span><span class="carr">→</span></a>
+<section class="paper-section syn-pricing syn-home-contact" id="contact" aria-label="Contact">
+<div class="sp-offer-shell">
+<div class="sp-contact-hero"><div class="syn-contact-page-art video-frame" aria-label="Ondes à la surface de l’eau"><canvas aria-hidden="true" data-water="contact"></canvas><h2 class="syn-contact-title">Parlons de<br/><span>votre film.</span></h2><p class="sp-offer-lead">Un produit à mettre en scène, une histoire à raconter ou un besoin de création régulier. Présentez votre projet et ses contraintes.</p></div>
+</div>
+<div aria-labelledby="sp-contact-brief-title" class="syn-contact-followup" id="brief" role="region">
+<div class="sp-offer-brief-heading">
+<p class="sp-eyebrow">LE PREMIER ÉCHANGE</p>
+<h2 id="sp-contact-brief-title">L’idée, le contexte,<br/><span>le bon format.</span></h2>
+<p>Décrivez ce que vous souhaitez réaliser. Le brief, le périmètre, le budget et le calendrier seront définis ensemble avant production.</p>
+
+</div>
+<form class="syn-callback-form" action="mailto:jim@synaptikstudio.fr" method="post" enctype="text/plain">
+<h3>Simplement être recontacté</h3>
+<p>Indiquez votre e-mail et, si vous le souhaitez, votre numéro de téléphone.</p>
+<div class="sp-form-grid">
+<div class="sp-form-field"><label for="callback-email">E-mail <span aria-hidden="true">*</span></label><input id="callback-email" name="email" type="email" autocomplete="email" maxlength="254" required/></div>
+<div class="sp-form-field"><label for="callback-phone">Numéro de téléphone <span class="sp-form-optional">(facultatif)</span></label><input id="callback-phone" name="phone" type="tel" autocomplete="tel" maxlength="60"/></div>
+</div>
+<button class="sp-button sp-button-outline" type="submit">Envoyer ma demande</button>
+<p class="syn-callback-result" role="status" hidden><a href="mailto:jim@synaptikstudio.fr">Ouvrir ma messagerie pour envoyer la demande ↗</a></p>
+</form>
+</div>
+<form action="mailto:jim@synaptikstudio.fr" class="sp-project-form" aria-label="Formulaire de projet" data-offer="libre" enctype="text/plain" method="post">
+<p class="sp-form-required">Les champs marqués d’un astérisque sont obligatoires.</p>
+<div class="sp-form-field">
+<label for="sp-offer">Votre besoin <span class="sp-form-optional">(facultatif)</span></label>
+<select id="sp-offer" name="offer">
+<option selected="" value="">Sélectionner un besoin</option>
+<option value="capsule">Capsule produit — à partir de 2 500 € HT</option>
+<option value="publicite">Film publicitaire — à partir de 7 500 € HT</option>
+<option value="marque">Film de marque — à partir de 15 000 € HT</option>
+<option value="mensuel">Création mensuelle — à partir de 6 000 € HT / mois</option>
+<option value="autre">Autre</option>
+</select>
+</div>
+<div class="sp-form-grid">
+<div class="sp-form-field">
+<label for="sp-name">Prénom et nom <span aria-hidden="true">*</span></label>
+<input autocomplete="name" id="sp-name" maxlength="150" name="name" required="" type="text"/>
+</div>
+<div class="sp-form-field">
+<label for="sp-company">Marque ou société <span class="sp-form-optional">(facultatif)</span></label>
+<input autocomplete="organization" id="sp-company" maxlength="180" name="company" type="text"/>
+</div>
+</div>
+<div class="sp-form-field">
+<label for="sp-email">Votre e-mail <span aria-hidden="true">*</span></label>
+<input autocomplete="email" id="sp-email" maxlength="254" name="email" required="" type="email"/>
+</div>
+<div class="sp-form-field">
+<label for="sp-brief">Votre projet <span aria-hidden="true">*</span></label>
+<textarea id="sp-brief" maxlength="5000" name="brief" placeholder="Le sujet du film, le message à transmettre, votre public, vos références et les supports de diffusion…" required="" rows="5"></textarea>
+</div>
+<div class="sp-form-grid">
+<div class="sp-form-field">
+<label for="sp-timing">Date souhaitée <span class="sp-form-optional">(facultatif)</span></label>
+<input id="sp-timing" maxlength="150" name="timing" placeholder="Par exemple : courant janvier" type="text"/>
+</div>
+<div class="sp-form-field">
+<label for="sp-references">Lien vers vos références <span class="sp-form-optional">(facultatif)</span></label>
+<input aria-describedby="sp-reference-hint" id="sp-references" maxlength="2000" name="references" placeholder="Site, photos ou dossier partagé" type="text"/>
+</div>
+</div>
+<p class="sp-field-hint" id="sp-reference-hint">Vous pourrez joindre des fichiers directement dans votre messagerie.</p>
+<button class="sp-button sp-button-solid sp-button-centered" type="submit"><span class="sp-submit-label">Préparer mon e-mail</span><span aria-hidden="true" class="diagonal-link-arrow">↗</span></button>
+<p class="sp-form-help">Votre brief sera préparé ici. Vous pourrez le relire, le copier ou ouvrir votre messagerie avant de l’envoyer. Vous pouvez aussi écrire directement à <a href="mailto:jim@synaptikstudio.fr">jim@synaptikstudio.fr</a>.</p>
+<noscript><p class="sp-form-help">JavaScript est désactivé. Le formulaire utilise votre messagerie. Vous pouvez également envoyer votre brief directement à <a href="mailto:jim@synaptikstudio.fr">jim@synaptikstudio.fr</a>.</p></noscript>
+<div class="sp-form-result" hidden="">
+<h3>Votre brief est prêt</h3>
+<p>Relisez votre message, puis ouvrez votre messagerie ou copiez le brief pour l’envoyer à Jim.</p>
+<textarea aria-label="Brief prêt à envoyer" class="sp-brief-preview" readonly="" rows="10"></textarea>
+<div class="sp-result-actions">
+<a class="sp-email-link sp-button sp-button-outline" href="mailto:jim@synaptikstudio.fr">Ouvrir ma messagerie <span aria-hidden="true" class="diagonal-link-arrow">↗</span></a>
+<button class="sp-copy-brief" type="button">Copier le brief</button>
+<a class="sp-download-brief" download="Brief_Synaptik.txt" href="data:text/plain;charset=utf-8,">Télécharger le brief</a>
+</div>
+<p class="sp-copy-status" role="status"></p>
+</div>
+</form>
+<div aria-labelledby="sp-related-title" class="sp-related" role="region">
+<div class="sp-related-heading"><h2 id="sp-related-title">Un point de départ pour votre projet</h2><a href="/tarifs/">Comparer les offres <span aria-hidden="true" class="diagonal-link-arrow">↗</span></a></div>
+<div class="sp-related-grid sp-related-four">
+<a class="sp-related-offer" href="/tarifs/capsule-produit/"><span class="sp-related-offer-name">Capsule produit<span aria-hidden="true" class="diagonal-link-arrow">↗</span></span><span class="sp-related-offer-price">Dès 2 500 € HT</span></a>
+<a class="sp-related-offer" href="/tarifs/film-publicitaire/"><span class="sp-related-offer-name">Film publicitaire<span aria-hidden="true" class="diagonal-link-arrow">↗</span></span><span class="sp-related-offer-price">Dès 7 500 € HT</span></a>
+<a class="sp-related-offer" href="/tarifs/film-de-marque/"><span class="sp-related-offer-name">Film de marque<span aria-hidden="true" class="diagonal-link-arrow">↗</span></span><span class="sp-related-offer-price">Dès 15 000 € HT</span></a>
+<a class="sp-related-offer" href="/tarifs/creation-mensuelle/"><span class="sp-related-offer-name">Création mensuelle<span aria-hidden="true" class="diagonal-link-arrow">↗</span></span><span class="sp-related-offer-price">Dès 6 000 € HT / mois</span></a>
+</div>
 </div>
 </div>
 </section>
@@ -472,6 +557,6 @@
 <span class="intro-control-label">Passer</span>
 </button>
 </section>
-<script src="intro.js?v=139" type="module"></script>
+<script src="intro.js?v=140" type="module"></script>
 </body>
 </html>
