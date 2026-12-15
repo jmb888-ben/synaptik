@@ -41,9 +41,9 @@
 <link as="image" href="/assets/synaptik-logo.svg" rel="preload" type="image/svg+xml"/>
 <link href="/style.css?v=151" rel="stylesheet"/>
 <link href="/pages.css?v=166" rel="stylesheet"/>
-<link href="/home.css?v=166" rel="stylesheet"/>
+<link href="/home.css?v=167" rel="stylesheet"/>
 <link href="/header-desktop.css?v=132" media="(min-width: 1061px)" rel="stylesheet"/>
-<script src="/main.js?v=166" type="module"></script>
+<script src="/main.js?v=167" type="module"></script>
 <script src="/header-layout.js?v=164" type="module"></script>
 <script src="/assets/vitruve/animation.js?v=136" type="module"></script>
 <meta content="index, follow" name="robots"/>
@@ -164,7 +164,11 @@
 <script src="/workflow-progress.js?v=2" type="module"></script>
 <link href="/film-match-cut.css" rel="stylesheet"/>
 <script src="/film-match-cut.js?v=164"></script>
-<link href="https://synaptikstudio.fr/en/" rel="canonical"/><link href="https://synaptikstudio.fr/" hreflang="fr" rel="alternate"/><link href="https://synaptikstudio.fr/en/" hreflang="en" rel="alternate"/><link href="https://synaptikstudio.fr/" hreflang="x-default" rel="alternate"/><link rel="stylesheet" href="/photo-row.css?v=20261215"><script src="/photo-row-home.js?v=20261215" defer></script></head>
+<link href="https://synaptikstudio.fr/en/" rel="canonical"/><link href="https://synaptikstudio.fr/" hreflang="fr" rel="alternate"/><link href="https://synaptikstudio.fr/en/" hreflang="en" rel="alternate"/><link href="https://synaptikstudio.fr/" hreflang="x-default" rel="alternate"/><link rel="stylesheet" href="/photo-row.css?v=20261217"><script src="/photo-row-home.js?v=20261217" defer></script><link rel="stylesheet" href="/contact-inline.css?v=20261222"/>
+<script defer src="/en/brief.js?v=20261215"></script>
+<script defer src="/contact-inline.js?v=20261221"></script>
+<link rel="stylesheet" href="/syn-route.css?v=1"><script src="/syn-route.js?v=1"></script>
+</head>
 <body id="top">
 <a class="skip-link" href="#main-content">Skip to content</a>
 <header class="site-header shell">
@@ -444,11 +448,93 @@
 <a class="final-section-link" href="/en/pricing/">See full pricing <span aria-hidden="true">→</span></a>
 </div>
 </section>
-<section class="paper-section syn-motion-dark syn-motion-contact" id="contact">
-<div class="syn-motion-contact-layout">
-<div class="syn-contact-page-art video-frame"><iframe class="syn-motion-frame" loading="eager" src="/assets/motion/scenes/earth.html?speed=2&amp;light=2&amp;halo=0.18&amp;routes=100&amp;sky=true&amp;quality=auto&amp;transparent=false&amp;v=141" title="Earth at night"></iframe></div>
-<div class="syn-motion-contact-copy">
-<h2 style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap">Contact Synaptik Studio — Film direction and art direction</h2><div class="cpre">Have a project?</div><div class="cbig">Let’s talk.</div><div class="abody" style="max-width:1050px;margin:0 0 2.5rem"><p>Planning a film, rethinking a production or looking to use AI at a particular stage?</p><p>Synaptik can produce the entire film or work alongside your team.</p><p class="contact-signature"><strong>Jim Ben Soussan</strong><br/>Director · Founder of Synaptik<br/><span class="contact-location">Paris, France · Working worldwide</span></p></div><p class="sp-contact-entry"><a href="/en/contact/">Describe your project <span aria-hidden="true" class="diagonal-link-arrow">↗</span></a></p><a aria-label="Email Synaptik" class="cemailw" href="mailto:jim@synaptikstudio.fr?subject=Synaptik%20project"><span class="cemail">jim@synaptikstudio.fr</span><span class="carr">→</span></a>
+<section class="paper-section syn-pricing syn-home-contact" id="contact" aria-label="Contact">
+<div class="sp-offer-shell">
+<div class="sp-contact-hero"><div class="syn-contact-page-art video-frame" aria-label="Ripples on the water surface"><canvas aria-hidden="true" data-water="contact"></canvas><h2 class="syn-contact-title">Let’s talk about<br/><span>your film.</span></h2><p class="sp-offer-lead">A product to showcase, a story to tell or a regular need for new work. Tell us about your project and its constraints.</p></div>
+</div>
+<div aria-labelledby="sp-contact-brief-title" class="syn-contact-followup" id="brief" role="region">
+<div class="sp-offer-brief-heading">
+<p class="sp-eyebrow">OUR FIRST CONVERSATION</p>
+<h2 id="sp-contact-brief-title">The idea, the context,<br/><span>the right format.</span></h2>
+<p>Describe the film you have in mind. We’ll agree on the brief, scope, budget and schedule before production.</p>
+
+</div>
+<form class="syn-callback-form" action="mailto:jim@synaptikstudio.fr" method="post" enctype="text/plain">
+<h3>Simply request a callback</h3>
+<p>Enter your email and, optionally, your phone number.</p>
+<div class="sp-form-grid">
+<div class="sp-form-field"><label for="callback-email">Email <span aria-hidden="true">*</span></label><input id="callback-email" name="email" type="email" autocomplete="email" maxlength="254" required/></div>
+<div class="sp-form-field"><label for="callback-phone">Phone number <span class="sp-form-optional">(optional)</span></label><input id="callback-phone" name="phone" type="tel" autocomplete="tel" maxlength="60"/></div>
+</div>
+<button class="sp-button sp-button-outline" type="submit">Send my request</button>
+<p class="syn-callback-result" role="status" hidden><a href="mailto:jim@synaptikstudio.fr">Open my email app to send the request ↗</a></p>
+</form>
+</div>
+<form action="mailto:jim@synaptikstudio.fr" class="sp-project-form" aria-label="Project brief" data-offer="libre" enctype="text/plain" method="post">
+<p class="sp-form-required">Fields marked with an asterisk are required.</p>
+<div class="sp-form-field">
+<label for="sp-offer">What do you need? <span class="sp-form-optional">(optional)</span></label>
+<select id="sp-offer" name="offer">
+<option selected="" value="">Select a need</option>
+<option value="capsule">Product video — from €2,500 excl. VAT</option>
+<option value="publicite">Commercial — from €7,500 excl. VAT</option>
+<option value="marque">Brand film — from €15,000 excl. VAT</option>
+<option value="mensuel">Monthly production — from €6,000 excl. VAT / month</option>
+<option value="autre">Other</option>
+</select>
+</div>
+<div class="sp-form-grid">
+<div class="sp-form-field">
+<label for="sp-name">Full name <span aria-hidden="true">*</span></label>
+<input autocomplete="name" id="sp-name" maxlength="150" name="name" required="" type="text"/>
+</div>
+<div class="sp-form-field">
+<label for="sp-company">Brand or company <span class="sp-form-optional">(optional)</span></label>
+<input autocomplete="organization" id="sp-company" maxlength="180" name="company" type="text"/>
+</div>
+</div>
+<div class="sp-form-field">
+<label for="sp-email">Your email <span aria-hidden="true">*</span></label>
+<input autocomplete="email" id="sp-email" maxlength="254" name="email" required="" type="email"/>
+</div>
+<div class="sp-form-field">
+<label for="sp-brief">Your project <span aria-hidden="true">*</span></label>
+<textarea id="sp-brief" maxlength="5000" name="brief" placeholder="Your film’s subject, message, audience, references and distribution channels…" required="" rows="5"></textarea>
+</div>
+<div class="sp-form-grid">
+<div class="sp-form-field">
+<label for="sp-timing">Preferred date <span class="sp-form-optional">(optional)</span></label>
+<input id="sp-timing" maxlength="150" name="timing" placeholder="For example, sometime in January" type="text"/>
+</div>
+<div class="sp-form-field">
+<label for="sp-references">Link to references <span class="sp-form-optional">(optional)</span></label>
+<input aria-describedby="sp-reference-hint" id="sp-references" maxlength="2000" name="references" placeholder="Website, photos or shared folder" type="text"/>
+</div>
+</div>
+<p class="sp-field-hint" id="sp-reference-hint">You can attach files in your email app.</p>
+<button class="sp-button sp-button-solid sp-button-centered" type="submit"><span class="sp-submit-label">Prepare my email</span><span aria-hidden="true" class="diagonal-link-arrow">↗</span></button>
+<p class="sp-form-help">Your brief will appear here. You can review it, copy it or open your email app before sending. You can also write directly to <a href="mailto:jim@synaptikstudio.fr">jim@synaptikstudio.fr</a>.</p>
+<noscript><p class="sp-form-help">JavaScript is off. This form uses your email app. You can also send your brief directly to <a href="mailto:jim@synaptikstudio.fr">jim@synaptikstudio.fr</a>.</p></noscript>
+<div class="sp-form-result" hidden="">
+<h3>Your brief is ready</h3>
+<p>Review your message, then open your email app or copy the brief to send it to Jim.</p>
+<textarea aria-label="Brief ready to send" class="sp-brief-preview" readonly="" rows="10"></textarea>
+<div class="sp-result-actions">
+<a class="sp-email-link sp-button sp-button-outline" href="mailto:jim@synaptikstudio.fr">Open email app <span aria-hidden="true" class="diagonal-link-arrow">↗</span></a>
+<button class="sp-copy-brief" type="button">Copy brief</button>
+<a class="sp-download-brief" download="Brief_Synaptik.txt" href="data:text/plain;charset=utf-8,">Download brief</a>
+</div>
+<p class="sp-copy-status" role="status"></p>
+</div>
+</form>
+<div aria-labelledby="sp-related-title" class="sp-related" role="region">
+<div class="sp-related-heading"><h2 id="sp-related-title">A starting point for your project</h2><a href="/en/pricing/">Compare packages <span aria-hidden="true" class="diagonal-link-arrow">↗</span></a></div>
+<div class="sp-related-grid sp-related-four">
+<a class="sp-related-offer" href="/en/pricing/product-video/"><span class="sp-related-offer-name">Product video<span aria-hidden="true" class="diagonal-link-arrow">↗</span></span><span class="sp-related-offer-price">From €2,500 excl. VAT</span></a>
+<a class="sp-related-offer" href="/en/pricing/commercial/"><span class="sp-related-offer-name">Commercial<span aria-hidden="true" class="diagonal-link-arrow">↗</span></span><span class="sp-related-offer-price">From €7,500 excl. VAT</span></a>
+<a class="sp-related-offer" href="/en/pricing/brand-film/"><span class="sp-related-offer-name">Brand film<span aria-hidden="true" class="diagonal-link-arrow">↗</span></span><span class="sp-related-offer-price">From €15,000 excl. VAT</span></a>
+<a class="sp-related-offer" href="/en/pricing/monthly-production/"><span class="sp-related-offer-name">Monthly production<span aria-hidden="true" class="diagonal-link-arrow">↗</span></span><span class="sp-related-offer-price">From €6,000 excl. VAT / month</span></a>
+</div>
 </div>
 </div>
 </section>

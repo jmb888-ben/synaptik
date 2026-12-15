@@ -369,7 +369,9 @@ function initializeWater() {
   document.querySelectorAll('[data-water]').forEach(canvas => {
     const surface = new WaterSurface(canvas);
     surface.observer = observer; surface.resizeObserver = resizeObserver;
-    surfaces.push(surface); observer?.observe(surface.canvas); resizeObserver?.observe(surface.canvas);
+    surfaces.push(surface);
+    if (canvas.dataset.water === 'contact') surface.ripple(0, 0, 1.3);
+    observer?.observe(surface.canvas); resizeObserver?.observe(surface.canvas);
   });
   addEventListener('resize', () => { surfaces.forEach(surface => surface.resize()); schedule(); }, { passive: true });
   document.addEventListener('visibilitychange', schedule);

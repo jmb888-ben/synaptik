@@ -383,3 +383,14 @@ html[data-theme='light'] .hero-wave > .ripple-trigger { color: #59636b; }
   /* The button is scaled by .75 here. Keep 44 CSS pixels after scaling. */
   .hero-wave > .ripple-trigger { min-block-size: calc(44px / .75); }
 }
+
+#contact .syn-contact-page-art [data-water="contact"] {
+  display:block;
+  width:100%;
+  height:auto;
+  aspect-ratio:1942 / 809;
+}
+@media (max-width:600px) {
+  #contact .syn-contact-page-art.video-frame { background:var(--surface); }
+  #contact .syn-contact-page-art.video-frame > [data-water="contact"] { border-radius:0; }
+}

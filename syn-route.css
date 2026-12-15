@@ -1,0 +1,27 @@
+/* Full-page wipe, used only while changing documents. */
+html.syn-route-arrive::before,html.syn-route-leave::before{
+  content:"";position:fixed;inset:0;z-index:2147483000;pointer-events:auto;
+  background:linear-gradient(110deg,#101e22 0%,#14282d 65%,#101e22 100%);
+  border-right:1px solid #e6f0f0;box-shadow:3px 0 16px #a8c4c65c;
+  will-change:transform;
+}
+html.syn-route-leave::before{
+  transform-origin:left center;animation:syn-route-cover 300ms cubic-bezier(.65,0,.2,1) both;
+}
+html.syn-route-arrive::before{transform:translateX(0)}
+html.syn-route-arrive.syn-route-reveal::before{
+  transform:translateX(101%);transition:transform 370ms cubic-bezier(.65,0,.2,1);
+}
+.syn-route-mark{
+  position:fixed;z-index:2147483001;pointer-events:none;background:#fff;
+  -webkit-mask:url('/assets/synaptik-logo.svg') center / 100% 100% no-repeat;
+  mask:url('/assets/synaptik-logo.svg') center / 100% 100% no-repeat;
+  -webkit-mask-mode:luminance;mask-mode:luminance;
+}
+html.syn-route-reveal .syn-route-mark{opacity:0;transition:opacity 180ms ease-out}
+@keyframes syn-route-cover{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@media(prefers-reduced-motion:reduce){
+  html.syn-route-arrive::before,html.syn-route-leave::before,.syn-route-mark{display:none!important}
+}
+html.syn-route-leave .syn-route-mark{animation:syn-route-mark-in 300ms linear both}
+@keyframes syn-route-mark-in{0%,55%{opacity:0}100%{opacity:1}}

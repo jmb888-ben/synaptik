@@ -64,8 +64,8 @@
 
       const data = new FormData(form);
       const value = (key) => String(data.get(key) || '').trim();
-      const offerKey = value('offer') || form.dataset.offer || 'libre';
-      const offerName = Object.hasOwn(offers, offerKey) ? offers[offerKey] : offers.libre;
+      const offerKey = value('offer');
+      const offerName = Object.hasOwn(offers, offerKey) ? offers[offerKey] : '';
       const name = value('name');
       const company = value('company');
 
@@ -74,7 +74,7 @@
         '',
         'Je souhaite vous parler du projet suivant.',
         '',
-        'Offre : ' + offerName,
+        ...(offerName ? ['Offre : ' + offerName] : []),
         'Nom : ' + name,
         ...(company ? ['Entreprise : ' + company] : []),
         'E-mail : ' + value('email'),
@@ -90,7 +90,7 @@
 
       preview.value = preparedBrief;
       emailLink.href = 'mailto:jim@synaptikstudio.fr?subject=' +
-        encodeURIComponent('Projet Synaptik — ' + offerName + (company ? ' — ' + company : '')) +
+        encodeURIComponent('Projet Synaptik' + (offerName ? ' — ' + offerName : '') + (company ? ' — ' + company : '')) +
         '&body=' + encodeURIComponent(preparedBrief);
 
       if (downloadUrl) URL.revokeObjectURL(downloadUrl);

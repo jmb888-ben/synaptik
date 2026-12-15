@@ -1,3 +1,4 @@
+import '/syn-player.js?v=1';
 import './menu-press.js';
 import { prepareFilmReveal } from './film-reveal.js?v=104';
 import './workflow-prices.js?v=164';
