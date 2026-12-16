@@ -1,50 +1,50 @@
 /* Layered parallax between internal pages. */
 html.syn-route-leave body {
-  animation: syn-route-background-out 320ms cubic-bezier(.4,0,.2,1) both;
+  animation: syn-route-background-out 420ms cubic-bezier(.4,0,.2,1) both;
   will-change: opacity;
 }
 html.syn-route-leave .site-header {
-  animation: syn-route-header-out 300ms cubic-bezier(.4,0,.2,1) both;
+  animation: syn-route-header-out 420ms cubic-bezier(.4,0,.2,1) both;
   will-change: opacity, transform;
 }
 html.syn-route-leave main {
-  animation: syn-route-content-out 320ms cubic-bezier(.4,0,.2,1) both;
+  animation: syn-route-content-out 420ms cubic-bezier(.4,0,.2,1) both;
   will-change: opacity, transform;
 }
 html.syn-route-leave main :is(.hero-visual,.creation-art,.syn-project-thumb,.film-player,.seo-video) {
-  animation: syn-route-visual-out 320ms cubic-bezier(.4,0,.2,1) both;
+  animation: syn-route-visual-out 420ms cubic-bezier(.4,0,.2,1) both;
   will-change: opacity, transform;
 }
 
-html.syn-route-arrive:not(.syn-route-reveal) body { opacity: .92; }
-html.syn-route-arrive:not(.syn-route-reveal) .site-header { opacity: .86; transform: translateY(-8px); }
-html.syn-route-arrive:not(.syn-route-reveal) main { opacity: .72; transform: translateY(30px); }
+html.syn-route-arrive:not(.syn-route-reveal) body { opacity: .94; }
+html.syn-route-arrive:not(.syn-route-reveal) .site-header { opacity: .82; transform: translateY(-24px); }
+html.syn-route-arrive:not(.syn-route-reveal) main { opacity: .72; transform: translateY(68px); }
 html.syn-route-arrive:not(.syn-route-reveal) main :is(.hero-visual,.creation-art,.syn-project-thumb,.film-player,.seo-video) {
-  opacity: .82;
-  transform: translateY(54px) scale(.99);
+  opacity: .7;
+  transform: translateY(132px) scale(.96);
 }
 
-html.syn-route-arrive.syn-route-reveal body { opacity: 1; transition: opacity 520ms ease-out; }
+html.syn-route-arrive.syn-route-reveal body { opacity: 1; transition: opacity 580ms ease-out; }
 html.syn-route-arrive.syn-route-reveal .site-header {
   opacity: 1; transform: translateY(0);
-  transition: opacity 480ms cubic-bezier(.22,1,.36,1), transform 520ms cubic-bezier(.22,1,.36,1);
+  transition: opacity 640ms cubic-bezier(.22,1,.36,1), transform 700ms cubic-bezier(.22,1,.36,1);
 }
 html.syn-route-arrive.syn-route-reveal main {
   opacity: 1; transform: translateY(0);
-  transition: opacity 600ms cubic-bezier(.22,1,.36,1), transform 660ms cubic-bezier(.22,1,.36,1);
+  transition: opacity 760ms cubic-bezier(.22,1,.36,1), transform 820ms cubic-bezier(.22,1,.36,1);
 }
 html.syn-route-arrive.syn-route-reveal main :is(.hero-visual,.creation-art,.syn-project-thumb,.film-player,.seo-video) {
   opacity: 1; transform: translateY(0) scale(1);
-  transition: opacity 760ms cubic-bezier(.22,1,.36,1), transform 850ms cubic-bezier(.22,1,.36,1);
+  transition: opacity 900ms cubic-bezier(.22,1,.36,1), transform 980ms cubic-bezier(.22,1,.36,1);
 }
 
 /* Kept hidden for the legacy script's logo anchor; the transition is carried by page layers. */
 .syn-route-mark { display: none !important; }
 
-@keyframes syn-route-background-out { to { opacity: .96; } }
-@keyframes syn-route-header-out { to { opacity: .78; transform: translateY(-8px); } }
-@keyframes syn-route-content-out { to { opacity: .72; transform: translateY(-30px); } }
-@keyframes syn-route-visual-out { to { opacity: .82; transform: translateY(-54px) scale(.99); } }
+@keyframes syn-route-background-out { to { opacity: .94; } }
+@keyframes syn-route-header-out { to { opacity: .78; transform: translateY(-24px); } }
+@keyframes syn-route-content-out { to { opacity: .68; transform: translateY(-72px); } }
+@keyframes syn-route-visual-out { to { opacity: .7; transform: translateY(-138px) scale(.96); } }
 
 @media (prefers-reduced-motion: reduce) {
   html.syn-route-arrive body,

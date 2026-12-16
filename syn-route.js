@@ -37,7 +37,7 @@
     placeMark();
     requestAnimationFrame(() => requestAnimationFrame(() => {
       root.classList.add('syn-route-reveal');
-      revealTimer = setTimeout(reset, 430);
+      revealTimer = setTimeout(reset, 1050);
     }));
   }
   if (arriving) {
@@ -78,6 +78,6 @@
       location.assign(url.href);
       // Restore interaction if navigation is cancelled by the browser.
       setTimeout(reset, 2500);
-    }, 300);
+    }, 420);
   });
 })();
