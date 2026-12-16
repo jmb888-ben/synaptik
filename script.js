@@ -17,7 +17,7 @@ var VIDEOS = [
     "desc": "Showreel · 60 secondes",
     "summary": "Une minute de réalisation, de direction artistique et de création en IA générative : publicité, fiction et recherche visuelle.",
     "page": "/films/synaptik-reel/",
-    "poster": "/assets/posters/1223586438.jpg"
+    "poster": "/assets/posters/1223586438-vimeo-2237959412.jpg"
   },
   {
     "id": "1232085603",
@@ -287,7 +287,6 @@ function buildFeed() {
               '<path d="M7 4l14 8-14 8V4z" fill="white"/>' +
             '</svg>' +
           '</div>' +
-          '<span class="watch-cue">Voir le film · avec le son →</span>' +
         '</button>' +
       '</div>' +
       '</div>' +

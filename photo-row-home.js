@@ -61,20 +61,20 @@
     return sdkPromise;
   }
   const videoControls = document.createElement('div');
-  videoControls.className = 'syn-video-controls';
+  videoControls.className = 'syn-shared-bar syn-video-controls';
   const icon = path => '<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">'+path+'</svg>';
   const icons = {
-    play: icon('<path d="M8 5l12 7-12 7z" fill="currentColor" stroke="none"/>'),
+    play: icon('<path d="M7 4l14 8-14 8V4z" fill="currentColor" stroke="none"/>'),
     pause: icon('<path d="M9 5v14M15 5v14" stroke-width="3"/>'),
-    sound: icon('<path d="M3 9h4l5-4v14l-5-4H3zM16 8a6 6 0 010 8M19 5a10 10 0 010 14"/>'),
+    sound: icon('<path d="M3 9h4l5-4v14l-5-4H3zM16 8a6 6 0 010 8"/>'),
     mute: icon('<path d="M3 9h4l5-4v14l-5-4H3zM16 9l5 6m0-6l-5 6"/>'),
-    full: icon('<path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/>')
+    full: icon('<path d="M8 3H5a2 2 0 0 0-2 2v3M16 3h3a2 2 0 0 1 2 2v3M21 16v3a2 2 0 0 1-2 2h-3M8 21H5a2 2 0 0 1-2-2v-3"/>')
   };
-  videoControls.innerHTML = '<button type="button" class="syn-video-toggle" aria-label="'+(en?'Play':'Lecture')+'">'+icons.play+'</button>'
-    + '<span class="syn-video-time" aria-hidden="true">0:00 / 0:00</span>'
-    + '<input class="syn-video-seek" type="range" min="0" max="1" step="0.1" value="0" aria-label="'+(en?'Playback position':'Position de lecture')+'">'
-    + '<button type="button" class="syn-video-mute" aria-label="'+(en?'Mute':'Couper le son')+'">'+icons.sound+'</button>'
-    + '<button type="button" class="syn-video-fullscreen" aria-label="'+(en?'Fullscreen':'Plein écran')+'">'+icons.full+'</button>';
+  videoControls.innerHTML = '<button type="button" class="syn-shared-toggle syn-video-toggle" aria-label="'+(en?'Play':'Lecture')+'">'+icons.play+'</button>'
+    + '<span class="syn-shared-time syn-video-time" aria-hidden="true">0:00 / 0:00</span>'
+    + '<input class="syn-shared-seek syn-video-seek" type="range" min="0" max="1" step="0.1" value="0" aria-label="'+(en?'Playback position':'Position de lecture')+'">'
+    + '<button type="button" class="syn-shared-mute syn-video-mute" aria-label="'+(en?'Mute':'Couper le son')+'">'+icons.sound+'</button>'
+    + '<button type="button" class="syn-shared-full syn-video-fullscreen" aria-label="'+(en?'Fullscreen':'Plein écran')+'">'+icons.full+'</button>';
   playerView.append(videoControls);
   const toggle = videoControls.querySelector('.syn-video-toggle');
   const mute = videoControls.querySelector('.syn-video-mute');
@@ -83,10 +83,10 @@
   const full = videoControls.querySelector('.syn-video-fullscreen');
   const surface = document.createElement('button');
   surface.type = 'button';
-  surface.className = 'syn-video-surface';
+  surface.className = 'syn-player-center-button syn-video-surface';
   surface.tabIndex = -1;
   surface.setAttribute('aria-label', en ? 'Toggle playback' : 'Lecture ou pause');
-  surface.innerHTML = '<span class="syn-video-surface-icon" aria-hidden="true">▶</span>';
+  surface.innerHTML = '<span class="ripple-play-icon syn-player-center-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 4l14 8-14 8V4z"/></svg></span>';
   function formatTime(seconds) {
     if (!Number.isFinite(seconds)) return '0:00';
     const value = Math.max(0, Math.floor(seconds));
@@ -96,6 +96,7 @@
     playing = value;
     toggle.innerHTML = value ? icons.pause : icons.play;
     toggle.setAttribute('aria-label', value ? (en?'Pause':'Pause') : (en?'Play':'Lecture'));
+    surface.hidden = value;
     surface.classList.toggle('is-paused', !value);
   }
   function setMuted(value) {
@@ -111,7 +112,11 @@
   toggle.addEventListener('click', togglePlayback);
   surface.addEventListener('click', togglePlayback);
   mute.addEventListener('click', () => playerCall('setMuted', !muted));
-  seek.addEventListener('input', () => {seeking = true});
+  function updateSeekProgress() {
+    const max = Number(seek.max) || 1, value = Number(seek.value) || 0;
+    seek.style.setProperty('--seek-progress', Math.max(0, Math.min(100, value / max * 100)) + '%');
+  }
+  seek.addEventListener('input', () => {seeking = true; updateSeekProgress()});
   seek.addEventListener('change', () => {playerCall('setCurrentTime', Number(seek.value)); seeking = false});
   seek.addEventListener('blur', () => {seeking = false});
   full.addEventListener('click', () => {
@@ -142,6 +147,7 @@
         if (!seeking) {
           seek.max = data.duration || 1;
           seek.value = data.seconds || 0;
+          updateSeekProgress();
           time.textContent = formatTime(data.seconds)+' / '+formatTime(data.duration);
         }
       }));
@@ -202,6 +208,7 @@
     surface.classList.remove('is-paused');
     seek.value = 0;
     seek.max = 1;
+    updateSeekProgress();
     time.textContent = '0:00 / 0:00';
     frame = document.createElement('iframe');
     frame.title = film.title;

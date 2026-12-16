@@ -1,17 +1,20 @@
-/* Full-page wipe, used only while changing documents. */
+/* A soft-focus dissolve, used only while changing documents. */
 html.syn-route-arrive::before,html.syn-route-leave::before{
   content:"";position:fixed;inset:0;z-index:2147483000;pointer-events:auto;
-  background:linear-gradient(110deg,#101e22 0%,#14282d 65%,#101e22 100%);
-  border-right:1px solid #e6f0f0;box-shadow:3px 0 16px #a8c4c65c;
-  will-change:transform;
+  opacity:0;
+  background:radial-gradient(ellipse at 50% 42%,#c7e4ea1c 0,transparent 58%),linear-gradient(145deg,#14282d55,#0a121555);
+  will-change:opacity,backdrop-filter;
 }
 html.syn-route-leave::before{
-  transform-origin:left center;animation:syn-route-cover 300ms cubic-bezier(.65,0,.2,1) both;
+  animation:syn-route-soft-cover 300ms cubic-bezier(.22,1,.36,1) both;
 }
-html.syn-route-arrive::before{transform:translateX(0)}
+html.syn-route-arrive::before{opacity:1;background-color:#08111424;backdrop-filter:blur(8px) brightness(.78)}
 html.syn-route-arrive.syn-route-reveal::before{
-  transform:translateX(101%);transition:transform 370ms cubic-bezier(.65,0,.2,1);
+  opacity:0;backdrop-filter:blur(0) brightness(1);transition:opacity 390ms cubic-bezier(.22,1,.36,1),backdrop-filter 390ms cubic-bezier(.22,1,.36,1);
 }
+html.syn-route-leave body{animation:syn-route-soft-exit 300ms cubic-bezier(.22,1,.36,1) both;will-change:opacity,transform,filter}
+html.syn-route-arrive:not(.syn-route-reveal) body{opacity:0;transform:translateY(10px);filter:blur(7px)}
+html.syn-route-arrive.syn-route-reveal body{opacity:1;transform:translateY(0);filter:blur(0);transition:opacity 460ms cubic-bezier(.22,1,.36,1),transform 460ms cubic-bezier(.22,1,.36,1),filter 460ms cubic-bezier(.22,1,.36,1)}
 .syn-route-mark{
   position:fixed;z-index:2147483001;pointer-events:none;background:#fff;
   -webkit-mask:url('/assets/synaptik-logo.svg') center / 100% 100% no-repeat;
@@ -19,7 +22,8 @@ html.syn-route-arrive.syn-route-reveal::before{
   -webkit-mask-mode:luminance;mask-mode:luminance;
 }
 html.syn-route-reveal .syn-route-mark{opacity:0;transition:opacity 180ms ease-out}
-@keyframes syn-route-cover{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes syn-route-soft-cover{from{opacity:0;backdrop-filter:blur(0) brightness(1)}to{opacity:1;backdrop-filter:blur(7px) brightness(.78)}}
+@keyframes syn-route-soft-exit{to{opacity:.68;transform:translateY(-6px) scale(.99);filter:blur(3px)}}
 @media(prefers-reduced-motion:reduce){
   html.syn-route-arrive::before,html.syn-route-leave::before,.syn-route-mark{display:none!important}
 }

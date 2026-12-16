@@ -1,6 +1,5 @@
-import '/syn-player.js?v=1';
+import '/syn-player.js?v=8';
 import './menu-press.js';
-import { prepareFilmReveal } from './film-reveal.js?v=104';
 import './workflow-prices.js?v=164';
 import './theme.js?v=164';
 const menuCloseLabel = document.documentElement.lang === 'en' ? 'Close' : 'Fermer';
@@ -50,18 +49,4 @@ for (const toolbar of document.querySelectorAll('[data-filter-target]')) {
   });
   const requested = isCatalogue ? new URLSearchParams(location.search).get('categorie') : null;
   filter(categories.has(requested) ? requested : 'all');
-}
-
-for (const player of document.querySelectorAll('.film-player')) {
-  player.querySelector('button').addEventListener('click', () => {
-    const frame = document.createElement('iframe');
-    frame.title = player.dataset.title;
-    frame.src = 'https://player.vimeo.com/video/' + player.dataset.videoId + '?autoplay=1&dnt=1';
-    frame.allow = 'autoplay; fullscreen; picture-in-picture';
-    frame.allowFullscreen = true;
-    prepareFilmReveal(frame);
-    player.append(frame);
-    player.classList.add('is-playing');
-    frame.focus();
-  }, { once: true });
 }

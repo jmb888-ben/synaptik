@@ -1,3 +1,4 @@
+@import url("/syn-player.css?v=8");
 /* The film catalogue keeps its native links and the site's category toolbar. */
 .photo-stage{position:relative;isolation:isolate;overflow:hidden;width:100%;height:clamp(340px,43vw,720px);margin:24px 0 36px;background:#141617;color:#fff;border-radius:20px}
 .photo-stage [hidden],#catalogue-films.photo-row-rail>[hidden]{display:none!important}
@@ -277,38 +278,6 @@ html[data-theme] #videos .photo-stage #catalogue-films .syn-project-thumb,
   border:0;
 }
 
-/* Synaptik controls sit outside the video frame. */
-.catalogue-player-screen iframe{z-index:0;pointer-events:none}
-.syn-video-surface{
-  position:absolute;inset:0;z-index:1;width:100%;height:100%;
-  border:0;background:transparent;display:grid;place-items:center;cursor:pointer;
-}
-.syn-video-surface-icon{
-  display:none;place-items:center;width:70px;height:70px;border-radius:50%;
-  color:var(--ink,#172126);background:var(--surface,#f2f4f6);
-  box-shadow:var(--control-shadow,0 4px 16px #0005);font-size:22px;padding-left:4px;
-}
-.syn-video-surface.is-paused .syn-video-surface-icon{display:grid}
-.syn-video-controls{
-  display:flex;align-items:center;gap:12px;flex:0 0 auto;
-  padding:8px 18px;background:#101719;color:#f2f4f6;
-}
-.syn-video-controls button{
-  display:grid;place-items:center;flex:0 0 40px;width:40px;height:40px;
-  padding:9px;border:1px solid #ffffff38;border-radius:50%;
-  background:linear-gradient(145deg,#28363b,#111b1f);color:#fff;cursor:pointer;
-}
-.syn-video-controls button:hover{background:#304047}
-.syn-video-controls button svg{width:20px;height:20px}
-.syn-video-time{font-size:.8rem;font-variant-numeric:tabular-nums;white-space:nowrap}
-.syn-video-seek{flex:1;min-width:30px;accent-color:#e7edf0;cursor:pointer}
-.catalogue-player-strip{padding-top:2px}
-@media(max-width:600px){
-  .syn-video-controls{gap:7px;padding:6px 8px}
-  .syn-video-controls button{width:36px;height:36px;flex-basis:36px;padding:8px}
-  .syn-video-time{font-size:.7rem}
-}
-
 /* Muted video previews stay inside the vertical carousel panels. */
 #videos .syn-project-thumb .syn-hover-video{
   position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);
@@ -342,3 +311,27 @@ html[data-theme] #videos .photo-stage #catalogue-films .syn-project-thumb,
 }
 #videos #catalogue-films.photo-row-rail.is-dragging,
 #videos #catalogue-films.photo-row-rail.is-coasting{scroll-snap-type:none;scroll-behavior:auto}
+
+/* Remove pale theme borders from the carousel and keep any image mattes black. */
+html[data-theme] #videos .photo-stage,
+html[data-theme] #videos .photo-stage #catalogue-films.photo-row-rail,
+html[data-theme] #videos .photo-stage #catalogue-films.photo-row-rail>.syn-project-card,
+html[data-theme] #videos .photo-stage #catalogue-films .syn-project-thumb,
+html[data-theme] #videos .photo-stage #catalogue-films .syn-project-thumb img,
+html[data-theme] #videos .photo-stage #catalogue-films .syn-hover-video{
+  background-color:#000!important;
+  border:0!important;
+  outline:0!important;
+  box-shadow:none!important;
+}
+html[data-theme] #videos .photo-stage #catalogue-films.photo-row-rail{padding:0!important}
+html[data-theme] #videos .photo-stage #catalogue-films .syn-project-thumb img{display:block}
+/* Hide any pale edge pixels in the source poster or subpixel seams during flex layout. */
+html[data-theme] #videos .photo-stage #catalogue-films .syn-project-thumb::after{
+  content:"";
+  position:absolute;
+  z-index:4;
+  inset:0;
+  pointer-events:none;
+  background:linear-gradient(90deg,#000 0 2px,transparent 2px calc(100% - 2px),#000 calc(100% - 2px) 100%);
+}

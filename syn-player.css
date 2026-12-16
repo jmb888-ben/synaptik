@@ -2,14 +2,23 @@
 .syn-shared-dialog::backdrop{background:#080b0c}
 .syn-shared-view{position:relative;display:flex;flex-direction:column;width:100%;height:100%;background:#080b0c;color:#fff}
 .syn-shared-top{position:absolute;top:14px;left:14px;right:14px;display:flex;justify-content:space-between;pointer-events:none;z-index:2}
-.syn-shared-top button,.syn-shared-bar button{pointer-events:auto;border:1px solid #ffffff40;background:#182327;color:#fff;cursor:pointer;font:inherit;min-height:44px;padding:8px 18px;border-radius:999px}
-.syn-shared-full{width:44px;padding:0!important;font-size:26px!important;line-height:1}
+.syn-shared-top button,.syn-shared-bar button{pointer-events:auto;border:1px solid var(--control-edge,#1b2e34);background:var(--control-surface,linear-gradient(145deg,#182327,#0e1417));color:var(--control-ink,#e0e7e7);box-shadow:var(--inset,inset 7px 7px 16px #020609,inset -7px -7px 16px #112026);cursor:pointer;font:inherit;min-height:44px;padding:8px 18px;border-radius:999px;transition:box-shadow .2s,transform .2s,background .2s}
+.syn-shared-full{width:44px;height:44px;padding:11px!important;display:grid;place-items:center}.syn-shared-full svg{display:block;width:20px;height:20px}.syn-shared-top button:hover,.syn-shared-bar button:hover{transform:translateY(-1px)}.syn-shared-top button:active,.syn-shared-bar button:active{transform:translateY(0);box-shadow:var(--inset,inset 7px 7px 16px #020609,inset -7px -7px 16px #112026)}
 .syn-shared-screen{position:relative;flex:1;min-height:0;overflow:hidden;background:#080b0c}
 .syn-shared-screen iframe{display:block;width:100%;height:100%;border:0;background:#000}
-.syn-shared-bar{display:flex;align-items:center;gap:12px;padding:8px 16px;background:#182327}
+.syn-shared-bar{display:flex;align-items:center;gap:12px;padding:8px 16px;background:linear-gradient(145deg,#182327,#0e1417);box-shadow:inset 6px 6px 14px #020609,inset -5px -5px 12px #24353a}
 .syn-shared-bar button{width:42px;height:42px;padding:10px;display:grid;place-items:center}
 .syn-shared-bar svg{width:20px;height:20px}
 .syn-shared-time{white-space:nowrap;font-size:12px;font-variant-numeric:tabular-nums}
-.syn-shared-seek{flex:1;min-width:0;accent-color:#e4ebed}
+.syn-shared-seek{appearance:none;-webkit-appearance:none;flex:1;min-width:0;height:14px;margin:0;padding:0;border:0;border-radius:999px;background:transparent;box-shadow:none;filter:none;cursor:pointer;align-self:center}.syn-shared-seek::-webkit-slider-runnable-track{height:6px;border-radius:999px;background:linear-gradient(to right,#dce5e7 0%,#dce5e7 var(--seek-progress,0%),#0a1114 var(--seek-progress,0%),#0a1114 100%);box-shadow:none}.syn-shared-seek::-webkit-slider-thumb{-webkit-appearance:none;width:14px;height:14px;margin-top:-4px;border:1px solid #d5dddf;border-radius:50%;background:#e2e8e9;box-shadow:none}.syn-shared-seek::-moz-range-track{height:6px;border:0;border-radius:999px;background:linear-gradient(to right,#dce5e7 0%,#dce5e7 var(--seek-progress,0%),#0a1114 var(--seek-progress,0%),#0a1114 100%);box-shadow:none}.syn-shared-seek::-moz-range-thumb{width:14px;height:14px;border:1px solid #d5dddf;border-radius:50%;background:#e2e8e9;box-shadow:none}
 .syn-shared-status{position:absolute;bottom:65px;left:16px;background:#182327;padding:10px}
 .syn-shared-dialog :focus-visible{outline:2px solid white;outline-offset:3px}
+
+.syn-player-center-button{position:absolute;z-index:4;left:50%;top:50%;transform:translate(-50%,-50%);display:grid;place-items:center;width:84px;height:84px;padding:0;border:0;background:transparent;color:inherit;cursor:pointer}
+.syn-player-center-button[hidden]{display:none!important}
+.syn-player-center-icon{width:84px;height:84px}
+.syn-player-center-icon svg{width:21px;height:21px;transform:translateX(2px)}
+.syn-player-center-icon svg path{fill:currentColor}
+.syn-player-center-button:hover .syn-player-center-icon::before,.syn-player-center-button:focus-visible .syn-player-center-icon::before{animation:page-ripple 1.8s ease-out infinite}
+.syn-player-center-button:hover .syn-player-center-icon::after,.syn-player-center-button:focus-visible .syn-player-center-icon::after{animation:page-ripple 1.8s .65s ease-out infinite}
+@media(max-width:600px){.syn-player-center-button,.syn-player-center-icon{width:65px;height:65px}.syn-player-center-icon{border-width:7px}.syn-player-center-icon svg{width:17px;height:17px}}

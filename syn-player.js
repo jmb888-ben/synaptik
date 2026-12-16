@@ -1,7 +1,7 @@
 /* Shared Synaptik player for film pages, the reel and featured films. */
 (() => {
   const en = document.documentElement.lang === 'en';
-  let dialog, view, screen, bar, close, full, toggle, mute, seek, time, status, frame, player, sdk, opener;
+  let dialog, view, screen, bar, close, full, toggle, mute, seek, time, status, center, frame, player, sdk, opener;
   let playing = false, muted = false, seeking = false;
   const icon = path => '<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">'+path+'</svg>';
   const playIcon = icon('<path d="M8 5l11 7-11 7z" fill="currentColor" stroke="none"/>');
@@ -24,30 +24,38 @@
     playing = v;
     toggle.innerHTML = v ? pauseIcon : playIcon;
     toggle.setAttribute('aria-label', v ? 'Pause' : (en ? 'Play' : 'Lecture'));
+    center.hidden = v;
+    center.setAttribute('aria-label', v ? 'Pause' : (en ? 'Play' : 'Lecture'));
   }
   function setMuted(v) {
     muted = v;
     mute.innerHTML = v ? muteIcon : soundIcon;
     mute.setAttribute('aria-label', v ? (en?'Unmute':'Activer le son') : (en?'Mute':'Couper le son'));
   }
+  function updateSeekProgress() {
+    const max = Number(seek.max) || 1, value = Number(seek.value) || 0;
+    seek.style.setProperty('--seek-progress', Math.max(0, Math.min(100, value / max * 100)) + '%');
+  }
   function call(method,...args) {return player ? player[method](...args).catch(() => {}) : Promise.resolve()}
   function create() {
     if (dialog) return;
     const css = document.createElement('link');
-    css.rel = 'stylesheet'; css.href = '/syn-player.css?v=1'; document.head.append(css);
+    css.rel = 'stylesheet'; css.href = '/syn-player.css?v=8'; document.head.append(css);
     dialog = document.createElement('dialog');
     dialog.className = 'syn-shared-dialog';
-    dialog.innerHTML = '<div class="syn-shared-view"><div class="syn-shared-top"><button class="syn-shared-close" type="button">'+(en?'Close':'Fermer')+'</button><button class="syn-shared-full" type="button" aria-label="'+(en?'Fullscreen':'Plein écran')+'">+</button></div><div class="syn-shared-screen"></div><div class="syn-shared-bar"><button class="syn-shared-toggle" type="button"></button><span class="syn-shared-time">0:00 / 0:00</span><input class="syn-shared-seek" type="range" min="0" max="1" step=".1" value="0" aria-label="'+(en?'Playback position':'Position de lecture')+'"><button class="syn-shared-mute" type="button"></button></div><p class="syn-shared-status" role="status" hidden></p></div>';
+    dialog.innerHTML = '<div class="syn-shared-view"><div class="syn-shared-top"><button class="syn-shared-close" type="button">'+(en?'Close':'Fermer')+'</button><button class="syn-shared-full" type="button" aria-label="'+(en?'Fullscreen':'Plein écran')+'" title="'+(en?'Fullscreen':'Plein écran')+'">'+icon('<path d="M8 3H5a2 2 0 0 0-2 2v3M16 3h3a2 2 0 0 1 2 2v3M21 16v3a2 2 0 0 1-2 2h-3M8 21H5a2 2 0 0 1-2-2v-3"/>')+'</button></div><div class="syn-shared-screen"><button class="syn-player-center-button" type="button" aria-label="'+(en?'Play':'Lecture')+'"><span class="ripple-play-icon syn-player-center-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 4l14 8-14 8V4z"/></svg></span></button></div><div class="syn-shared-bar"><button class="syn-shared-toggle" type="button"></button><span class="syn-shared-time">0:00 / 0:00</span><input class="syn-shared-seek" type="range" min="0" max="1" step=".1" value="0" aria-label="'+(en?'Playback position':'Position de lecture')+'"><button class="syn-shared-mute" type="button"></button></div><p class="syn-shared-status" role="status" hidden></p></div>';
     document.body.append(dialog);
     view = dialog.querySelector('.syn-shared-view'); screen = dialog.querySelector('.syn-shared-screen');
     bar = dialog.querySelector('.syn-shared-bar'); close = dialog.querySelector('.syn-shared-close');
     full = dialog.querySelector('.syn-shared-full'); toggle = dialog.querySelector('.syn-shared-toggle');
+    center = dialog.querySelector('.syn-player-center-button');
     mute = dialog.querySelector('.syn-shared-mute'); seek = dialog.querySelector('.syn-shared-seek');
     time = dialog.querySelector('.syn-shared-time'); status = dialog.querySelector('.syn-shared-status');
     close.onclick = () => dialog.close();
     toggle.onclick = () => call(playing ? 'pause' : 'play');
+    center.onclick = () => call(playing ? 'pause' : 'play');
     mute.onclick = () => call('setMuted', !muted);
-    seek.oninput = () => {seeking = true};
+    seek.oninput = () => {seeking = true; updateSeekProgress()};
     seek.onchange = () => {call('setCurrentTime', Number(seek.value)); seeking = false};
     seek.onblur = () => {seeking = false};
     full.onclick = () => {
@@ -70,14 +78,14 @@
     if (dialog.open) dialog.close();
     opener = trigger;
     dialog.setAttribute('aria-label', title || (en?'Film player':'Lecteur vidéo'));
-    status.hidden = true; seek.value = 0; seek.max = 1; time.textContent = '0:00 / 0:00';
+    status.hidden = true; seek.value = 0; seek.max = 1; updateSeekProgress(); time.textContent = '0:00 / 0:00';
     setPlaying(false); setMuted(false);
     frame = document.createElement('iframe');
     const currentFrame = frame;
     frame.title = title || 'Synaptik'; frame.tabIndex = -1;
     frame.allow = 'autoplay; fullscreen; encrypted-media';
     frame.src = 'https://player.vimeo.com/video/'+id+'?autoplay=1&muted=0&controls=0&playsinline=1&transparent=0&title=0&byline=0&portrait=0&dnt=1';
-    screen.replaceChildren(frame);
+    screen.replaceChildren(frame, center);
     dialog.showModal(); close.focus();
     loadSDK().then(v => {
       if (frame !== currentFrame || !dialog.open) return;
@@ -88,11 +96,11 @@
       p.on('ended', current(() => dialog.close()));
       p.on('volumechange', current(d => setMuted(d.muted || d.volume === 0)));
       p.on('timeupdate', current(d => {
-        if (!seeking) {seek.max = d.duration || 1; seek.value = d.seconds || 0; time.textContent = fmt(d.seconds)+' / '+fmt(d.duration)}
+        if (!seeking) {seek.max = d.duration || 1; seek.value = d.seconds || 0; updateSeekProgress(); time.textContent = fmt(d.seconds)+' / '+fmt(d.duration)}
       }));
       p.ready().then(current(() => {
         p.setMuted(false).catch(() => {});
-        p.play().catch(() => {status.textContent = en?'Press play to start with sound.':'Appuyez sur Lecture pour démarrer avec le son.'; status.hidden = false});
+        p.play().catch(() => {status.textContent = en?'Press play to start.':'Appuyez sur Lecture pour démarrer.'; status.hidden = false});
       })).catch(() => {});
     }).catch(() => {status.textContent = en?'Player unavailable.':'Lecteur indisponible.'; status.hidden = false});
   }
