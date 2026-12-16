@@ -335,3 +335,8 @@ html[data-theme] #videos .photo-stage #catalogue-films .syn-project-thumb::after
   pointer-events:none;
   background:linear-gradient(90deg,#000 0 2px,transparent 2px calc(100% - 2px),#000 calc(100% - 2px) 100%);
 }
+
+/* Mobile carousel: reveal half of the next portrait card to signal horizontal scrolling. */
+@media(max-width:760px){
+  #videos .photo-stage:not(.is-expanded) #catalogue-films.photo-row-rail>.syn-project-card{flex-basis:40%}
+}
