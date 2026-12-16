@@ -17,11 +17,11 @@ html.syn-route-leave main :is(.hero-visual,.creation-art,.syn-project-thumb,.fil
 }
 
 html.syn-route-arrive:not(.syn-route-reveal) body { opacity: .94; }
-html.syn-route-arrive:not(.syn-route-reveal) .site-header { opacity: .82; transform: translateY(-24px); }
-html.syn-route-arrive:not(.syn-route-reveal) main { opacity: .72; transform: translateY(68px); }
+html.syn-route-arrive:not(.syn-route-reveal) .site-header { opacity: .82; transform: translateY(-40px); }
+html.syn-route-arrive:not(.syn-route-reveal) main { opacity: .72; transform: translateY(100px); }
 html.syn-route-arrive:not(.syn-route-reveal) main :is(.hero-visual,.creation-art,.syn-project-thumb,.film-player,.seo-video) {
   opacity: .7;
-  transform: translateY(132px) scale(.96);
+  transform: translateY(185px) scale(.93);
 }
 
 html.syn-route-arrive.syn-route-reveal body { opacity: 1; transition: opacity 580ms ease-out; }
@@ -42,9 +42,9 @@ html.syn-route-arrive.syn-route-reveal main :is(.hero-visual,.creation-art,.syn-
 .syn-route-mark { display: none !important; }
 
 @keyframes syn-route-background-out { to { opacity: .94; } }
-@keyframes syn-route-header-out { to { opacity: .78; transform: translateY(-24px); } }
-@keyframes syn-route-content-out { to { opacity: .68; transform: translateY(-72px); } }
-@keyframes syn-route-visual-out { to { opacity: .7; transform: translateY(-138px) scale(.96); } }
+@keyframes syn-route-header-out { to { opacity: .78; transform: translateY(-40px); } }
+@keyframes syn-route-content-out { to { opacity: .68; transform: translateY(-108px); } }
+@keyframes syn-route-visual-out { to { opacity: .7; transform: translateY(-190px) scale(.93); } }
 
 @media (prefers-reduced-motion: reduce) {
   html.syn-route-arrive body,
