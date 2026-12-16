@@ -30,7 +30,7 @@ if (intro && document.documentElement.classList.contains('syn-intro-pending')) {
   intro.classList.add('is-running');
   const shots = [];
   let shotsReady = false;
-  if (desktop.matches && !reducedMotion.matches) {
+  if (!reducedMotion.matches) {
     for (const path of ['/assets/posters/1232085603.jpg', '/assets/etudes/duel/le-regard.jpg']) {
       const shot = new Image();
       shot.alt = '';
@@ -47,7 +47,7 @@ if (intro && document.documentElement.classList.contains('syn-intro-pending')) {
   let cutTimer;
   function playMontage() {
     if (closed) return;
-    if (!desktop.matches || reducedMotion.matches || !shotsReady) {
+    if (reducedMotion.matches || !shotsReady) {
       finishIntro();
       return;
     }
@@ -103,7 +103,9 @@ if (intro && document.documentElement.classList.contains('syn-intro-pending')) {
       if (exit) exit.then(releasePage, releasePage);
       else releasePage();
     } else if (screened) {
-      releasePage();
+      const exit = intro.getAnimations().find(animation => animation.transitionProperty === 'opacity')?.finished;
+      if (exit) exit.then(releasePage, releasePage);
+      else window.setTimeout(releasePage, 390);
     } else {
       window.setTimeout(releasePage, 390);
     }

@@ -402,3 +402,16 @@ html[data-theme='light'] .hero-wave > .ripple-trigger { color: #59636b; }
   #contact .syn-contact-page-art.video-frame { background:var(--surface); }
   #contact .syn-contact-page-art.video-frame > [data-water="contact"] { border-radius:0; }
 }
+
+
+/* Two cinematic stills play in the intro on mobile as well as desktop. */
+.intro-film-shot:not([hidden]) {
+  position:absolute; inset:0; z-index:3; width:100%; height:100%; max-width:none;
+  object-fit:cover; object-position:50% 46%; pointer-events:none;
+  animation:film-insert 583ms linear both;
+}
+.intro-film-shot:first-of-type { animation-duration:375ms; }
+@keyframes film-insert {
+  from { transform:scale(1.03); }
+  to { transform:scale(1.065); }
+}
