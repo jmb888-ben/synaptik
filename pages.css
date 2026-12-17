@@ -718,3 +718,8 @@ html:lang(en) .sp-card :is(h2,h3) { overflow-wrap: anywhere; }
 }
 
 #main-content #tarifs .sp-button { min-block-size: 44px; }
+
+/* Static Vimeo embed for search discovery; poster and Synaptik play control remain visible. */
+.film-player iframe.film-discovery-embed{z-index:1;pointer-events:none}
+.film-player .player-poster{position:relative;z-index:2}
+.film-player .ripple-play{z-index:4}
