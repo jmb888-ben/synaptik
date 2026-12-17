@@ -1,0 +1,162 @@
+/* Split-flap title cells, styled to match the supplied airport-board reference. */
+.syn-flap-board {
+  display: inline;
+  white-space: normal;
+}
+
+.syn-flap-word {
+  display: inline-flex;
+  align-items: center;
+  gap: .07em;
+  white-space: nowrap;
+  vertical-align: middle;
+  color: #f5f5f6;
+}
+
+.syn-flap-space {
+  display: inline-block;
+  width: .48em;
+  height: 1px;
+  vertical-align: middle;
+}
+
+.syn-flap-cell {
+  position: relative;
+  display: inline-block;
+  flex: none;
+  height: 1.3em;
+  overflow: hidden;
+  border-radius: .12em;
+  perspective: 500px;
+  background: #101417;
+  color: #f5f5f6;
+  border: 1px solid #29363b;
+  box-shadow: inset 3px 3px 6px #020507, inset -3px -3px 6px #354047, inset 0 0 0 1px #0a0d0f;
+  font-weight: 700;
+  line-height: 1;
+  vertical-align: middle;
+  isolation: isolate;
+}
+
+.syn-flap-half {
+  position: absolute;
+  inset-inline: 0;
+  height: 50%;
+  overflow: hidden;
+  background: #101417;
+}
+
+.syn-flap-top {
+  top: 0;
+  border-radius: .12em .12em 0 0;
+}
+
+.syn-flap-bottom {
+  bottom: 0;
+  border-radius: 0 0 .12em .12em;
+}
+
+.syn-flap-half > span {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  display: block;
+  width: max-content;
+  height: 1em;
+  overflow: visible;
+  color: #f5f5f6;
+  font: inherit;
+  line-height: 1em;
+  text-align: center;
+  white-space: pre;
+  transform-origin: center;
+}
+
+.syn-flap-top > span {
+  top: .15em;
+}
+
+.syn-flap-bottom > span {
+  top: -.5em;
+}
+
+.syn-flap-cover {
+  z-index: 2;
+  transform-origin: 50% 100%;
+  backface-visibility: hidden;
+}
+
+.syn-flap-cover.is-turning {
+  animation: syn-flap-turn 42ms ease-in forwards;
+}
+
+.syn-flap-cell::after {
+  position: absolute;
+  z-index: 3;
+  top: 50%;
+  inset-inline: 0;
+  height: 1px;
+  background: #090a0b;
+  content: "";
+  pointer-events: none;
+}
+
+.syn-flap-face {
+  position: absolute;
+  z-index: 1;
+  top: .15em;
+  left: 50%;
+  display: block;
+  width: max-content;
+  height: 1em;
+  color: #f5f5f6;
+  font: inherit;
+  line-height: 1em;
+  text-align: center;
+  white-space: pre;
+  visibility: hidden;
+}
+
+/* In the pearl theme, the tiles use the same inset relief as the site controls. */
+html:not([data-theme='dark']) .syn-flap-word {
+  color: #191c20;
+}
+
+html:not([data-theme='dark']) .syn-flap-cell {
+  background: #f0f2f4;
+  color: #191c20;
+  border-color: #e1e5e9;
+  box-shadow: inset 4px 4px 8px #cbd1d7, inset -4px -4px 8px #fff;
+}
+
+html:not([data-theme='dark']) .syn-flap-half {
+  background: #f0f2f4;
+}
+
+html:not([data-theme='dark']) .syn-flap-half > span,
+html:not([data-theme='dark']) .syn-flap-face {
+  color: #191c20;
+}
+
+html:not([data-theme='dark']) .syn-flap-cell::after {
+  background: #aeb6be;
+}
+
+.syn-flap-cell.is-settled .syn-flap-half {
+  visibility: hidden;
+}
+
+.syn-flap-cell.is-settled .syn-flap-face {
+  visibility: visible;
+}
+
+@keyframes syn-flap-turn {
+  to { transform: rotateX(-90deg); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .syn-flap-cover.is-turning {
+    animation: none !important;
+    transform: none !important;
+  }
+}
